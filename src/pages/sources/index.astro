@@ -4,6 +4,9 @@ import PageHeader from "@/components/page-header.astro"
 import Layout from "@/layouts/main.astro"
 import { getSources, getTiers } from "@/lib/data"
 import { itemList } from "@/lib/json-ld"
+import { getTranslations } from "@/i18n/utils"
+
+const t = getTranslations(Astro.currentLocale)
 
 const sources = await getSources()
 const tiers = await getTiers()
@@ -14,14 +17,14 @@ const items = sources.map((source) => ({
 ---
 
 <Layout
-  title="Sources | News Shuffle"
-  description="Every source News Shuffle can take you to, by tier."
+  title={t("page.title", { title: t("nav.sources") })}
+  description={t("sources.description")}
   jsonLd={[itemList(items)]}
-  crumbs={[{ name: "Sources", path: "/sources/" }]}
+  crumbs={[{ name: t("nav.sources"), path: "/sources/" }]}
 >
   <PageHeader
-    title="Sources"
-    description={`All ${sources.length} sources, best tier first.`}
+    title={t("nav.sources")}
+    description={t("sources.intro", { count: sources.length })}
   />
   <SourceList sources={sources} tiers={tiers} />
 </Layout>

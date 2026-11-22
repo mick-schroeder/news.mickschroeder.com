@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from "react"
+import { Fragment, useRef, useState, type ReactNode } from "react"
 import { ChevronDown, Shuffle } from "lucide-react"
 import { TagIcon } from "@/components/tag-icon"
 import { TierBadge } from "@/components/tier-badge"
@@ -39,16 +39,11 @@ import { useIsMobile } from "@/hooks/use-mobile"
 import type { Facet, Filters, Tag, TierInfo } from "@/lib/shuffle"
 import { tagFill, tagInk } from "@/lib/tag-colors"
 import { cn } from "@/lib/utils"
+import { defaultLang, getTranslations, slots } from "@/i18n/utils"
 
 type Part = "topic" | "region" | "tier"
 
 const ANY = "*"
-
-const parts = {
-  topic: { label: "Topics", any: "everything", chip: "Everything" },
-  region: { label: "Regions", any: "anywhere", chip: "Anywhere" },
-  tier: { label: "Tiers", any: "", chip: "" },
-} satisfies Record<Part, { label: string; any: string; chip: string }>
 
 // A word in the sentence that opens a picker.
 const word =
@@ -252,12 +247,13 @@ function TierRange({
   range: number[]
   onChange: (ids: string[]) => void
 }) {
+  const t = getTranslations(defaultLang)
   const ids = tiers.map((tier) => tier.id)
   return (
     <div className="mx-auto grid w-full max-w-md gap-3 py-1">
       {/* Inset half a column each side, so stops sit over the badges. */}
       <Slider
-        aria-label="Tiers"
+        aria-label={t("tier.other")}
         className="mx-[calc(100%/14)] w-auto!"
         min={0}
         max={ids.length - 1}
@@ -299,6 +295,20 @@ export function FilterSentence({
   filters: Filters
   onChange: (filters: Filters) => void
 }) {
+  const t = getTranslations(defaultLang)
+  const parts = {
+    topic: {
+      label: t("kind.topic.other"),
+      any: t("shuffle.anyTopic"),
+      chip: t("shuffle.anyTopicChip"),
+    },
+    region: {
+      label: t("kind.region.other"),
+      any: t("shuffle.anyRegion"),
+      chip: t("shuffle.anyRegionChip"),
+    },
+    tier: { label: t("tier.other"), any: "", chip: "" },
+  } satisfies Record<Part, { label: string; any: string; chip: string }>
   // The part outlives closing, so the drawer keeps its picker while it slides away.
   const [part, setPart] = useState<Part>("topic")
   const [isOpen, setIsOpen] = useState(false)
@@ -356,12 +366,18 @@ export function FilterSentence({
     className: word,
     "aria-label":
       which === "tier"
-        ? `Tiers ${shown.map((tier) => tier.id).join(", ")}`
+        ? t("shuffle.picked", {
+            label: parts.tier.label,
+            items: shown.map((tier) => tier.id).join(", "),
+          })
         : filters[which].length > 1
-          ? `${parts[which].label} ${ofKind(which)
-              .filter((tag) => filters[which].includes(tag.id))
-              .map((tag) => tag.title)
-              .join(", ")}`
+          ? t("shuffle.picked", {
+              label: parts[which].label,
+              items: ofKind(which)
+                .filter((tag) => filters[which].includes(tag.id))
+                .map((tag) => tag.title)
+                .join(", "),
+            })
           : undefined,
   })
 
@@ -425,7 +441,9 @@ export function FilterSentence({
 
   const sentence = (word: (which: Part) => ReactNode) => (
     <>
-      Show me {word("topic")} from {word("region")} ranked {word("tier")}
+      {slots(t("shuffle.sentence")).map((part, index) =>
+        index % 2 ? <Fragment key={index}>{word(part as Part)}</Fragment> : part
+      )}
     </>
   )
 
@@ -454,7 +472,9 @@ export function FilterSentence({
           </DrawerHeader>
           <div className="p-4">{picker(part)}</div>
           <DrawerFooter>
-            <DrawerClose render={<Button size="xl" />}>Done</DrawerClose>
+            <DrawerClose render={<Button size="xl" />}>
+              {t("shuffle.done")}
+            </DrawerClose>
           </DrawerFooter>
         </DrawerContent>
       </Drawer>

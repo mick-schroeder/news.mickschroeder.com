@@ -2,7 +2,7 @@
 import { Font } from "astro:assets"
 import GoogleTags from "@/components/google-tags.astro"
 import { publisher, toJsonLd, website } from "@/lib/json-ld"
-import { SITE_TITLE } from "@/consts"
+import { getTranslations, languages } from "@/i18n/utils"
 
 export interface Props {
   title: string
@@ -20,6 +20,7 @@ const {
   ads = true,
   jsonLd = [],
 } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const canonical = new URL(Astro.url.pathname, Astro.site)
 const image = new URL("/news-shuffle-share.jpg", Astro.site)
 ---
@@ -40,7 +41,8 @@ const image = new URL("/news-shuffle-share.jpg", Astro.site)
 {noindex && <meta name="robots" content="noindex" />}
 
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content={SITE_TITLE} />
+<meta property="og:site_name" content={t("site.title")} />
+<meta property="og:locale" content={languages[t.lang].ogLocale} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
@@ -51,7 +53,7 @@ const image = new URL("/news-shuffle-share.jpg", Astro.site)
   <script
     type="application/ld+json"
     set:html={toJsonLd([
-      website(Astro.site!),
+      website(Astro.site!, t),
       publisher(Astro.site!),
       ...jsonLd,
     ])}

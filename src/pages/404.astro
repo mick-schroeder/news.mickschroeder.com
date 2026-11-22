@@ -1,17 +1,20 @@
 ---
 import { buttonVariants } from "@/components/ui/button"
 import Layout from "@/layouts/main.astro"
+import { getTranslations } from "@/i18n/utils"
+
+const t = getTranslations(Astro.currentLocale)
 ---
 
 <Layout
-  title="Page not found | News Shuffle"
-  description="Page not found."
+  title={t("page.title", { title: t("notFound.title") })}
+  description={t("notFound.description")}
   noindex
 >
   <div class="mx-auto max-w-xl py-16 text-center">
-    <h1 class="mb-6 text-4xl font-semibold">Page not found</h1>
+    <h1 class="mb-6 text-4xl font-semibold">{t("notFound.title")}</h1>
     <a href="/" class={buttonVariants({ variant: "outline" })}>
-      Back to News Shuffle
+      {t("notFound.home")}
     </a>
   </div>
 </Layout>

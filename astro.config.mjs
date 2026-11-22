@@ -6,6 +6,7 @@ import react from "@astrojs/react"
 import sitemap from "@astrojs/sitemap"
 
 import mdx from "@astrojs/mdx"
+import { defaultLang, languages } from "./src/i18n/ui.ts"
 
 const site = "https://news.mickschroeder.com"
 
@@ -14,6 +15,12 @@ export default defineConfig({
   site,
   trailingSlash: "always",
   prefetch: { prefetchAll: true },
+  // English only for now; other languages get a /{lang}/ prefix.
+  i18n: {
+    defaultLocale: defaultLang,
+    locales: Object.keys(languages),
+    routing: { prefixDefaultLocale: false },
+  },
   // Downloaded from Fontsource at build time and served from this site.
   fonts: [
     {

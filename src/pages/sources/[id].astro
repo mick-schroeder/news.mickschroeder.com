@@ -10,6 +10,7 @@ import { sourcePage } from "@/lib/json-ld"
 import { cn, hostOf } from "@/lib/utils"
 import { getSources, getTags, getTiers } from "@/lib/data"
 import { tagKinds } from "@/lib/tag-kinds"
+import { getTranslations } from "@/i18n/utils"
 import type { InferGetStaticPropsType } from "astro"
 import { Shuffle } from "lucide-react"
 
@@ -24,6 +25,7 @@ export async function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>
 
 const { source, sources } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const tags = await getTags()
 const tiers = await getTiers()
 const tierOf = (id: string) => tiers.find((tier) => tier.id === id)!
@@ -31,11 +33,8 @@ const tier = tierOf(source.tier)
 const sourceTags = tags.filter((tag) => source.tags.includes(tag.id))
 const groups = tagKinds
   .map((kind) => {
-    const kindTags = sourceTags.filter((tag) => tag.kind === kind.id)
-    return {
-      label: kindTags.length > 1 ? kind.plural : kind.singular,
-      tags: kindTags,
-    }
+    const kindTags = sourceTags.filter((tag) => tag.kind === kind)
+    return { label: t.count(`kind.${kind}`, kindTags.length), tags: kindTags }
   })
   .filter((group) => group.tags.length > 0)
 const similar = source.similar
@@ -47,11 +46,11 @@ const url = page.href
 ---
 
 <Layout
-  title={`${source.title} | News Shuffle`}
+  title={t("page.title", { title: source.title })}
   description={source.description}
   jsonLd={[sourcePage(site, page, source)]}
   crumbs={[
-    { name: "Sources", path: "/sources/" },
+    { name: t("nav.sources"), path: "/sources/" },
     { name: source.title, path: Astro.url.pathname },
   ]}
 >
@@ -84,19 +83,19 @@ const url = page.href
           )}
         >
           <Shuffle data-icon="inline-start" aria-hidden="true" />
-          Shuffle
+          {t("shuffle.button")}
         </a>
         <ExternalLink
           href={source.url}
           button={{ variant: "outline", size: "xl" }}
         >
-          Open
+          {t("shuffle.open")}
         </ExternalLink>
       </div>
 
       <dl class="mt-10 divide-y border-y">
         <div class="grid gap-2 py-4 sm:grid-cols-[8rem_1fr]">
-          <dt class="text-sm text-muted-foreground">Tier</dt>
+          <dt class="text-sm text-muted-foreground">{t("tier.one")}</dt>
           <dd class="flex items-start gap-3">
             <TierBadge tier={tier} className="size-7" />
             <span>
@@ -129,14 +128,19 @@ const url = page.href
       </dl>
 
       <section class="mt-10">
-        <h2 class="mb-3 text-lg font-medium">Share {source.title}</h2>
-        <ShareLinks title={`${source.title} on News Shuffle`} url={url} />
+        <h2 class="mb-3 text-lg font-medium">
+          {t("share.heading", { title: source.title })}
+        </h2>
+        <ShareLinks
+          title={t("share.text", { title: source.title })}
+          url={url}
+        />
       </section>
     </div>
 
     {similar.length > 0 && (
       <aside>
-        <h2 class="mb-3 text-lg font-medium">Similar sources</h2>
+        <h2 class="mb-3 text-lg font-medium">{t("sources.similar")}</h2>
         <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-1">
           {similar.map((other) => (
             <li>
@@ -160,7 +164,7 @@ const url = page.href
           href="/sources/"
           class={cn(buttonVariants({ variant: "outline" }), "mt-4")}
         >
-          See all {sources.length} sources
+          {t("sources.seeAll", { count: sources.length })}
         </a>
       </aside>
     )}

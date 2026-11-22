@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import { cn } from "@/lib/utils"
+import { getTranslations } from "@/i18n/utils"
 
 interface Props {
   title: string
@@ -19,6 +20,7 @@ interface Props {
 const { title, description, href, wide } = Astro.props
 const external = href?.startsWith("http")
 const Icon = external ? ExternalLink : ArrowUpRight
+const t = getTranslations(Astro.currentLocale)
 ---
 
 <Card
@@ -43,7 +45,7 @@ const Icon = external ? ExternalLink : ArrowUpRight
           class="after:absolute after:inset-0 focus-visible:outline-none"
         >
           {title}
-          {external && <span class="sr-only">(opens in a new tab)</span>}
+          {external && <span class="sr-only">{t("link.newTab")}</span>}
         </a>
       ) : (
         title

@@ -1,17 +1,21 @@
-import { OWNER, SITE_DESCRIPTION, SITE_TITLE } from "@/consts"
+import { OWNER } from "@/consts"
+import type { getTranslations } from "@/i18n/utils"
 import type { Source } from "@/lib/shuffle"
 
 type Node = Record<string, unknown>
 
 const id = (site: URL, name: string) => `${site.href}#${name}`
 
-export const website = (site: URL): Node => ({
+export const website = (
+  site: URL,
+  t: ReturnType<typeof getTranslations>
+): Node => ({
   "@type": "WebSite",
   "@id": id(site, "website"),
-  name: SITE_TITLE,
-  description: SITE_DESCRIPTION,
+  name: t("site.title"),
+  description: t("site.description"),
   url: site.href,
-  inLanguage: "en",
+  inLanguage: t.lang,
   publisher: { "@id": id(site, "publisher") },
 })
 

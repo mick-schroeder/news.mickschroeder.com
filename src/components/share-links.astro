@@ -10,6 +10,7 @@ import {
 } from "simple-icons"
 import { CopyLinkButton } from "@/components/copy-link-button"
 import { buttonVariants } from "@/components/ui/button"
+import { getTranslations } from "@/i18n/utils"
 
 interface Props {
   title: string
@@ -17,16 +18,20 @@ interface Props {
 }
 
 const { title, url } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const u = encodeURIComponent(url)
-const t = encodeURIComponent(title)
+const text = encodeURIComponent(title)
 const both = encodeURIComponent(`${title} ${url}`)
 const sites = [
-  { icon: siReddit, href: `https://www.reddit.com/submit?url=${u}&title=${t}` },
+  {
+    icon: siReddit,
+    href: `https://www.reddit.com/submit?url=${u}&title=${text}`,
+  },
   {
     icon: siFacebook,
     href: `https://www.facebook.com/sharer/sharer.php?u=${u}`,
   },
-  { icon: siX, href: `https://x.com/intent/post?url=${u}&text=${t}` },
+  { icon: siX, href: `https://x.com/intent/post?url=${u}&text=${text}` },
   { icon: siBluesky, href: `https://bsky.app/intent/compose?text=${both}` },
   { icon: siThreads, href: `https://www.threads.net/intent/post?text=${both}` },
   { icon: siWhatsapp, href: `https://wa.me/?text=${both}` },
@@ -42,23 +47,23 @@ const button = buttonVariants({ variant: "outline", size: "icon-lg" })
         target="_blank"
         rel="noopener"
         class={button}
-        title={`Share on ${icon.title}`}
+        title={t("share.on", { network: icon.title })}
       >
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d={icon.path} />
         </svg>
-        <span class="sr-only">Share on {icon.title}</span>
+        <span class="sr-only">{t("share.on", { network: icon.title })}</span>
       </a>
     </li>
   ))}
   <li>
     <a
-      href={`mailto:?subject=${t}&body=${u}`}
+      href={`mailto:?subject=${text}&body=${u}`}
       class={button}
-      title="Share by email"
+      title={t("share.email")}
     >
       <Mail aria-hidden="true" />
-      <span class="sr-only">Share by email</span>
+      <span class="sr-only">{t("share.email")}</span>
     </a>
   </li>
   <li>

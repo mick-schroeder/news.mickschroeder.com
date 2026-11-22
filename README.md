@@ -50,7 +50,7 @@ at build time (`data.news.mickschroeder.com`). The data is validated in
 | Tier   | A source's rank, S (best) to F              | B                     |
 
 Topic, region and feed are the facets: each is a tag `kind`, a filter key and a
-UI label in `en.ts`, with no mapping between them.
+UI label (`kind.{id}` in `src/i18n/ui.ts`), with no mapping between them.
 
 To build against a local run of the data repo, serve its `out/` folder and set
 `DATA_URL=http://localhost:4400`.
@@ -59,42 +59,41 @@ To build against a local run of the data repo, serve its `out/` folder and set
 
 ```
 src/
-  pages/[...locale]/   Pages (English only; the locale routing stays for later)
+  pages/               Pages and MDX prose (about, privacy, terms)
   layouts/             Page shell: head, masthead, footer
-  components/
-    discovery/         Home page shuffle controls
-    sources/           Source and tag directory pages
-    legal/             Privacy and terms copy
+  components/          Astro and React components
     ui/                shadcn/ui components
   i18n/
-    en.ts              All UI text
-    locales.ts         Supported languages (English)
-  lib/
-    brand.ts           App name, owner and links
-    data.ts            Data schema and loader
-    sources.ts         Filtering, shuffling and sorting
+    ui.ts              Languages and all UI text
+    utils.ts           getTranslations(), plurals and slots
+  hooks/               React hooks
+  lib/                 Data loading, shuffling, JSON-LD
+  consts.ts            Owner and external links
 design/                Sources for the social share images
-scripts/               Build helpers
 tests/                 Unit tests (node --test)
 ```
 
 ## Conventions
 
-- **Text** lives in `src/i18n/en.ts`, never in components. Write `{brand}` for
-  the app name.
-- **Brand** details live in `src/lib/brand.ts`.
-- **Pages** read their language from `Astro.currentLocale`. React components
-  take a `locale` prop.
+- **Text** lives in `src/i18n/ui.ts`, never in components. Keys are grouped by
+  area (`nav.home`, `shuffle.reset`); `{site}` fills in the site name.
+- **Astro components** call `getTranslations(Astro.currentLocale)` and use
+  `t("key", { vars })`. React islands call `getTranslations(defaultLang)`.
+- **Plurals** are `key.one` / `key.other` (Intl.PluralRules categories), read
+  with `t.count("count.sources", n)`.
+- **Markup inside a sentence** goes in a `{slot}`: split the string with
+  `slots()` and render odd items as the element.
 - **UI** uses the shadcn components in `src/components/ui` and their variants.
   Use Tailwind utilities for layout and keep theme tokens in
   `src/styles/global.css`.
 
 ### Adding a language
 
-1. Add it to `languages` in `src/i18n/locales.ts`.
-2. Add `src/i18n/{code}.ts` and register it in `src/i18n/ui.ts`.
-3. Optionally add legal copy in `src/components/legal/*/{code}.astro`
-   (English is used otherwise).
+1. Add it to `languages` in `src/i18n/ui.ts` and give it strings in `ui`.
+   Missing keys fall back to English.
+2. Add `src/pages/[lang]/` routes for it (Astro i18n prefixes every language but
+   English) and pass the locale to React islands as a prop.
+3. Translate the MDX prose pages under the same prefix.
 
 ## License
 

@@ -1,6 +1,13 @@
 ---
 import Redirect from "@/components/redirect.astro"
 import { getSources } from "@/lib/data"
+import { getTranslations } from "@/i18n/utils"
+
+const t = getTranslations(Astro.currentLocale)
 ---
 
-<Redirect title="Shuffle" sources={await getSources()} savedFilters />
+<Redirect
+  title={t("shuffle.button")}
+  sources={await getSources()}
+  savedFilters
+/>

@@ -22,6 +22,7 @@ import {
   type TierInfo,
 } from "@/lib/shuffle"
 import { hostOf } from "@/lib/utils"
+import { defaultLang, getTranslations, slots } from "@/i18n/utils"
 
 export type RedirectSource = Pick<
   Source,
@@ -43,6 +44,7 @@ export function RedirectCard({
   tier?: TierInfo
   loading?: boolean
 }) {
+  const t = getTranslations(defaultLang)
   const shown = !loading && source && tier
   return (
     <Empty className={frame}>
@@ -51,7 +53,7 @@ export function RedirectCard({
           <Spinner className="size-8 text-primary" aria-hidden="true" />
         </EmptyMedia>
         <EmptyTitle className="font-heading text-3xl font-semibold">
-          <h1>Redirecting…</h1>
+          <h1>{t("redirect.title")}</h1>
         </EmptyTitle>
       </EmptyHeader>
       <EmptyContent className="gap-4">
@@ -85,10 +87,15 @@ export function RedirectCard({
           )}
         </div>
         <EmptyDescription>
-          If you don't wish to wait,{" "}
-          <a href={source?.url ?? "/"} className="break-all">
-            go now
-          </a>
+          {slots(t("redirect.wait")).map((part, index) =>
+            index % 2 ? (
+              <a key={index} href={source?.url ?? "/"} className="break-all">
+                {t("redirect.goNow")}
+              </a>
+            ) : (
+              part
+            )
+          )}
         </EmptyDescription>
       </EmptyContent>
     </Empty>
@@ -106,6 +113,7 @@ export function Redirect({
   /** Use the visitor's saved filters. */
   savedFilters?: boolean
 }) {
+  const t = getTranslations(defaultLang)
   // Rendered with client:only, so localStorage is available here.
   const [pick] = usePick(() => {
     if (!savedFilters) return pickSource(sources)
@@ -125,13 +133,13 @@ export function Redirect({
       <Empty className={frame}>
         <EmptyHeader>
           <EmptyTitle className="font-heading text-3xl font-semibold">
-            <h1>No sources match</h1>
+            <h1>{t("shuffle.noMatch")}</h1>
           </EmptyTitle>
-          <EmptyDescription>Try more tiers or fewer filters.</EmptyDescription>
+          <EmptyDescription>{t("shuffle.noMatchHint")}</EmptyDescription>
         </EmptyHeader>
         <EmptyContent>
           <a href="/" className={buttonVariants()}>
-            Change your filters
+            {t("redirect.changeFilters")}
           </a>
         </EmptyContent>
       </Empty>

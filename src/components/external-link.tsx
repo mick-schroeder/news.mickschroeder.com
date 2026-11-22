@@ -3,6 +3,7 @@ import type { VariantProps } from "class-variance-authority"
 import { ExternalLink as ExternalLinkIcon } from "lucide-react"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
+import { defaultLang, getTranslations } from "@/i18n/utils"
 
 /** A link to another site: opens in a new tab, with the external icon. Styled as a button when `button` is set. */
 export function ExternalLink({
@@ -11,6 +12,7 @@ export function ExternalLink({
   button,
   ...props
 }: ComponentProps<"a"> & { button?: VariantProps<typeof buttonVariants> }) {
+  const t = getTranslations(defaultLang)
   return (
     <a
       target="_blank"
@@ -27,7 +29,7 @@ export function ExternalLink({
           aria-hidden="true"
         />
       )}
-      <span className="sr-only">(opens in a new tab)</span>
+      <span className="sr-only">{t("link.newTab")}</span>
     </a>
   )
 }

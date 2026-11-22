@@ -2,6 +2,7 @@
 import { Redirect, RedirectCard } from "@/components/redirect-card"
 import Layout from "@/layouts/main.astro"
 import { getTiers } from "@/lib/data"
+import { getTranslations, slots } from "@/i18n/utils"
 import type { Source } from "@/lib/shuffle"
 
 interface Props {
@@ -20,6 +21,7 @@ const data = sources.map(({ title, url, icon, tier, tags }) => ({
   tags,
 }))
 const tiers = await getTiers()
+const t = getTranslations(Astro.currentLocale)
 ---
 
 <Layout title={title} description={title} noindex>
@@ -34,11 +36,15 @@ const tiers = await getTiers()
     </Redirect>
     <noscript>
       <p class="mt-4 text-muted-foreground">
-        Shuffling needs JavaScript.{" "}
-        <a href="/" class="underline">
-          Go home
-        </a>
-        .
+        {slots(t("redirect.noscript")).map((part, index) =>
+          index % 2 ? (
+            <a href="/" class="underline">
+              {t("redirect.goHome")}
+            </a>
+          ) : (
+            part
+          )
+        )}
       </p>
     </noscript>
   </div>

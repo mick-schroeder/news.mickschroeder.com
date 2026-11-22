@@ -4,22 +4,24 @@ import PageHeader from "@/components/page-header.astro"
 import Layout from "@/layouts/main.astro"
 import { getTags } from "@/lib/data"
 import { tagKinds } from "@/lib/tag-kinds"
+import { getTranslations } from "@/i18n/utils"
 
+const t = getTranslations(Astro.currentLocale)
 const tags = await getTags()
 const groups = tagKinds
   .map((kind) => ({
-    title: kind.plural,
-    tags: tags.filter((tag) => tag.kind === kind.id),
+    title: t(`kind.${kind}.other`),
+    tags: tags.filter((tag) => tag.kind === kind),
   }))
   .filter((group) => group.tags.length)
 ---
 
 <Layout
-  title="Tags | News Shuffle"
-  description="Browse News Shuffle sources by tag."
-  crumbs={[{ name: "Tags", path: "/tags/" }]}
+  title={t("page.title", { title: t("nav.tags") })}
+  description={t("tags.description")}
+  crumbs={[{ name: t("nav.tags"), path: "/tags/" }]}
 >
-  <PageHeader title="Tags" />
+  <PageHeader title={t("nav.tags")} />
   <div class="space-y-8">
     {groups.map((group) => (
       <section>

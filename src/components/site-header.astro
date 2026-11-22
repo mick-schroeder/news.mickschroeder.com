@@ -2,13 +2,14 @@
 import { Shuffle } from "lucide-react"
 import { ModeToggle } from "@/components/mode-toggle"
 import { SiteNav } from "@/components/site-nav"
-import { SITE_TITLE } from "@/consts"
+import { getTranslations } from "@/i18n/utils"
 
+const t = getTranslations(Astro.currentLocale)
 const links = [
-  { href: "/", label: "Home" },
-  { href: "/sources/", label: "Sources" },
-  { href: "/tags/", label: "Tags" },
-  { href: "/about/", label: "About" },
+  { href: "/", label: t("nav.home") },
+  { href: "/sources/", label: t("nav.sources") },
+  { href: "/tags/", label: t("nav.tags") },
+  { href: "/about/", label: t("nav.about") },
 ]
 const path = Astro.url.pathname
 ---
@@ -28,7 +29,7 @@ const path = Astro.url.pathname
         />
       </span>
       <span class="font-logo text-3xl leading-none whitespace-nowrap sm:text-6xl">
-        {SITE_TITLE}
+        {t("site.title")}
       </span>
     </a>
     <div class="justify-self-end">
@@ -36,7 +37,7 @@ const path = Astro.url.pathname
     </div>
   </div>
   <SiteNav
-    label="Main"
+    label={t("nav.main")}
     links={links}
     path={path}
     className="border-t border-b-4 border-double border-foreground/25 py-1.5"
@@ -48,7 +49,7 @@ const path = Astro.url.pathname
   const date = document.getElementById("masthead-date") as HTMLTimeElement
   const now = new Date()
   date.dateTime = now.toISOString().slice(0, 10)
-  date.textContent = now.toLocaleDateString("en", {
+  date.textContent = now.toLocaleDateString(document.documentElement.lang, {
     weekday: "long",
     month: "long",
     day: "numeric",

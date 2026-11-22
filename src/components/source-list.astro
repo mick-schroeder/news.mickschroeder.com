@@ -3,6 +3,7 @@ import { SourceIcon } from "@/components/source-icon"
 import { tierColors } from "@/components/tier-badge"
 import { Card } from "@/components/ui/card"
 import type { Source, TierInfo } from "@/lib/shuffle"
+import { getTranslations } from "@/i18n/utils"
 
 interface Props {
   sources: Source[]
@@ -10,6 +11,7 @@ interface Props {
 }
 
 const { sources, tiers } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const rows = tiers
   .map((tier) => ({
     tier,
@@ -24,14 +26,17 @@ const rows = tiers
     <section
       id={`tier-${tier.id.toLowerCase()}`}
       class="flex scroll-mt-4 border-b last:border-b-0"
-      aria-label={`Tier ${tier.id}: ${tier.title}`}
+      aria-label={t("tier.label", { id: tier.id, title: tier.title })}
     >
       <div
         class:list={[
           "flex w-16 shrink-0 items-center justify-center text-4xl font-black text-black sm:w-24 sm:text-5xl",
           tierColors[tier.id],
         ]}
-        title={`${tier.title}. ${tier.description}`}
+        title={t("tier.hint", {
+          title: tier.title,
+          description: tier.description,
+        })}
       >
         {tier.id}
       </div>

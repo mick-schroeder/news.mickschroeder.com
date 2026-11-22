@@ -5,6 +5,7 @@ import { SourceCard } from "@/components/source-card"
 import { ExternalLink } from "@/components/external-link"
 import { Button } from "@/components/ui/button"
 import { usePick } from "@/hooks/use-pick"
+import { defaultLang, getTranslations } from "@/i18n/utils"
 import {
   Empty,
   EmptyContent,
@@ -36,6 +37,7 @@ export function Shuffle({
   tags: Tag[]
   tiers: TierInfo[]
 }) {
+  const t = getTranslations(defaultLang)
   // Rendered with client:only, so localStorage is available here.
   const defaults = getDefaultFilters(tiers)
   const [filters, setFilters] = useState(() =>
@@ -79,7 +81,7 @@ export function Shuffle({
         onClick={pickAgain}
       >
         <ShuffleIcon data-icon="inline-start" aria-hidden="true" />
-        Shuffle
+        {t("shuffle.button")}
       </Button>
       <ExternalLink
         href={source.url}
@@ -87,7 +89,7 @@ export function Shuffle({
         aria-disabled={loading}
         onClick={open}
       >
-        Open
+        {t("shuffle.open")}
       </ExternalLink>
     </>
   )
@@ -102,28 +104,28 @@ export function Shuffle({
       />
       <div className="-mt-3 flex items-center justify-center gap-2 text-sm text-muted-foreground">
         <span aria-live="polite">
-          {matching.length === 1 ? "1 source" : `${matching.length} sources`}
+          {t.count("count.sources", matching.length)}
         </span>
         <span aria-hidden="true">·</span>
         <TagMenu
-          label="Feeds"
-          any="All feeds"
+          label={t("kind.feed.other")}
+          any={t("shuffle.allFeeds")}
           tags={feeds}
           selected={filters.feed}
           onChange={(feed) => update({ ...filters, feed })}
           trigger={<Button variant="ghost" size="sm" />}
         >
           {filters.feed.length
-            ? `${filters.feed.length} feed${filters.feed.length > 1 ? "s" : ""}`
-            : "All feeds"}
+            ? t.count("count.feeds", filters.feed.length)
+            : t("shuffle.allFeeds")}
           <ChevronDown data-icon="inline-end" aria-hidden="true" />
         </TagMenu>
         {!isDefault && (
           <Button
             variant="ghost"
             size="icon-sm"
-            aria-label="Reset filters"
-            title="Reset filters"
+            aria-label={t("shuffle.reset")}
+            title={t("shuffle.reset")}
             onClick={() => update(defaults)}
           >
             <RotateCcw aria-hidden="true" />
@@ -146,14 +148,12 @@ export function Shuffle({
         ) : (
           <Empty className="border">
             <EmptyHeader>
-              <EmptyTitle>No sources match</EmptyTitle>
-              <EmptyDescription>
-                Try more tiers or fewer filters.
-              </EmptyDescription>
+              <EmptyTitle>{t("shuffle.noMatch")}</EmptyTitle>
+              <EmptyDescription>{t("shuffle.noMatchHint")}</EmptyDescription>
             </EmptyHeader>
             <EmptyContent>
               <Button variant="outline" onClick={() => update(defaults)}>
-                Reset filters
+                {t("shuffle.reset")}
               </Button>
             </EmptyContent>
           </Empty>

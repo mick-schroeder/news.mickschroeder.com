@@ -6,6 +6,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { defaultLang, getTranslations } from "@/i18n/utils"
 
 type Theme = "light" | "dark" | "system"
 
@@ -26,23 +27,26 @@ function setTheme(theme: Theme) {
 
 /** From shadcn's Astro dark mode guide. */
 export function ModeToggle() {
+  const t = getTranslations(defaultLang)
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        render={<Button variant="ghost" size="icon" aria-label="Theme" />}
+        render={
+          <Button variant="ghost" size="icon" aria-label={t("theme.label")} />
+        }
       >
         <Sun className="scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
         <Moon className="absolute scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">
         <DropdownMenuItem onClick={() => setTheme("light")}>
-          Light
+          {t("theme.light")}
         </DropdownMenuItem>
         <DropdownMenuItem onClick={() => setTheme("dark")}>
-          Dark
+          {t("theme.dark")}
         </DropdownMenuItem>
         <DropdownMenuItem onClick={() => setTheme("system")}>
-          System
+          {t("theme.system")}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

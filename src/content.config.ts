@@ -24,7 +24,7 @@ const tags = defineCollection({
   schema: z.object({
     order: z.number(),
     title: z.string(),
-    kind: z.enum(tagKinds.map((kind) => kind.id)),
+    kind: z.enum(tagKinds),
     description: z.string(),
     /** Lucide icon name. */
     icon: z.string().optional(),

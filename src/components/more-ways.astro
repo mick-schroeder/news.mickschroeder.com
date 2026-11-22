@@ -5,8 +5,8 @@ import { SourceIcon } from "@/components/source-icon"
 import { TagIcon } from "@/components/tag-icon"
 import { buttonVariants } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
-import { DATA_API_URL } from "@/consts"
-import { CODE_URL, EXTENSION_URL } from "@/consts"
+import { CODE_URL, DATA_API_URL, EXTENSION_URL } from "@/consts"
+import { getTranslations } from "@/i18n/utils"
 import type { Source, Tag } from "@/lib/shuffle"
 import { tagFill } from "@/lib/tag-colors"
 import { cn } from "@/lib/utils"
@@ -17,6 +17,7 @@ interface Props {
 }
 
 const { sources, tags } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const topics = tags.filter((tag) => tag.kind === "topic")
 // Sources come sorted by tier, so the first rows are the top ranked.
 const rows = [0, 1, 2].map((row) => sources.slice(row * 24, row * 24 + 24))
@@ -36,14 +37,14 @@ const fadeY =
 <section aria-labelledby="more" class="mx-auto mt-10 max-w-4xl">
   <Separator className="mb-10" />
   <h2 id="more" class="mb-4 text-2xl font-medium">
-    More from News Shuffle
+    {t("more.heading")}
   </h2>
   <div class="grid gap-4 sm:grid-cols-3">
     <BentoCard
       wide
       href="/sources/"
-      title={`${sources.length} sources`}
-      description="Every one ranked S to F in the tier list."
+      title={t.count("count.sources", sources.length)}
+      description={t("more.sources")}
     >
       <div class:list={["flex h-full flex-col justify-center gap-3", fadeX]}>
         {rows.map((row, index) => (
@@ -63,8 +64,8 @@ const fadeY =
 
     <BentoCard
       href={EXTENSION_URL}
-      title="Browser extension"
-      description="For Chrome. One click from your toolbar to a random website."
+      title={t("more.extension.title")}
+      description={t("more.extension.description")}
     >
       <div class="absolute inset-x-4 top-4 bottom-0 rounded-t-lg border border-b-0 bg-background">
         <div class="flex items-center gap-2 border-b px-3 py-2">
@@ -94,8 +95,8 @@ const fadeY =
     </BentoCard>
 
     <BentoCard
-      title="Bookmark it"
-      description="Drag Shuffle news to your bookmarks bar for a random source with your filters."
+      title={t("more.bookmark.title")}
+      description={t("more.bookmark.description")}
     >
       <div class="flex h-full items-center justify-center">
         <a
@@ -107,15 +108,15 @@ const fadeY =
           )}
         >
           <GripVertical data-icon="inline-start" aria-hidden="true" />
-          Shuffle news
+          {t("more.bookmark.button")}
         </a>
       </div>
     </BentoCard>
 
     <BentoCard
       wide
-      title="Shuffle a topic"
-      description="Each one opens a random source on that topic."
+      title={t("more.topics.title")}
+      description={t("more.topics.description")}
     >
       <div class="flex h-full flex-wrap content-center justify-center gap-2 p-4">
         {topics.map((tag) => (
@@ -138,8 +139,8 @@ const fadeY =
     <BentoCard
       wide
       href={DATA_API_URL}
-      title="Data API"
-      description="Every source, tag and tier as public JSON. No key needed."
+      title={t("more.api.title")}
+      description={t("more.api.description")}
     >
       <div class:list={["h-full", fadeY]}>
         <pre class="animate-marquee-up px-4 font-mono text-xs leading-relaxed text-muted-foreground motion-reduce:animate-none"><code>{sample}{"\n"}{sample}</code></pre>
@@ -148,8 +149,8 @@ const fadeY =
 
     <BentoCard
       href={CODE_URL}
-      title="Open source"
-      description="The site and its data are on GitHub."
+      title={t("more.code.title")}
+      description={t("more.code.description")}
     >
       <div class="flex h-full items-center justify-center">
         <!-- GitHub's mark -->

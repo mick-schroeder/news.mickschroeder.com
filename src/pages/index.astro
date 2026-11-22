@@ -5,15 +5,16 @@ import { SourceCard } from "@/components/source-card"
 import { Skeleton } from "@/components/ui/skeleton"
 import Layout from "@/layouts/main.astro"
 import { getSources, getTags, getTiers } from "@/lib/data"
-import { SITE_DESCRIPTION, SITE_TITLE } from "@/consts"
+import { getTranslations, slots } from "@/i18n/utils"
 
 const sources = (await getSources()).map(({ similar: _, ...source }) => source)
 const tags = await getTags()
 const tiers = await getTiers()
+const t = getTranslations(Astro.currentLocale)
 ---
 
-<Layout title={SITE_TITLE} description={SITE_DESCRIPTION}>
-  <h1 class="sr-only">{SITE_TITLE}</h1>
+<Layout title={t("site.title")} description={t("site.description")}>
+  <h1 class="sr-only">{t("site.title")}</h1>
   <Shuffle client:only="react" sources={sources} tags={tags} tiers={tiers}>
     <div slot="fallback" class="mx-auto flex max-w-4xl flex-col gap-6 pt-2">
       <Skeleton className="mx-auto h-10 w-4/5" />
@@ -28,11 +29,15 @@ const tiers = await getTiers()
   </Shuffle>
   <noscript>
     <p class="mx-auto max-w-xl text-muted-foreground">
-      Shuffling needs JavaScript. You can still{" "}
-      <a href="/sources/" class="underline">
-        browse every source
-      </a>
-      .
+      {slots(t("shuffle.noscript")).map((part, index) =>
+        index % 2 ? (
+          <a href="/sources/" class="underline">
+            {t("shuffle.noscriptLink")}
+          </a>
+        ) : (
+          part
+        )
+      )}
     </p>
   </noscript>
   <MoreWays sources={sources} tags={tags} />

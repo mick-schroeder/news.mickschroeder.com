@@ -1,6 +1,4 @@
-export const SITE_TITLE = "News Shuffle"
-export const SITE_DESCRIPTION =
-  "Shuffle to a random news site, filtered by topic, region, feed and tier."
+// UI text lives in src/i18n/ui.ts.
 export const OWNER = {
   name: "Mick Schroeder, LLC",
   url: "https://mickschroeder.com/",

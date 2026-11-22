@@ -9,6 +9,7 @@ import Layout from "@/layouts/main.astro"
 import { getSources, getTags, getTiers } from "@/lib/data"
 import { itemList } from "@/lib/json-ld"
 import { cn, hostOf } from "@/lib/utils"
+import { getTranslations } from "@/i18n/utils"
 
 export async function getStaticPaths() {
   return (await getTags()).map((tag) => ({
@@ -20,6 +21,7 @@ export async function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>
 
 const { tag } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const sources = (await getSources()).filter((source) =>
   source.tags.includes(tag.id)
 )
@@ -31,11 +33,11 @@ const items = sources.map((source) => ({
 ---
 
 <Layout
-  title={`${tag.title} | News Shuffle`}
+  title={t("page.title", { title: tag.title })}
   description={tag.description}
   jsonLd={[itemList(items)]}
   crumbs={[
-    { name: "Tags", path: "/tags/" },
+    { name: t("nav.tags"), path: "/tags/" },
     { name: tag.title, path: Astro.url.pathname },
   ]}
 >
@@ -68,7 +70,7 @@ const items = sources.map((source) => ({
         )}
       >
         <Shuffle data-icon="inline-start" aria-hidden="true" />
-        Shuffle {tag.title}
+        {t("shuffle.tag", { tag: tag.title })}
       </a>
     </div>
   </TagTile>

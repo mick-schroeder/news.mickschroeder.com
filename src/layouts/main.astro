@@ -3,6 +3,7 @@ import BaseHead, { type Props as HeadProps } from "@/components/base-head.astro"
 import { PageBreadcrumb } from "@/components/page-breadcrumb"
 import SiteFooter from "@/components/site-footer.astro"
 import SiteHeader from "@/components/site-header.astro"
+import { getTranslations } from "@/i18n/utils"
 import { breadcrumbs } from "@/lib/json-ld"
 import "@/styles/global.css"
 
@@ -12,13 +13,14 @@ export interface Props extends HeadProps {
 }
 
 const { crumbs, jsonLd = [], ...head } = Astro.props
+const t = getTranslations(Astro.currentLocale)
 const trail = crumbs && [
-  { name: "Home", url: Astro.site! },
+  { name: t("nav.home"), url: Astro.site! },
   ...crumbs.map(({ name, path }) => ({ name, url: new URL(path, Astro.site) })),
 ]
 ---
 
-<html lang="en">
+<html lang={t.lang}>
   <head>
     <BaseHead
       {...head}
