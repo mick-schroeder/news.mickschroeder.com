@@ -698,7 +698,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-11-29T15:40:49.118Z"
   },
   {
     "id": "euronews",
@@ -3345,8 +3346,7 @@
     "tags": [
       "american",
       "gaming"
-    ],
-    "flaggedForRetiringAt": "2026-11-28T15:39:44.438Z"
+    ]
   },
   {
     "id": "themirror",
@@ -3428,8 +3428,7 @@
     "tags": [
       "american",
       "news"
-    ],
-    "flaggedForRetiringAt": "2026-11-25T17:22:55.515Z"
+    ]
   },
   {
     "id": "benzinga",
@@ -3880,6 +3879,52 @@
     "tags": [
       "culture",
       "american"
+    ]
+  },
+  {
+    "id": "ktla",
+    "title": "KTLA 5",
+    "url": "https://ktla.com/",
+    "description": "Los Angeles' long-running local news station, strong on breaking stories, car chases and morning-show cheer.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "meduza",
+    "title": "Meduza",
+    "url": "https://meduza.io/",
+    "description": "Independent Russian exile newsroom with an English edition, covering Russia and Ukraine with sharp, hard-won reporting.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "nbclosangeles",
+    "title": "NBC Los Angeles",
+    "url": "https://www.nbclosangeles.com/",
+    "description": "NBC's local station for Southern California, serving up traffic, wildfires, weather and whatever the Dodgers are up to.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "united24media",
+    "title": "UNITED24 Media",
+    "url": "https://united24media.com/",
+    "description": "Ukraine-focused English-language outlet reporting on the war, politics and defense tech from a decidedly Kyiv-side view.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics"
     ]
   }
 ]
