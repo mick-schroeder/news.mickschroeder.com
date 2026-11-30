@@ -698,8 +698,7 @@
     "tags": [
       "american",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-11-29T15:40:49.118Z"
+    ]
   },
   {
     "id": "euronews",
@@ -711,7 +710,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
   },
   {
     "id": "standard-co-uk",
@@ -1942,7 +1942,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
   },
   {
     "id": "sfgate",
@@ -3404,8 +3405,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-11-28T15:39:44.438Z"
+    ]
   },
   {
     "id": "quantamagazine",
@@ -3416,8 +3416,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-11-26T17:02:20.443Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3575,8 +3574,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-23T18:25:07.751Z"
+    ]
   },
   {
     "id": "theshortcut",
@@ -3925,6 +3923,19 @@
       "international",
       "news",
       "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
+  },
+  {
+    "id": "persuasion",
+    "title": "Persuasion",
+    "url": "https://www.persuasion.community/",
+    "description": "Yascha Mounk's pro-liberal-democracy publication, hosting essays and debate from many writers rather than one voice.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
     ]
   }
 ]
