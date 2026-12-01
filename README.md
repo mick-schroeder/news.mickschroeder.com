@@ -145,8 +145,6 @@ deployment. To try the built site locally on Cloudflare's runtime:
 `news.mickschroeder.com` was on AWS Amplify, with its data at
 `data.news.mickschroeder.com` (S3 + CloudFront). After the first deploy above:
 
-- In `src/content.config.ts`, point the fallback at this site (`SITE_URL`) instead
-  of `data.news.mickschroeder.com`.
 - Delete the Amplify app, and the `data.news` CloudFront distribution, the
   `popular-news-sites` S3 bucket, its certificate and Route 53 records, and the
   IAM user whose access key the old data repo used.

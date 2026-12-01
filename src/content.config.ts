@@ -2,14 +2,12 @@ import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 import { defineCollection, reference } from "astro:content"
 import { z } from "astro/zod"
+import { SITE_URL } from "@/consts"
 import { tagColorNames } from "@/lib/tag-colors"
 import { tagKinds } from "@/lib/tag-kinds"
 
 // `pnpm build:data` writes tonight's files to public/. Without them (local dev,
 // CI) the build uses the live files instead.
-// TODO: switch to SITE_URL from @/consts once news.mickschroeder.com serves
-// sources.json (after the first publish), before data.news is deleted.
-const LIVE_DATA_URL = "https://data.news.mickschroeder.com"
 const loadJson = async (file: string) => {
   try {
     return JSON.parse(
@@ -18,7 +16,7 @@ const loadJson = async (file: string) => {
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error
   }
-  const response = await fetch(`${LIVE_DATA_URL}/${file}`)
+  const response = await fetch(`${SITE_URL}/${file}`)
   if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`)
   return response.json()
 }
