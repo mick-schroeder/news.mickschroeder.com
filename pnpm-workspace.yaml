@@ -9,3 +9,6 @@ allowBuilds:
 overrides:
   # The lint toolchain still requests v10, while GHSA-g3hv-75wg-m249 is fixed in v11.
   minimatch@10.2.6: 11.0.1
+  # Security fixes for dependencies of the lint, shadcn and typography tooling.
+  cross-spawn@<7.1.0: ^7.1.0
+  postcss-selector-parser@<6.1.5: ^6.1.5
