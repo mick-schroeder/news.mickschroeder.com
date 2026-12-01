@@ -1,0 +1,79 @@
+name: publish
+
+# Builds tonight's sources and the site, and deploys them to Cloudflare Workers.
+# Runs nightly, on every push to main, or by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit pipeline/data
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # A failed feed or AI batch doesn't stop the build; it's counted in
+      # steps.data.outputs.problems and fails the job at the end.
+      - name: Build data
+        id: data
+        run: pnpm build:data
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional: unset uses the default in pipeline/config.ts
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+
+      - name: Build site
+        run: pnpm build
+        env:
+          GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
+          ADSENSE_CLIENT_ID: ${{ vars.ADSENSE_CLIENT_ID }}
+
+      # Uploads dist/ as a new version (wrangler.jsonc); it goes live all at once.
+      - name: Deploy to Cloudflare
+        run: pnpm exec wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Keeps tonight's verdicts even if deploying failed, so rejected sites
+      # aren't judged (and paid for) again.
+      - name: Save pipeline data
+        if: ${{ !cancelled() && steps.data.outcome == 'success' }}
+        run: |
+          if git diff --quiet -- pipeline/data/; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/data/
+          git commit -m "Update sources"
+          git pull --rebase
+          git push
+
+      # Deployed anyway; fail the job so GitHub sends an email.
+      - name: Report problems
+        if: ${{ steps.data.outputs.problems != '0' }}
+        run: |
+          echo "::error::${{ steps.data.outputs.problems }} problems building data; see the Build data step"
+          exit 1

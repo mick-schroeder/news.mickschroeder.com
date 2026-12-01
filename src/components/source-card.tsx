@@ -25,7 +25,7 @@ export function SourceCard({
   children,
 }: {
   source?: Omit<Source, "similar">
-  tier?: TierInfo
+  tier?: TierInfo | undefined
   /** The source's tags. */
   tags?: Tag[]
   loading?: boolean

@@ -41,7 +41,7 @@ export function RedirectCard({
   loading = false,
 }: {
   source?: RedirectSource
-  tier?: TierInfo
+  tier?: TierInfo | undefined
   loading?: boolean
 }) {
   const t = getTranslations(defaultLang)

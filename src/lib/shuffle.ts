@@ -9,8 +9,8 @@ export type Tag = {
   title: string
   kind: TagKind
   description: string
-  url?: string
-  color?: TagColor
+  url?: string | undefined
+  color?: TagColor | undefined
   /** Lucide icon data, looked up from the tag's icon name at build. */
   iconNode?: IconNode
   /** Country flag SVG, looked up from the tag's country at build. */

@@ -19,6 +19,8 @@ const adsense = production && Astro.props.ads ? ADSENSE_CLIENT_ID : undefined
 {(ga4 || adsense) && <script is:inline define:vars={{ consentRegions }}>
   window.dataLayer = window.dataLayer || []
   window.gtag = function () {
+    // gtag.js needs the arguments object itself, not an array.
+    // eslint-disable-next-line prefer-rest-params
     dataLayer.push(arguments)
   }
   const consent = (value) => ({

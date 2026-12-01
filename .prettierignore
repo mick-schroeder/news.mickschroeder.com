@@ -1,6 +1,9 @@
-node_modules/
-coverage/
-.pnpm-store/
 pnpm-lock.yaml
-package-lock.json
-yarn.lock
+dist/
+.astro/
+public/sources.json
+public/tags.json
+public/tiers.json
+pipeline/data/
+pipeline/out/
+.claude/

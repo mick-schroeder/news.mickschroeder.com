@@ -31,6 +31,7 @@ const en = {
   "theme.system": "System",
 
   "footer.privacyChoices": "Privacy and cookie settings",
+  "footer.moreSites": "More sites",
   "link.newTab": "(opens in a new tab)",
 
   "kind.topic.one": "Topic",

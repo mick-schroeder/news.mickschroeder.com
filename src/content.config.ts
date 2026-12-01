@@ -1,17 +1,30 @@
+import { readFile } from "node:fs/promises"
+import { join } from "node:path"
 import { defineCollection, reference } from "astro:content"
-import { DATA_URL } from "astro:env/server"
 import { z } from "astro/zod"
 import { tagColorNames } from "@/lib/tag-colors"
 import { tagKinds } from "@/lib/tag-kinds"
 
-const fetchJson = async (file: string) => {
-  const response = await fetch(`${DATA_URL}/${file}`)
+// `pnpm build:data` writes tonight's files to public/. Without them (local dev,
+// CI) the build uses the live files instead.
+// TODO: switch to SITE_URL from @/consts once news.mickschroeder.com serves
+// sources.json (after the first publish), before data.news is deleted.
+const LIVE_DATA_URL = "https://data.news.mickschroeder.com"
+const loadJson = async (file: string) => {
+  try {
+    return JSON.parse(
+      await readFile(join(process.cwd(), "public", file), "utf8")
+    )
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error
+  }
+  const response = await fetch(`${LIVE_DATA_URL}/${file}`)
   if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`)
   return response.json()
 }
 
 const tiers = defineCollection({
-  loader: () => fetchJson("tiers.json"),
+  loader: () => loadJson("tiers.json"),
   schema: z.object({
     order: z.number(),
     title: z.string(),
@@ -20,7 +33,7 @@ const tiers = defineCollection({
 })
 
 const tags = defineCollection({
-  loader: () => fetchJson("tags.json"),
+  loader: () => loadJson("tags.json"),
   schema: z.object({
     order: z.number(),
     title: z.string(),
@@ -39,7 +52,7 @@ const tags = defineCollection({
 })
 
 const sources = defineCollection({
-  loader: () => fetchJson("sources.json"),
+  loader: () => loadJson("sources.json"),
   schema: z.object({
     title: z.string(),
     url: z.url(),

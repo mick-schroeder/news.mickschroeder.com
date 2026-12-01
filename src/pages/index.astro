@@ -7,7 +7,11 @@ import Layout from "@/layouts/main.astro"
 import { getSources, getTags, getTiers } from "@/lib/data"
 import { getTranslations, slots } from "@/i18n/utils"
 
-const sources = (await getSources()).map(({ similar: _, ...source }) => source)
+const sources = (await getSources()).map((source) => {
+  const { similar, ...rest } = source
+  void similar
+  return rest
+})
 const tags = await getTags()
 const tiers = await getTiers()
 const t = getTranslations(Astro.currentLocale)

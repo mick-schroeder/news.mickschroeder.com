@@ -14,4 +14,8 @@ Under the following terms:
 
 Full legal text: https://creativecommons.org/licenses/by-nc/4.0/
 
+The published data (`sources.json`, `tags.json` and `tiers.json`, including the AI-written descriptions) is instead licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "News Shuffle"
+with a link to https://news.mickschroeder.com.
+
 Note: Logos, trademarks, and media assets may be excluded and remain All Rights Reserved unless explicitly licensed otherwise.
