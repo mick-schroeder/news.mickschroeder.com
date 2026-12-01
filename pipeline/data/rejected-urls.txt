@@ -85,3 +85,6 @@ https://www.natesilver.net/
 https://scedc.caltech.edu/
 https://www.citationneeded.news/
 https://www.apple.com/newsroom/
+https://www.journaldemontreal.com/  # not in English
+https://www.ledevoir.com/  # not in English
+https://www.lapresse.ca/  # not in English

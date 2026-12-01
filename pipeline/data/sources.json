@@ -1942,8 +1942,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
+    ]
   },
   {
     "id": "sfgate",
@@ -3416,7 +3415,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
   },
   {
     "id": "abc7ny",
@@ -3427,7 +3427,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
   },
   {
     "id": "benzinga",
@@ -3574,7 +3575,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
   },
   {
     "id": "theshortcut",
@@ -3585,8 +3587,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-11-21T14:42:36.763Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -3648,8 +3649,7 @@
       "international",
       "business",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-19T15:48:24.656Z"
+    ]
   },
   {
     "id": "thestar",
@@ -3911,7 +3911,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
   },
   {
     "id": "united24media",
@@ -3935,6 +3936,443 @@
     "tags": [
       "american",
       "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "1news",
+    "title": "1News",
+    "url": "https://www.1news.co.nz/",
+    "description": "New Zealand's TVNZ news arm, delivering the day's headlines from Auckland to Invercargill with a broadcaster's polish.",
+    "tier": "B",
+    "tags": [
+      "new-zealand",
+      "news"
+    ]
+  },
+  {
+    "id": "abc",
+    "title": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/",
+    "description": "Australia's public broadcaster, the go-to for national news, rolling coverage and the odd bushfire update.",
+    "tier": "A",
+    "tags": [
+      "australian",
+      "news",
+      "international"
+    ]
+  },
+  {
+    "id": "belfasttelegraph",
+    "title": "Belfast Telegraph",
+    "url": "https://www.belfasttelegraph.co.uk/",
+    "description": "Northern Ireland's big daily, covering Stormont, sport and local life with plenty of Belfast character.",
+    "tier": "B",
+    "tags": [
+      "irish",
+      "british",
+      "news"
+    ]
+  },
+  {
+    "id": "bellingcat",
+    "title": "Bellingcat",
+    "url": "https://www.bellingcat.com/",
+    "description": "Open-source sleuths who crack conflicts and cover-ups from satellite images and social media breadcrumbs.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "calgaryherald",
+    "title": "Calgary Herald",
+    "url": "https://calgaryherald.com/",
+    "description": "Alberta's city daily for oil patch business, Flames hockey and Stampede season news.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "news"
+    ]
+  },
+  {
+    "id": "cbc",
+    "title": "CBC News",
+    "url": "https://www.cbc.ca/news",
+    "description": "Canada's public broadcaster and the default place for coast-to-coast national news.",
+    "tier": "A",
+    "tags": [
+      "canadian",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "crikey",
+    "title": "Crikey",
+    "url": "https://www.crikey.com.au/",
+    "description": "Australia's independent, cheeky political and media commentary outlet that loves poking at the powerful.",
+    "tier": "C",
+    "tags": [
+      "australian",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "ctvnews",
+    "title": "CTV News",
+    "url": "https://www.ctvnews.ca/",
+    "description": "Canada's biggest private broadcaster, with national headlines and local updates from across the provinces.",
+    "tier": "A",
+    "tags": [
+      "canadian",
+      "news"
+    ]
+  },
+  {
+    "id": "dailyecho",
+    "title": "Daily Echo",
+    "url": "https://www.dailyecho.co.uk/",
+    "description": "Southampton and Hampshire local news, with plenty of Saints coverage and community stories.",
+    "tier": "D",
+    "tags": [
+      "british",
+      "news"
+    ]
+  },
+  {
+    "id": "dailyrecord",
+    "title": "Daily Record",
+    "url": "https://www.dailyrecord.co.uk/",
+    "description": "Scotland's red-top tabloid, big on football, crime and cheeky headlines.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "culture",
+      "sports"
+    ]
+  },
+  {
+    "id": "financialpost",
+    "title": "Financial Post",
+    "url": "https://financialpost.com/",
+    "description": "Canada's business paper, covering Bay Street, markets, energy and the loonie.",
+    "tier": "B",
+    "tags": [
+      "canadian",
+      "business"
+    ]
+  },
+  {
+    "id": "flightglobal",
+    "title": "Flight Global",
+    "url": "https://www.flightglobal.com/",
+    "description": "Aviation trade bible tracking airlines, airframes and defence aerospace for plane nerds and industry insiders.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "business",
+      "tech"
+    ]
+  },
+  {
+    "id": "globalnews",
+    "title": "Global News",
+    "url": "https://globalnews.ca/",
+    "description": "Canadian national broadcaster's website with local station coverage and a steady stream of breaking stories.",
+    "tier": "B",
+    "tags": [
+      "canadian",
+      "news"
+    ]
+  },
+  {
+    "id": "heraldscotland",
+    "title": "The Herald (Scotland)",
+    "url": "https://www.heraldscotland.com/",
+    "description": "Glasgow-based national daily with deep Scottish politics, business and arts coverage.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "hilltimes",
+    "title": "The Hill Times",
+    "url": "https://www.hilltimes.com/",
+    "description": "Ottawa's political weekly, essential reading for Parliament Hill insiders and lobbyists.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "politics"
+    ]
+  },
+  {
+    "id": "lrb",
+    "title": "London Review of Books",
+    "url": "https://www.lrb.co.uk/",
+    "description": "Fortnightly home of long, brainy essays on politics, history and books, best read with tea.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "culture",
+      "politics"
+    ]
+  },
+  {
+    "id": "mcgilldaily",
+    "title": "McGill Daily",
+    "url": "https://www.mcgilldaily.com/",
+    "description": "Student paper from Montreal's McGill University, left-leaning and campus-focused.",
+    "tier": "D",
+    "tags": [
+      "canadian",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "montrealgazette",
+    "title": "Montreal Gazette",
+    "url": "https://montrealgazette.com/",
+    "description": "Montreal's English-language daily, covering Quebec politics, city life and the Canadiens.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "news"
+    ]
+  },
+  {
+    "id": "nationalpost",
+    "title": "National Post",
+    "url": "https://nationalpost.com/",
+    "description": "Canada's conservative-leaning national daily, with brisk opinion and politics coverage.",
+    "tier": "B",
+    "tags": [
+      "canadian",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "newsletter",
+    "title": "Belfast News Letter",
+    "url": "https://www.newsletter.co.uk/",
+    "description": "One of the world's oldest English-language papers, with a unionist perspective on Northern Ireland.",
+    "tier": "C",
+    "tags": [
+      "irish",
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "nzherald",
+    "title": "NZ Herald",
+    "url": "https://www.nzherald.co.nz/",
+    "description": "Auckland-based New Zealand daily, the country's biggest paper for national news, business and rugby.",
+    "tier": "B",
+    "tags": [
+      "new-zealand",
+      "news"
+    ]
+  },
+  {
+    "id": "ottawacitizen",
+    "title": "Ottawa Citizen",
+    "url": "https://ottawacitizen.com/",
+    "description": "The capital's daily, strong on Parliament Hill, federal bureaucracy and local Ottawa news.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "private-eye",
+    "title": "Private Eye",
+    "url": "https://www.private-eye.co.uk/",
+    "description": "Britain's fearless satirical fortnightly, mixing sharp jokes with serious investigations that irritate the establishment.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "quillette",
+    "title": "Quillette",
+    "url": "https://quillette.com/",
+    "description": "Contrarian essays on culture, science and politics from writers who enjoy a good argument.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "culture",
+      "politics"
+    ]
+  },
+  {
+    "id": "rnz",
+    "title": "RNZ",
+    "url": "https://www.rnz.co.nz/news",
+    "description": "New Zealand's public radio broadcaster online, ad-free and reliable for national and Pacific news.",
+    "tier": "B",
+    "tags": [
+      "new-zealand",
+      "news"
+    ]
+  },
+  {
+    "id": "simpleflying",
+    "title": "Simple Flying",
+    "url": "https://simpleflying.com/",
+    "description": "Aviation news for planespotters and frequent flyers, from airline routes to new jets.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "business"
+    ]
+  },
+  {
+    "id": "spectator",
+    "title": "The Spectator",
+    "url": "https://www.spectator.co.uk/",
+    "description": "Britain's venerable conservative weekly, with witty, opinionated writing on politics and culture.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "politics",
+      "culture",
+      "international"
+    ]
+  },
+  {
+    "id": "straight",
+    "title": "The Georgia Straight",
+    "url": "https://www.straight.com/",
+    "description": "Vancouver's alt-weekly staple for local culture, events, food and politics.",
+    "tier": "D",
+    "tags": [
+      "canadian",
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "stuff",
+    "title": "Stuff",
+    "url": "https://www.stuff.co.nz/",
+    "description": "New Zealand's big news site, with regional papers, national stories and plenty of Kiwi sport.",
+    "tier": "B",
+    "tags": [
+      "new-zealand",
+      "news"
+    ]
+  },
+  {
+    "id": "theglobeandmail",
+    "title": "The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/",
+    "description": "Canada's newspaper of record, serious about politics, business and long-form reporting.",
+    "tier": "A",
+    "tags": [
+      "canadian",
+      "news",
+      "business",
+      "politics"
+    ]
+  },
+  {
+    "id": "thenational",
+    "title": "The National",
+    "url": "https://www.thenational.scot/",
+    "description": "Scotland's pro-independence daily, covering Holyrood and Westminster through a Scottish lens.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "theoldie",
+    "title": "The Oldie",
+    "url": "https://www.theoldie.co.uk/",
+    "description": "Britain's gloriously grumpy magazine of nostalgia, wit and essays for the young at heart.",
+    "tier": "D",
+    "tags": [
+      "british",
+      "culture"
+    ]
+  },
+  {
+    "id": "thescottishsun",
+    "title": "The Scottish Sun",
+    "url": "https://www.thescottishsun.co.uk/",
+    "description": "Tabloid fun north of the border, with football gossip, crime stories and celebrity chatter.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "culture",
+      "sports"
+    ]
+  },
+  {
+    "id": "thestar-2",
+    "title": "Toronto Star",
+    "url": "https://www.thestar.com/",
+    "description": "Canada's largest daily, with a liberal editorial voice and strong coverage of the GTA.",
+    "tier": "B",
+    "tags": [
+      "canadian",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "torontosun",
+    "title": "Toronto Sun",
+    "url": "https://torontosun.com/",
+    "description": "Toronto's brash tabloid, with punchy headlines, conservative opinion and plenty of sports.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "news",
+      "sports",
+      "politics"
+    ]
+  },
+  {
+    "id": "vancouversun",
+    "title": "Vancouver Sun",
+    "url": "https://vancouversun.com/",
+    "description": "British Columbia's major daily, covering the West Coast from city hall to the legislature.",
+    "tier": "C",
+    "tags": [
+      "canadian",
+      "news"
+    ]
+  },
+  {
+    "id": "westerngazette",
+    "title": "Western Gazette",
+    "url": "https://westerngazette.ca/",
+    "description": "Student newspaper from Western University in London, Ontario, covering campus news and culture.",
+    "tier": "D",
+    "tags": [
+      "canadian",
+      "news",
       "culture"
     ]
   }
