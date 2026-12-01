@@ -1,0 +1,44 @@
+{
+  "name": "popular-news-sites",
+  "version": "0.1.0",
+  "description": "A list of popular news websites",
+  "main": "index.js",
+  "scripts": {
+    "test": "./bin/test",
+    "deploy": "./bin/deploy.js",
+    "refresh": "./bin/refresh.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mick-schroeder/popular-news-sites.git"
+  },
+  "author": "Mick Schroeder <contact@mickschroeder.com> (https://mickschroeder.com)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mick-schroeder/popular-news-sites/issues"
+  },
+  "homepage": "https://github.com/mick-schroeder/popular-news-sites",
+  "devDependencies": {
+    "eslint": "^10.14.0",
+    "mocha": "^11.0.1",
+    "neostandard": "^0.14.1"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "@aws-sdk/client-cloudfront": "^3.1167.0",
+    "@aws-sdk/client-s3": "^3.1166.0",
+    "cheerio": "^1.2.0",
+    "csv-parse": "^7.0.3",
+    "lodash": "^4.17.21",
+    "slugify": "^1.6.9",
+    "tldts": "^7.4.22",
+    "zod": "^4.6.7"
+  },
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "news"
+  ]
+}
