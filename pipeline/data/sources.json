@@ -3649,7 +3649,8 @@
       "international",
       "business",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-01T16:43:28.626Z"
   },
   {
     "id": "thestar",
@@ -4374,6 +4375,18 @@
       "canadian",
       "news",
       "culture"
+    ]
+  },
+  {
+    "id": "timesofisrael",
+    "title": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/",
+    "description": "Round-the-clock English coverage of Israel and the wider Middle East, from politics and security to society and culture.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
     ]
   }
 ]
