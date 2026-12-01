@@ -140,16 +140,6 @@ Response headers (security, caching, CORS for the JSON) are in
 deployment. To try the built site locally on Cloudflare's runtime:
 `pnpm build && pnpm exec wrangler dev`.
 
-### Moving off AWS (once)
-
-`news.mickschroeder.com` was on AWS Amplify, with its data at
-`data.news.mickschroeder.com` (S3 + CloudFront). After the first deploy above:
-
-- Delete the Amplify app, and the `data.news` CloudFront distribution, the
-  `popular-news-sites` S3 bucket, its certificate and Route 53 records, and the
-  IAM user whose access key the old data repo used.
-- Archive the `data.news.mickschroeder.com` GitHub repo.
-
 ## Develop
 
 Requires Node.js 24 and pnpm (`corepack enable`).
