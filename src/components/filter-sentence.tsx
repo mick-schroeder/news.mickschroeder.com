@@ -101,8 +101,9 @@ function TagSummary({
 }) {
   const picked = tags.filter((tag) => ids.includes(tag.id))
   if (!picked.length) return any
-  if (picked.length === 1)
-    return lower ? picked[0].title.toLowerCase() : picked[0].title
+  const [only] = picked
+  if (only && picked.length === 1)
+    return lower ? only.title.toLowerCase() : only.title
   const extra = picked.length - MAX_AVATARS
   return (
     <>
@@ -244,7 +245,7 @@ function TierRange({
   onChange,
 }: {
   tiers: TierInfo[]
-  range: number[]
+  range: [number, number]
   onChange: (ids: string[]) => void
 }) {
   const t = getTranslations(defaultLang)
@@ -262,7 +263,7 @@ function TierRange({
         thumbAlignment="center"
         value={range}
         onValueChange={(value) => {
-          const [from, to] = value as number[]
+          const [from, to] = value as [number, number]
           onChange(ids.slice(from, to + 1))
         }}
       />
@@ -328,7 +329,7 @@ export function FilterSentence({
   const ofKind = (kind: Facet) => tags.filter((tag) => tag.kind === kind)
 
   const ranks = filters.tier.map((id) => tiers.findIndex((t) => t.id === id))
-  const range = ranks.length
+  const range: [number, number] = ranks.length
     ? [Math.min(...ranks), Math.max(...ranks)]
     : [0, tiers.length - 1]
   const shown = tiers.slice(range[0], range[1] + 1)

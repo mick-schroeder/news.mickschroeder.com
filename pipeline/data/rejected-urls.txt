@@ -1,0 +1,87 @@
+https://krebsonsecurity.com/  # personal security blog
+https://www.ifixit.com/  # repair guides company site
+https://daringfireball.net/  # personal blog
+https://om.co/  # personal blog
+https://www.pewresearch.org/  # research/polling site
+https://newsletter.semianalysis.com/  # newsletter
+https://simonwillison.net/  # personal blog
+https://www.zetter-zeroday.com/  # personal newsletter
+https://www.dwarkesh.com/  # podcast
+https://washingtonsun.com/  # unknown site, unsure
+https://www.ms.now/  # duplicate of https://www.msnbc.com/
+https://www.publicnotice.co/  # newsletter-style, unsure
+https://popular.info/  # newsletter
+https://blog.fiftyplusone.news/  # newsletter/blog
+https://status.news/  # newsletter
+https://www.maristpoll.marist.edu/  # polling site
+https://www.stevevladeck.com/  # personal newsletter
+https://www.the-independent.com/  # duplicate of https://www.independent.co.uk/
+https://electionlawblog.org/  # personal blog
+https://www.doomsdayscenario.co/  # newsletter
+https://www.gallup.com/  # polling/research
+https://www.findinggravity.net/  # newsletter/blog
+https://dankennedy.net/  # personal blog
+https://www.newsmediaalliance.org/  # trade association
+https://knightfoundation.org/  # foundation
+https://www.amediaoperator.com/  # newsletter/blog
+https://www.cpj.org/  # advocacy organization
+https://cronkite.asu.edu/  # university site
+https://www.voxmedia.com/  # company site
+https://www.journalists.org/  # professional association
+https://investor.atmeta.com/  # company investor site
+https://www.lowpass.cc/  # newsletter
+https://www.yahoo.com/  # duplicate of https://news.yahoo.com/
+https://www.crazydaysandnights.net/  # personal blog
+https://www.huffingtonpost.com/  # duplicate of https://www.huffpost.com/
+https://www.thenewrepublic.com/  # duplicate of https://newrepublic.com/
+https://reason.org/  # Think tank foundation, not Reason magazine
+https://online.wsj.com/  # duplicate of https://www.wsj.com/
+https://www.dailymail.co.uk/  # duplicate of https://www.dailymail.com/home/index.html
+https://www.platformer.news/  # Single-author newsletter
+https://www.centerforpolitics.org/crystalball/  # University research center political analysis newsletter
+https://unemploymentlabs.com/  # unknown site, likely company/blog
+https://www.slowboring.com/  # Substack-style newsletter by one person
+https://www.fdd.org/  # think tank/research foundation
+https://www.flightaware.com/  # flight tracking tool, not news
+https://www.theargumentmag.com/
+https://www.liberalcurrents.com/
+https://thedesk.net/
+https://current.org/
+https://www.whats-on-netflix.com/
+https://www.socialmediatoday.com/
+https://www.the-sun.com/
+https://www.themirror.com/
+https://www.barrons.com/
+https://www.bild.de/  # not in English
+https://www.clarin.com/  # not in English
+https://www.welt.de/  # not in English
+https://www.zeit.de/  # not in English
+https://www.elmundo.es/  # not in English
+https://www.elnuevodia.com/  # not in English
+https://www1.folha.uol.com.br/  # not in English
+https://wyborcza.pl/  # not in English
+https://www.la-prensa.com.mx/  # not in English
+https://www.repubblica.it/  # not in English
+https://www.lance.com.br/  # not in English
+https://www.lefigaro.fr/  # not in English
+https://www.lemonde.fr/  # not in English
+https://www.lesoir.be/  # not in English
+https://www.omelete.com.br/  # not in English
+https://studyfinds.com/  # duplicate of https://studyfinds.org/
+https://stratechery.com/
+https://www.modelrepublic.org/
+https://subscriber.politicopro.com/
+https://earthquake.usgs.gov/
+https://www.heatherdelaneyreese.com/
+https://www.americanprogress.org/
+https://www.bbc.com/  # duplicate of https://www.bbc.co.uk/news
+https://nvidianews.nvidia.com/
+https://www.erininthemorning.com/
+https://tradersunion.com/
+https://americanresearchgroup.com/
+https://www.dhs.gov/
+https://scottaaronson.blog/
+https://www.natesilver.net/
+https://scedc.caltech.edu/
+https://www.citationneeded.news/
+https://www.apple.com/newsroom/

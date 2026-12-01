@@ -1,34 +1,35 @@
-# build output
-dist/
-# generated types
-.astro/
-
 # dependencies
 node_modules/
+.pnpm-store/
 
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+# build output
+dist/
+.astro/
+
+# nightly data, written by `pnpm build:data`
+public/sources.json
+public/tags.json
+public/tiers.json
+pipeline/out/
 
 # environment variables
 .env*
 !.env.example
 
+# logs
+*.log
 
-# macOS-specific files
+# editors and OS
+.idea/
 .DS_Store
 
-# jetbrains setting folder
-.idea/
+# private notes
+TODO.txt
+ARCHITECTURE.md
 
-# Local browser evidence
+# local browser evidence
 output/
 .playwright-cli/
 
-TODO.txt
-
-# pnpm store (Amplify cache)
-.pnpm-store/
-ARCHITECTURE.md
+# wrangler local state
+.wrangler/

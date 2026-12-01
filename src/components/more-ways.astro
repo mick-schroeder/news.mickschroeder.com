@@ -5,7 +5,7 @@ import { SourceIcon } from "@/components/source-icon"
 import { TagIcon } from "@/components/tag-icon"
 import { buttonVariants } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
-import { CODE_URL, DATA_API_URL, EXTENSION_URL } from "@/consts"
+import { CODE_URL, EXTENSION_URL, SOURCES_JSON_URL } from "@/consts"
 import { getTranslations } from "@/i18n/utils"
 import type { Source, Tag } from "@/lib/shuffle"
 import { tagFill } from "@/lib/tag-colors"
@@ -138,7 +138,7 @@ const fadeY =
 
     <BentoCard
       wide
-      href={DATA_API_URL}
+      href={SOURCES_JSON_URL}
       title={t("more.api.title")}
       description={t("more.api.description")}
     >

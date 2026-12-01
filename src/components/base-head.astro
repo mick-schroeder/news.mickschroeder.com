@@ -65,7 +65,9 @@ const image = new URL("/news-shuffle-share.jpg", Astro.site)
   let theme = null
   try {
     theme = localStorage.getItem("theme")
-  } catch {}
+  } catch {
+    // Storage blocked: follow the system.
+  }
   const dark =
     theme === "dark" ||
     (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches)

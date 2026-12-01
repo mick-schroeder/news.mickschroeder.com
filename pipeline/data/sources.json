@@ -1,0 +1,3941 @@
+[
+  {
+    "id": "mickschroeder",
+    "title": "Mick Schroeder",
+    "url": "https://mickschroeder.com",
+    "description": "The editor's own corner of the web, a small personal site that earns its spot by being seeded.",
+    "tier": "D",
+    "tags": [
+      "sponsor"
+    ]
+  },
+  {
+    "id": "phys",
+    "title": "Phys.org",
+    "url": "https://phys.org/",
+    "description": "A tireless firehose of university press releases and research findings, handy for pretending you read the journals.",
+    "tier": "B",
+    "tags": [
+      "science",
+      "international"
+    ]
+  },
+  {
+    "id": "politics-co-uk",
+    "title": "Politics.co.uk",
+    "url": "https://politics.co.uk",
+    "description": "Westminster's daily gossip and analysis, for readers who like their British politics with a side of procedure.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "politics"
+    ]
+  },
+  {
+    "id": "404media",
+    "title": "404 Media",
+    "url": "https://www.404media.co/",
+    "description": "Worker-owned tech reporting that digs into the weird, shady corners of the internet the big outlets skip.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "9to5mac",
+    "title": "9to5Mac",
+    "url": "https://9to5mac.com/",
+    "description": "Apple news around the clock, for people who refresh the page before every keynote.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "abcnews-go",
+    "title": "ABC News",
+    "url": "https://abcnews.go.com/",
+    "description": "Network news staple with Good Morning America energy and solid breaking coverage.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "advocate",
+    "title": "Advocate",
+    "url": "https://www.advocate.com/",
+    "description": "America's longtime LGBTQ+ news magazine, covering politics, culture and community with pride.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T12:03:58.138Z"
+  },
+  {
+    "id": "adweek",
+    "title": "Adweek",
+    "url": "https://www.adweek.com/",
+    "description": "Where marketers go to read about marketers, with Super Bowl ad season as its Super Bowl.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "africanews",
+    "title": "Africanews",
+    "url": "https://www.africanews.com/",
+    "description": "Pan-African news in English from the Euronews family, covering a continent too often squeezed into a footnote.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "aftermath",
+    "title": "Aftermath",
+    "url": "https://aftermath.site/",
+    "description": "Scrappy, writer-owned games coverage from ex-Kotaku refugees, with plenty of attitude and zero corporate polish.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "gaming"
+    ]
+  },
+  {
+    "id": "aljazeera",
+    "title": "Al Jazeera",
+    "url": "https://www.aljazeera.com/",
+    "description": "Qatar-based global broadcaster with deep on-the-ground reporting from the Middle East and the wider world.",
+    "tier": "A",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "androidauthority",
+    "title": "Android Authority",
+    "url": "https://www.androidauthority.com/",
+    "description": "Phone reviews, leaks and how-tos for people who think a stock Pixel is a personality.",
+    "tier": "B",
+    "tags": [
+      "tech",
+      "international"
+    ]
+  },
+  {
+    "id": "andscape",
+    "title": "Andscape",
+    "url": "https://andscape.com/",
+    "description": "ESPN's home for stories on Black culture, sports and identity, told with real depth.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "sports",
+      "culture"
+    ]
+  },
+  {
+    "id": "aol",
+    "title": "AOL",
+    "url": "https://www.aol.com/",
+    "description": "The old-school portal that somehow survived, still serving headlines, email and nostalgia on one page.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "appleinsider",
+    "title": "AppleInsider",
+    "url": "https://appleinsider.com/",
+    "description": "Rumors, reviews and deals for devoted Apple fans who read the fine print on every iOS update.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "arabnews",
+    "title": "Arab News",
+    "url": "https://www.arabnews.com/",
+    "description": "Saudi Arabia's English-language daily, a window onto Gulf politics, business and regional affairs.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "arstechnica",
+    "title": "Ars Technica",
+    "url": "https://arstechnica.com/",
+    "description": "Deep, nerdy tech and science reporting with a commenter community that actually knows its stuff.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "apnews",
+    "title": "Associated Press News",
+    "url": "https://apnews.com/",
+    "description": "The wire service everyone else quietly relies on, fast, fact-first and refreshingly short on adjectives.",
+    "tier": "S",
+    "tags": [
+      "international",
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "ajc",
+    "title": "Atlanta Journal-Constitution",
+    "url": "https://www.ajc.com/",
+    "description": "Georgia's big-city paper, essential for Atlanta politics, Southern news and Braves-adjacent civic pride.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "axios",
+    "title": "Axios",
+    "url": "https://www.axios.com/",
+    "description": "Smart Brevity at its finest: bullet points, bolded labels and the news boiled down to its essentials.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "bbc",
+    "title": "BBC News",
+    "url": "https://www.bbc.co.uk/news",
+    "description": "Britain's public broadcaster and a global default for steady, trusted reporting from just about anywhere.",
+    "tier": "S",
+    "tags": [
+      "british",
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "billboard",
+    "title": "Billboard",
+    "url": "https://www.billboard.com/",
+    "description": "The music industry's scoreboard, home of the charts that launch careers and settle fan arguments.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "bleacherreport",
+    "title": "Bleacher Report",
+    "url": "https://bleacherreport.com/",
+    "description": "Sports news with a social-media accent, heavy on highlights, memes and hot takes.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "bleepingcomputer",
+    "title": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/",
+    "description": "The go-to for ransomware, breaches and patch-day panic, written by people who clearly enjoy a good exploit.",
+    "tier": "B",
+    "tags": [
+      "tech",
+      "international"
+    ]
+  },
+  {
+    "id": "bloomberg",
+    "title": "Bloomberg",
+    "url": "https://www.bloomberg.com/",
+    "description": "Markets, money and power, delivered with terminal-grade speed and a very nice paywall.",
+    "tier": "S",
+    "tags": [
+      "international",
+      "news",
+      "business"
+    ]
+  },
+  {
+    "id": "news-bloomberglaw",
+    "title": "Bloomberg Law",
+    "url": "https://news.bloomberglaw.com/",
+    "description": "Legal and regulatory news for lawyers who bill by the hour and read by the minute.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business",
+      "politics"
+    ]
+  },
+  {
+    "id": "bnonews",
+    "title": "BNO News",
+    "url": "https://bnonews.com/",
+    "description": "Fast-twitch breaking news alerts that often land before the big networks have finished their coffee.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "boingboing",
+    "title": "Boing Boing",
+    "url": "https://boingboing.net/",
+    "description": "A directory of wonderful things from the weirder web, still curious and delightfully nerdy after decades.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "boltsmag",
+    "title": "Bolts",
+    "url": "https://boltsmag.org/",
+    "description": "Nonprofit reporting on local elections, prosecutors and power, the unglamorous stuff that shapes everything.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "boston",
+    "title": "Boston.com",
+    "url": "https://www.boston.com/",
+    "description": "Boston's friendly all-purpose site for local news, sports obsession and everything about the Red Sox.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "bostonherald",
+    "title": "Boston Herald",
+    "url": "https://bostonherald.com/",
+    "description": "Boston's scrappy tabloid, with punchy headlines, a conservative lean and an unapologetic sports section.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "breitbart",
+    "title": "Breitbart",
+    "url": "https://www.breitbart.com/",
+    "description": "Combative right-wing outlet known for populist fire, and for facts that often need a second source.",
+    "tier": "F",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "businessinsider",
+    "title": "Business Insider",
+    "url": "https://www.businessinsider.com/",
+    "description": "Business, tech and workplace stories in snackable form, with a knack for a viral salary story.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "business",
+      "news",
+      "tech"
+    ]
+  },
+  {
+    "id": "c-span",
+    "title": "C-SPAN",
+    "url": "https://www.c-span.org/",
+    "description": "Congress and Washington events, unfiltered and uninterrupted, for those who like their politics with no commentary.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "cbslocal",
+    "title": "CBS Local",
+    "url": "https://cbslocal.com/",
+    "description": "A hub for CBS-owned stations, serving up city-by-city news, weather and traffic across America.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "cbsnews",
+    "title": "CBS News",
+    "url": "https://www.cbsnews.com/",
+    "description": "Broadcast heavyweight home to 60 Minutes, with steady national coverage and a classic anchor-desk feel.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "suntimes",
+    "title": "Chicago Sun-Times",
+    "url": "https://www.suntimes.com/",
+    "description": "Chicago's tabloid-spirited daily, now nonprofit-owned, with sharp local reporting and a big-shouldered sports section.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "chicagotribune",
+    "title": "Chicago Tribune",
+    "url": "https://www.chicagotribune.com/",
+    "description": "The Windy City's long-running broadsheet, covering city hall, the Bears and everything in between.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "cnbc",
+    "title": "CNBC",
+    "url": "https://www.cnbc.com/",
+    "description": "Stock tickers, market chatter and Jim Cramer sound effects, for the Wall Street day-trader in you.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "business",
+      "news"
+    ]
+  },
+  {
+    "id": "cnet",
+    "title": "CNET",
+    "url": "https://www.cnet.com/",
+    "description": "Veteran consumer tech site with reviews, deals and explainers to help you decide which gadget to regret.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "cnn",
+    "title": "CNN",
+    "url": "https://www.cnn.com/us",
+    "description": "The 24-hour news pioneer, still big on breaking alerts and the dramatic red banner.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "coindesk",
+    "title": "CoinDesk",
+    "url": "https://www.coindesk.com/",
+    "description": "Crypto's trade paper, tracking token prices, regulation and the next big thing that may or may not be.",
+    "tier": "B",
+    "tags": [
+      "business",
+      "tech",
+      "international"
+    ]
+  },
+  {
+    "id": "cjr",
+    "title": "Columbia Journalism Review",
+    "url": "https://www.cjr.org/",
+    "description": "The press watching the press, with thoughtful critiques for those who like their media navel-gazing well sourced.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "current",
+    "title": "Current",
+    "url": "https://current.org/",
+    "description": "Trade news for public radio and TV folks, tracking funding fights and station drama.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "dailykos",
+    "title": "Daily Kos",
+    "url": "https://www.dailykos.com/",
+    "description": "Progressive community blog turned political powerhouse, where the diaries are passionate and the fundraising emails are plentiful.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "dailystar",
+    "title": "Daily Star",
+    "url": "https://www.dailystar.co.uk/",
+    "description": "British tabloid with a gleefully silly streak, heavy on celebrities, UFOs and outrageous headlines.",
+    "tier": "F",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "deadline",
+    "title": "Deadline",
+    "url": "https://deadline.com/",
+    "description": "Hollywood's breaking-news desk, first with the deals, box office numbers and casting scoops insiders crave.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "deadspin",
+    "title": "Deadspin",
+    "url": "https://deadspin.com/",
+    "description": "The irreverent sports blog reborn under new owners, still hunting for a little of its old mischief.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "defector",
+    "title": "Defector",
+    "url": "https://defector.com/",
+    "description": "Worker-owned sports and culture writing with proper wit, born from Deadspin's ashes and better for it.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports",
+      "culture"
+    ]
+  },
+  {
+    "id": "democracydocket",
+    "title": "Democracy Docket",
+    "url": "https://www.democracydocket.com/",
+    "description": "Tracks voting rights and election lawsuits closely, from a clearly progressive point of view.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "dw",
+    "title": "Deutsche Welle",
+    "url": "https://www.dw.com/",
+    "description": "Germany's international broadcaster, giving the world a steady, sensible view of Europe and beyond in English.",
+    "tier": "A",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "digg",
+    "title": "Digg",
+    "url": "https://digg.com/",
+    "description": "The old-school front page of the internet, back from the dead and curating the day's top links again.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "digiday",
+    "title": "Digiday",
+    "url": "https://digiday.com/",
+    "description": "Trade read for media and marketing insiders who want to know where the ad dollars are going.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business",
+      "tech"
+    ]
+  },
+  {
+    "id": "drudgereport",
+    "title": "Drudge Report",
+    "url": "https://www.drudgereport.com/",
+    "description": "Those siren headlines in all caps are still the internet's most famous no-frills link page.",
+    "tier": "S",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "eonline",
+    "title": "E! News",
+    "url": "https://www.eonline.com/",
+    "description": "Celebrity gossip, red carpet chatter and Kardashian updates served up with plenty of sparkle.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "elpais",
+    "title": "El País English",
+    "url": "https://english.elpais.com/",
+    "description": "Spain's leading daily translated for English readers, with a good view of Spanish and Latin American affairs.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "engadget",
+    "title": "Engadget",
+    "url": "https://www.engadget.com/",
+    "description": "Gadget reviews and launch-day coverage for people who read spec sheets for fun.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "ew",
+    "title": "Entertainment Weekly",
+    "url": "https://www.ew.com/",
+    "description": "A long-running pop culture staple covering TV, film and music with fan-friendly enthusiasm.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "espn",
+    "title": "ESPN",
+    "url": "https://www.espn.com/",
+    "description": "The American sports behemoth, where scores, highlights and hot takes never stop rolling.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "espn-uk",
+    "title": "ESPN UK",
+    "url": "https://www.espn.co.uk/",
+    "description": "ESPN's British edition, with football front and center and the American games a little further back.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "sports"
+    ]
+  },
+  {
+    "id": "esquire",
+    "title": "Esquire",
+    "url": "https://www.esquire.com/",
+    "description": "Menswear, long reads and culture coverage with a well-cut jacket and a raised eyebrow.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "euronews",
+    "title": "Euronews",
+    "url": "https://www.euronews.com/",
+    "description": "Pan-European news channel that gives you the continent's headlines without picking a single capital.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
+  },
+  {
+    "id": "standard-co-uk",
+    "title": "Evening Standard",
+    "url": "https://www.standard.co.uk/",
+    "description": "London's go-to paper for city news, commuter gossip and the capital's political drama.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "express",
+    "title": "Express.co.uk",
+    "url": "https://www.express.co.uk/",
+    "description": "Tabloid-style British headlines heavy on royals, weather warnings and pension tips.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news"
+    ]
+  },
+  {
+    "id": "fandom",
+    "title": "Fandom",
+    "url": "https://www.fandom.com/",
+    "description": "Wiki empire turned entertainment site, perfect for settling arguments about franchise lore.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture",
+      "gaming"
+    ]
+  },
+  {
+    "id": "fark",
+    "title": "Fark",
+    "url": "https://www.fark.com/",
+    "description": "The wry, long-lived link aggregator where odd news meets even odder headline tags.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "fastcompany",
+    "title": "Fast Company",
+    "url": "https://www.fastcompany.com/",
+    "description": "Business magazine fixated on innovation, design and whatever the next big company idea might be.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "business",
+      "tech"
+    ]
+  },
+  {
+    "id": "ft",
+    "title": "Financial Times",
+    "url": "https://www.ft.com/",
+    "description": "The salmon-pink bible of global finance, authoritative on markets and politics alike.",
+    "tier": "S",
+    "tags": [
+      "british",
+      "international",
+      "business",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "forbes",
+    "title": "Forbes",
+    "url": "https://www.forbes.com/",
+    "description": "Billionaire lists, business coverage and a vast contributor network of varying polish.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "business",
+      "news"
+    ]
+  },
+  {
+    "id": "fortune",
+    "title": "Fortune",
+    "url": "https://fortune.com/",
+    "description": "Home of the Fortune 500, covering big business and the executives who run it.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "business"
+    ]
+  },
+  {
+    "id": "foxnews",
+    "title": "Fox News",
+    "url": "https://www.foxnews.com/",
+    "description": "Cable news ratings giant with a conservative lean and a huge, loyal audience.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "foxsports",
+    "title": "Fox Sports",
+    "url": "https://www.foxsports.com/",
+    "description": "Game-day coverage of the NFL, MLB and more, with big broadcast personalities attached.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "france24",
+    "title": "France 24",
+    "url": "https://www.france24.com/",
+    "description": "Paris-based round-the-clock news channel offering a French angle on world events in English.",
+    "tier": "A",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "freethink",
+    "title": "Freethink",
+    "url": "https://www.freethink.com/",
+    "description": "Optimistic tech and science stories about people building the future, minus the doom scrolling.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "frontofficesports",
+    "title": "Front Office Sports",
+    "url": "https://frontofficesports.com/",
+    "description": "The business of sports: media rights, team sales and the money behind your favorite league.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports",
+      "business"
+    ]
+  },
+  {
+    "id": "futurism",
+    "title": "Futurism",
+    "url": "https://futurism.com/",
+    "description": "Sci-fi-flavored coverage of AI, space and weird tech, often with a cheeky headline.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "gamesbeat",
+    "title": "GamesBeat",
+    "url": "https://gamesbeat.com/",
+    "description": "VentureBeat's games desk, tracking the business and buzz of the video game industry.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "gaming",
+      "business"
+    ]
+  },
+  {
+    "id": "gbnews",
+    "title": "GB News",
+    "url": "https://www.gbnews.com/",
+    "description": "Britain's upstart opinionated news channel, unapologetically populist and often at the center of debate.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "geekwire",
+    "title": "GeekWire",
+    "url": "https://www.geekwire.com/",
+    "description": "Pacific Northwest tech scene's hometown paper, with plenty on Amazon, Microsoft and startups.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "business"
+    ]
+  },
+  {
+    "id": "gizmodo",
+    "title": "Gizmodo",
+    "url": "https://gizmodo.com/",
+    "description": "Snarky, curious tech and science blog that still loves a good gadget and a good rant.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "globes",
+    "title": "Globes",
+    "url": "https://en.globes.co.il/",
+    "description": "Israel's business daily in English, handy for startup news and the local economy.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "business",
+      "tech"
+    ]
+  },
+  {
+    "id": "gothamist",
+    "title": "Gothamist",
+    "url": "https://gothamist.com/",
+    "description": "New York City local news with plenty of neighborhood attitude and public-radio backing.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "haaretz",
+    "title": "Haaretz",
+    "url": "https://www.haaretz.com/",
+    "description": "Israel's venerable liberal daily, known for sharp reporting and strong opinions on Middle East affairs.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "hackaday",
+    "title": "Hackaday",
+    "url": "https://hackaday.com/",
+    "description": "A tinkerer's paradise of clever hardware hacks, retro builds and soldering-iron triumphs.",
+    "tier": "C",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "heavy",
+    "title": "Heavy",
+    "url": "https://heavy.com/",
+    "description": "High-volume, trend-chasing site covering sports, celebrities and whatever everyone is searching for right now.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture",
+      "sports"
+    ]
+  },
+  {
+    "id": "hindustantimes",
+    "title": "Hindustan Times",
+    "url": "https://www.hindustantimes.com/",
+    "description": "One of India's biggest dailies, covering national politics, cricket and Bollywood in English.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics",
+      "sports"
+    ]
+  },
+  {
+    "id": "hotair",
+    "title": "HotAir",
+    "url": "https://hotair.com/",
+    "description": "Long-running conservative blog and commentary site with a daily dose of political snark.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "huffpost",
+    "title": "HuffPost",
+    "url": "https://www.huffpost.com/",
+    "description": "Progressive-leaning news and opinion site that grew from blog aggregator into a mainstay.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "huffpost-uk",
+    "title": "HuffPost UK",
+    "url": "https://huffingtonpost.co.uk/",
+    "description": "The British branch of HuffPost, blending UK politics with lifestyle and opinion pieces.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "hurriyetdailynews",
+    "title": "Hürriyet Daily News",
+    "url": "https://www.hurriyetdailynews.com/",
+    "description": "Turkey's English-language daily, a useful window on Ankara politics and regional affairs.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "inews",
+    "title": "i News",
+    "url": "https://inews.co.uk/",
+    "description": "Compact, no-fuss British news brand that boils the day down for busy readers.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "indiewire",
+    "title": "IndieWire",
+    "url": "https://www.indiewire.com/",
+    "description": "Film and TV coverage for cinephiles, strong on festivals, reviews and awards-season handicapping.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "insideradio",
+    "title": "Inside Radio",
+    "url": "https://www.insideradio.com/",
+    "description": "Trade publication for the radio business, tracking ratings, mergers and the future of broadcasting.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "irishexaminer",
+    "title": "Irish Examiner",
+    "url": "https://www.irishexaminer.com/",
+    "description": "Cork-rooted national daily with solid coverage of Irish news, politics and sport.",
+    "tier": "B",
+    "tags": [
+      "irish",
+      "news",
+      "politics",
+      "sports"
+    ]
+  },
+  {
+    "id": "independent-ie",
+    "title": "Irish Independent",
+    "url": "https://www.independent.ie/",
+    "description": "Ireland's best-selling daily broadsheet, covering news, business and sport with national reach.",
+    "tier": "A",
+    "tags": [
+      "irish",
+      "news",
+      "business",
+      "sports"
+    ]
+  },
+  {
+    "id": "kotaku",
+    "title": "Kotaku",
+    "url": "https://kotaku.com/",
+    "description": "Irreverent video game news and culture coverage with a fan's heart and a critic's tongue.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "gaming",
+      "culture"
+    ]
+  },
+  {
+    "id": "kyodonews",
+    "title": "Kyodo News",
+    "url": "https://english.kyodonews.net/",
+    "description": "Japan's major wire service in English, quick and dependable on Tokyo and Asia-Pacific stories.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "lawfaremedia",
+    "title": "Lawfare",
+    "url": "https://www.lawfaremedia.org/",
+    "description": "Wonky national security and legal analysis that lawyers and policy nerds read closely.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-26T17:02:20.443Z"
+  },
+  {
+    "id": "dailynews",
+    "title": "Los Angeles Daily News",
+    "url": "https://www.dailynews.com/",
+    "description": "San Fernando Valley's longtime local paper, covering LA-area news, crime and sports.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "lamag",
+    "title": "Los Angeles Magazine",
+    "url": "https://lamag.com/",
+    "description": "Glossy guide to the city's food, culture and power players, with long-form pieces too.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-28T15:39:44.438Z"
+  },
+  {
+    "id": "latimes",
+    "title": "Los Angeles Times",
+    "url": "https://www.latimes.com/",
+    "description": "California's paper of record, covering Hollywood, wildfires and Sacramento with West Coast swagger and national reach.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "macrumors",
+    "title": "MacRumors",
+    "url": "https://www.macrumors.com/",
+    "description": "Your daily fix of iPhone leaks, iOS beta notes and speculation about whatever Apple does next.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "dailymail",
+    "title": "MailOnline",
+    "url": "https://www.dailymail.com/home/index.html",
+    "description": "The sidebar of shame in full glory: celebrity snaps, royal gossip and relentless headlines you will click anyway.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "dailymail-us",
+    "title": "MailOnline US",
+    "url": "https://www.dailymail.com/ushome/index.html",
+    "description": "The Daily Mail's tabloid recipe, remixed for American readers with extra crime, celebrities and scandal.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "marketwatch",
+    "title": "MarketWatch",
+    "url": "https://www.marketwatch.com/",
+    "description": "Stock tickers, retirement worries and market moves explained for everyday investors with a Dow Jones pedigree.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "business"
+    ]
+  },
+  {
+    "id": "mashable",
+    "title": "Mashable",
+    "url": "https://mashable.com/",
+    "description": "Internet culture, gadgets and viral oddities from the site that practically invented shareable content.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "mcclatchydc",
+    "title": "McClatchy DC",
+    "url": "https://www.mcclatchydc.com/",
+    "description": "The Washington bureau of McClatchy's local papers, digging into Congress and federal agencies with a regional lens.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "mediamatters",
+    "title": "Media Matters for America",
+    "url": "https://mediamatters.org/",
+    "description": "A progressive watchdog that spends its days fact-checking conservative media, with a clear point of view.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "mediaplaynews",
+    "title": "Media Play News",
+    "url": "https://www.mediaplaynews.com/",
+    "description": "Trade coverage of streaming, home entertainment and disc sales for people who still care about Blu-ray.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "mediaite",
+    "title": "Mediaite",
+    "url": "https://www.mediaite.com/",
+    "description": "Cable news obsessives' favorite, tracking every on-air spat, gaffe and ratings fight in the media world.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "meidasnews",
+    "title": "MeidasTouch",
+    "url": "https://meidasnews.com/",
+    "description": "Fiercely anti-Trump news and video outlet from the Meiselas brothers, popular with the progressive faithful.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "metro",
+    "title": "Metro",
+    "url": "https://metro.co.uk/",
+    "description": "Britain's commuter tabloid online: quick, chatty and happy to mix soap gossip with serious news.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "miamiherald",
+    "title": "Miami Herald",
+    "url": "https://www.miamiherald.com/",
+    "description": "South Florida's flagship paper, with Pulitzer-winning investigations, Latin America coverage and plenty of sunshine-state weirdness.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "mirror",
+    "title": "Mirror Online",
+    "url": "https://www.mirror.co.uk/",
+    "description": "Left-leaning British tabloid mixing campaigning headlines, celebrity tittle-tattle and big, bold splashes.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "technologyreview",
+    "title": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/",
+    "description": "MIT's thoughtful look at AI, biotech and climate tech, minus the usual gadget hype.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "motherjones",
+    "title": "Mother Jones",
+    "url": "https://www.motherjones.com/",
+    "description": "Muckraking progressive magazine with a nose for investigations, politics and money in power.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "msnbc",
+    "title": "MSNBC",
+    "url": "https://www.msnbc.com/",
+    "description": "Left-leaning cable news and commentary, now rebranded, still the home of prime-time progressive punditry.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "mtv",
+    "title": "MTV News",
+    "url": "https://www.mtv.com/news/",
+    "description": "Music, movies and pop culture headlines from the channel that once ruled teenage bedrooms.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "nationalreview",
+    "title": "National Review",
+    "url": "https://www.nationalreview.com/",
+    "description": "Buckley's conservative magazine, still the intellectual home base for right-of-center essays and policy argument.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "nbcnews",
+    "title": "NBC News",
+    "url": "https://www.nbcnews.com/",
+    "description": "Broadcast heavyweight with reliably broad coverage, from Meet the Press to breaking stories around the clock.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "international"
+    ]
+  },
+  {
+    "id": "neowin",
+    "title": "Neowin",
+    "url": "https://www.neowin.net/",
+    "description": "Longtime Windows and software fan site, great for betas, patches and PC tinkering news.",
+    "tier": "C",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "newscientist",
+    "title": "New Scientist",
+    "url": "https://www.newscientist.com/",
+    "description": "Weekly science with a sense of wonder, from black holes to brain quirks, in plain English.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "science",
+      "international"
+    ]
+  },
+  {
+    "id": "newstatesman",
+    "title": "New Statesman",
+    "url": "https://www.newstatesman.com/",
+    "description": "Britain's centre-left weekly, strong on political essays, Westminster gossip and long-form culture pieces.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "nydailynews",
+    "title": "New York Daily News",
+    "url": "https://www.nydailynews.com/",
+    "description": "Gritty New York tabloid with punchy headlines, crime, sports and City Hall coverage.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "nymag",
+    "title": "New York Magazine",
+    "url": "https://www.nymag.com/",
+    "description": "Smart, gossipy New York institution covering politics, culture and the city's endless self-obsession.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "nypost",
+    "title": "New York Post",
+    "url": "https://nypost.com/",
+    "description": "Brash tabloid famous for pun-heavy front pages, city crime, Page Six and conservative-leaning politics.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "newsmax",
+    "title": "Newsmax",
+    "url": "https://www.newsmax.com/",
+    "description": "Pro-Trump cable and web outlet, popular on the right and often accused of airing election claims without evidence.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "newsnationnow",
+    "title": "NewsNation",
+    "url": "https://www.newsnationnow.com/",
+    "description": "Nexstar's cable news channel pitching itself as the straight-down-the-middle alternative, with a growing audience.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "newsweek",
+    "title": "Newsweek",
+    "url": "https://www.newsweek.com/",
+    "description": "Once a weekly print giant, now a high-volume web outlet chasing every trending political and viral story.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "international"
+    ]
+  },
+  {
+    "id": "newzit",
+    "title": "Newzit",
+    "url": "https://www.newzit.com/",
+    "description": "A no-fuss front page of front pages, rounding up the day's top news sites in one place.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "niemanlab",
+    "title": "Nieman Lab",
+    "url": "https://www.niemanlab.org/",
+    "description": "Harvard's journalism think tank, dissecting how news gets made and funded, for media nerds.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "tech"
+    ]
+  },
+  {
+    "id": "asia-nikkei",
+    "title": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/",
+    "description": "Japan's business daily in English, giving sharp coverage of Asian economies, tech supply chains and geopolitics.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "business",
+      "news"
+    ]
+  },
+  {
+    "id": "npr",
+    "title": "NPR",
+    "url": "https://www.npr.org/",
+    "description": "Public radio's calm, well-researched home for news, interviews and the soothing voices of Morning Edition.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "okayplayer",
+    "title": "Okayplayer",
+    "url": "https://www.okayplayer.com/",
+    "description": "Hip-hop, soul and Black music culture, started by The Roots' circle and still a tastemaker.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "pagesix",
+    "title": "Page Six",
+    "url": "https://pagesix.com/",
+    "description": "New York Post's gossip column turned empire, serving celebrity feuds, society scandal and breakups before anyone else.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "pbs",
+    "title": "PBS NewsHour",
+    "url": "https://www.pbs.org/",
+    "description": "Sober, thorough evening news from public television, the antidote to shouting-head cable debates.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "pcgamer",
+    "title": "PC Gamer",
+    "url": "https://www.pcgamer.com/",
+    "description": "The PC master race's magazine, with hardware guides, reviews and cheerfully opinionated game coverage.",
+    "tier": "B",
+    "tags": [
+      "gaming",
+      "tech",
+      "american"
+    ]
+  },
+  {
+    "id": "people",
+    "title": "People",
+    "url": "https://people.com/",
+    "description": "Celebrity weddings, babies and red-carpet moments in a warm, supermarket-checkout glow.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "people-cn",
+    "title": "People's Daily Online",
+    "url": "https://en.people.cn/",
+    "description": "English edition of the Chinese Communist Party's mouthpiece, useful for seeing Beijing's official line.",
+    "tier": "D",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "phoronix",
+    "title": "Phoronix",
+    "url": "https://www.phoronix.com/",
+    "description": "Linux kernel, open-source drivers and benchmark numbers galore, a happy place for penguin enthusiasts.",
+    "tier": "C",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "politico",
+    "title": "Politico",
+    "url": "https://www.politico.com/",
+    "description": "Washington's insider read, packed with scoops, Playbook gossip and the daily inside baseball of power.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "polygon",
+    "title": "Polygon",
+    "url": "https://www.polygon.com/",
+    "description": "Video game news, reviews and guides with a culture-minded eye and a lively, modern voice.",
+    "tier": "B",
+    "tags": [
+      "gaming",
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "popsugar",
+    "title": "Popsugar",
+    "url": "https://www.popsugar.com/",
+    "description": "Celebrity news, fashion, beauty and lifestyle fluff, perfect for a lunchtime scroll.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "poynter",
+    "title": "Poynter",
+    "url": "https://www.poynter.org/",
+    "description": "A journalism school's home for media ethics, fact-checking and craft, aimed at reporters and editors.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "pressgazette",
+    "title": "Press Gazette",
+    "url": "https://www.pressgazette.co.uk/",
+    "description": "British media trade paper tracking newsroom layoffs, circulation numbers and who just joined which newspaper.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "ptinews",
+    "title": "Press Trust of India",
+    "url": "https://www.ptinews.com/",
+    "description": "India's biggest wire service, delivering a steady stream of national, political and business headlines.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "proofnews",
+    "title": "Proof News",
+    "url": "https://www.proofnews.org/",
+    "description": "Nonprofit newsroom using data and lab testing to investigate science, health and technology claims.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "science",
+      "tech"
+    ]
+  },
+  {
+    "id": "propublica",
+    "title": "ProPublica",
+    "url": "https://www.propublica.org/",
+    "description": "Nonprofit investigative powerhouse whose Pulitzer-winning exposes keep the powerful on their toes.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "publishersweekly",
+    "title": "Publishers Weekly",
+    "url": "https://www.publishersweekly.com/",
+    "description": "The book trade's bible, with reviews, bestseller lists and industry gossip for readers and publishers.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-25T17:22:55.515Z"
+  },
+  {
+    "id": "puck",
+    "title": "Puck",
+    "url": "https://puck.news/",
+    "description": "Insider-y subscription outlet serving up the scoops on Hollywood, Washington, Wall Street and media power players.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "qz",
+    "title": "Quartz",
+    "url": "https://qz.com/",
+    "description": "Business news with a global lens and a breezy, smart-friend voice that makes the economy feel less like homework.",
+    "tier": "B",
+    "tags": [
+      "business",
+      "news",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "rawstory",
+    "title": "Raw Story",
+    "url": "https://www.rawstory.com/",
+    "description": "Fast-turnaround progressive political coverage, heavy on aggregation and headlines built to get clicked and shared.",
+    "tier": "C",
+    "tags": [
+      "politics",
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "reddit",
+    "title": "Reddit",
+    "url": "https://www.reddit.com/",
+    "description": "The front page of the internet, where breaking news, memes and strong opinions all share one giant comment section.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news",
+      "culture",
+      "international"
+    ]
+  },
+  {
+    "id": "redstate",
+    "title": "RedState",
+    "url": "https://redstate.com/",
+    "description": "Conservative political blog-turned-outlet, a regular stop for right-leaning commentary on the day's Washington fights.",
+    "tier": "C",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "reuters",
+    "title": "Reuters",
+    "url": "https://www.reuters.com/",
+    "description": "The wire service everyone else quietly relies on: fast, sober, global and light on adjectives.",
+    "tier": "S",
+    "tags": [
+      "news",
+      "business",
+      "politics",
+      "international"
+    ]
+  },
+  {
+    "id": "rollcall",
+    "title": "Roll Call",
+    "url": "https://www.rollcall.com/",
+    "description": "Capitol Hill's hometown paper, tracking Congress, committees and campaigns with insider-level attention to the legislative weeds.",
+    "tier": "B",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "rollingstone",
+    "title": "Rolling Stone",
+    "url": "https://www.rollingstone.com/",
+    "description": "Legendary music magazine that also swings hard at politics and pop culture, with a famously rock-and-roll attitude.",
+    "tier": "A",
+    "tags": [
+      "culture",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "rte",
+    "title": "RTÉ",
+    "url": "https://www.rte.ie/",
+    "description": "Ireland's national broadcaster, and the default place for news, sport and the Late Late Show chatter.",
+    "tier": "A",
+    "tags": [
+      "irish",
+      "news",
+      "sports",
+      "culture"
+    ]
+  },
+  {
+    "id": "salon",
+    "title": "Salon",
+    "url": "https://www.salon.com/",
+    "description": "Long-running progressive web magazine mixing politics, culture and pointed opinion since the dial-up days.",
+    "tier": "B",
+    "tags": [
+      "politics",
+      "culture",
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "sfchronicle",
+    "title": "San Francisco Chronicle",
+    "url": "https://www.sfchronicle.com/",
+    "description": "The Bay Area's big daily, covering tech money, city politics, wildfires and the 49ers with local pride.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "sbnation",
+    "title": "SB Nation",
+    "url": "https://www.sbnation.com/",
+    "description": "A network of fan-minded team blogs, where die-hards dissect their squads with more passion than any beat writer.",
+    "tier": "B",
+    "tags": [
+      "sports",
+      "american"
+    ]
+  },
+  {
+    "id": "sciencedaily",
+    "title": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/",
+    "description": "Press releases from labs worldwide, neatly sorted so you can feel clever about new research before lunch.",
+    "tier": "C",
+    "tags": [
+      "science",
+      "international"
+    ]
+  },
+  {
+    "id": "scientificamerican",
+    "title": "Scientific American",
+    "url": "https://www.scientificamerican.com/",
+    "description": "The venerable science magazine that explains discoveries for curious non-specialists, with the credibility of a very long archive.",
+    "tier": "A",
+    "tags": [
+      "science",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "semafor",
+    "title": "Semafor",
+    "url": "https://www.semafor.com/",
+    "description": "Newer global news outlet that separates the facts from the writer's take, in tidy, skimmable packages.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "business",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "servethehome",
+    "title": "ServeTheHome",
+    "url": "https://www.servethehome.com/",
+    "description": "Server, networking and homelab reviews for people who consider a rack of blinking lights a hobby.",
+    "tier": "C",
+    "tags": [
+      "tech"
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
+  },
+  {
+    "id": "sfgate",
+    "title": "SFGATE",
+    "url": "https://www.sfgate.com/",
+    "description": "The San Francisco Chronicle's looser sibling, serving Bay Area news, culture and the occasional viral oddity.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "showbiz411",
+    "title": "Showbiz411",
+    "url": "https://www.showbiz411.com/",
+    "description": "Roger Friedman's one-man-flavored entertainment gossip column, full of music and Hollywood scoops with a veteran's sniff for stories.",
+    "tier": "D",
+    "tags": [
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "news-sky",
+    "title": "Sky News",
+    "url": "https://news.sky.com/",
+    "description": "British 24-hour news channel online, quick on breaking stories and fond of a dramatic live blog.",
+    "tier": "A",
+    "tags": [
+      "news",
+      "politics",
+      "british",
+      "international"
+    ]
+  },
+  {
+    "id": "slate",
+    "title": "Slate",
+    "url": "https://slate.com/",
+    "description": "Smart, contrarian-leaning takes on politics and culture, home of the explainer nobody asked for but everyone reads.",
+    "tier": "B",
+    "tags": [
+      "politics",
+      "culture",
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "readsludge",
+    "title": "Sludge",
+    "url": "https://readsludge.com/",
+    "description": "Small investigative outlet that follows money in politics, lobbying and campaign finance so you don't have to squint at filings.",
+    "tier": "D",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "socialmediatoday",
+    "title": "Social Media Today",
+    "url": "https://www.socialmediatoday.com/",
+    "description": "Marketing-minded news on platform updates, algorithm shifts and whatever the social networks changed this week.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "space",
+    "title": "Space.com",
+    "url": "https://www.space.com/",
+    "description": "Launches, meteor showers and Mars rovers served up for armchair astronauts looking skyward.",
+    "tier": "B",
+    "tags": [
+      "science",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "spacenews",
+    "title": "SpaceNews",
+    "url": "https://spacenews.com/",
+    "description": "The trade-press view of the space business: contracts, satellites, rockets and the policy behind them.",
+    "tier": "C",
+    "tags": [
+      "science",
+      "business",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "si",
+    "title": "Sports Illustrated",
+    "url": "https://www.si.com/",
+    "description": "Storied sports magazine with a famous name, now a broad digital mix of scores, features and fandom.",
+    "tier": "B",
+    "tags": [
+      "sports",
+      "american"
+    ]
+  },
+  {
+    "id": "statnews",
+    "title": "STAT",
+    "url": "https://www.statnews.com/",
+    "description": "Sharp health, medicine and biotech reporting that people in the industry actually read before their morning meetings.",
+    "tier": "B",
+    "tags": [
+      "science",
+      "business",
+      "american"
+    ]
+  },
+  {
+    "id": "stateline",
+    "title": "Stateline",
+    "url": "https://stateline.org/",
+    "description": "Nonpartisan reporting on what state legislatures and governors are doing while Washington gets all the attention.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "studyfinds",
+    "title": "Study Finds",
+    "url": "https://studyfinds.org/",
+    "description": "Bite-sized summaries of quirky studies, great for dinner-table trivia about what scientists say about coffee and sleep.",
+    "tier": "D",
+    "tags": [
+      "science",
+      "american"
+    ]
+  },
+  {
+    "id": "talkingpointsmemo",
+    "title": "Talking Points Memo",
+    "url": "https://talkingpointsmemo.com/",
+    "description": "Josh Marshall's veteran progressive politics site, quick to chase scandals and long on Washington context.",
+    "tier": "B",
+    "tags": [
+      "politics",
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "techcrunch",
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com/",
+    "description": "Startup and Silicon Valley central, from funding rounds to the latest AI gold rush.",
+    "tier": "A",
+    "tags": [
+      "tech",
+      "business",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "techdirt",
+    "title": "Techdirt",
+    "url": "https://www.techdirt.com/",
+    "description": "Long-running tech-policy blog that champions free speech, privacy and the open internet, with a skeptical eye on copyright maximalists.",
+    "tier": "C",
+    "tags": [
+      "tech",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "techmeme",
+    "title": "Techmeme",
+    "url": "https://www.techmeme.com/",
+    "description": "The tech industry's daily briefing, an aggregator that ranks stories so you skip straight to what matters.",
+    "tier": "A",
+    "tags": [
+      "tech",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "technical",
+    "title": "Technical.ly",
+    "url": "https://technical.ly/",
+    "description": "Local tech and startup news from East Coast cities, rooting for founders outside the Silicon Valley bubble.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "business",
+      "american"
+    ]
+  },
+  {
+    "id": "techradar",
+    "title": "TechRadar",
+    "url": "https://www.techradar.com/",
+    "description": "Gadget reviews, buying guides and how-tos for deciding which phone, laptop or TV deserves your paycheck.",
+    "tier": "B",
+    "tags": [
+      "tech",
+      "american",
+      "british",
+      "international"
+    ]
+  },
+  {
+    "id": "texasmonthly",
+    "title": "Texas Monthly",
+    "url": "https://www.texasmonthly.com/",
+    "description": "Big-hearted long-form journalism on Texas politics, barbecue and culture, proof everything really is bigger there.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "culture",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "avclub",
+    "title": "The A.V. Club",
+    "url": "https://www.avclub.com/",
+    "description": "Wry TV, film, music and book coverage from critics who love pop culture enough to be picky.",
+    "tier": "B",
+    "tags": [
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "prospect",
+    "title": "The American Prospect",
+    "url": "https://www.prospect.org/",
+    "description": "Liberal policy magazine digging into economics, labor and power, for readers who want wonk with their outrage.",
+    "tier": "C",
+    "tags": [
+      "politics",
+      "business",
+      "american"
+    ]
+  },
+  {
+    "id": "theargumentmag",
+    "title": "The Argument",
+    "url": "https://www.theargumentmag.com/",
+    "description": "A newer opinion magazine staging debates on politics and ideas, where disagreement is the product.",
+    "tier": "D",
+    "tags": [
+      "politics",
+      "culture",
+      "american"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "theathletic",
+    "title": "The Athletic",
+    "url": "https://theathletic.com/",
+    "description": "Deeply reported sports coverage with beat writers for every team, now under the New York Times roof.",
+    "tier": "A",
+    "tags": [
+      "sports",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "theatlantic",
+    "title": "The Atlantic",
+    "url": "https://www.theatlantic.com/",
+    "description": "Intellectual heavyweight of long reads, essays and big-idea politics, with a pedigree dating to the 1850s.",
+    "tier": "A",
+    "tags": [
+      "news",
+      "politics",
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "theblock",
+    "title": "The Block",
+    "url": "https://www.theblock.co/",
+    "description": "Crypto and digital-asset news with a business-press bent, tracking markets, regulation and the next token drama.",
+    "tier": "C",
+    "tags": [
+      "tech",
+      "business",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "thebulwark",
+    "title": "The Bulwark",
+    "url": "https://www.thebulwark.com/",
+    "description": "Anti-Trump conservatives turned independent media, mixing commentary, newsletters and podcasts about the state of American politics.",
+    "tier": "B",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "csmonitor",
+    "title": "The Christian Science Monitor",
+    "url": "https://www.csmonitor.com/",
+    "description": "A calm, constructive voice in the news storm, with global reporting and an unusually low blood pressure.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "american",
+      "international"
+    ]
+  },
+  {
+    "id": "theconversation",
+    "title": "The Conversation",
+    "url": "https://theconversation.com/",
+    "description": "Academics write for the public here, turning research into readable explainers on news you keep seeing.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "science",
+      "politics",
+      "international"
+    ]
+  },
+  {
+    "id": "thedailybeast",
+    "title": "The Daily Beast",
+    "url": "https://www.thedailybeast.com/",
+    "description": "Snarky, scoop-hungry mix of politics, media and celebrity news with plenty of attitude and headlines to match.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "dailycaller",
+    "title": "The Daily Caller",
+    "url": "https://dailycaller.com/",
+    "description": "Conservative news and opinion site with a quick-hit style, popular on the right and often cited on cable.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "dailyclimate",
+    "title": "The Daily Climate",
+    "url": "https://www.dailyclimate.org/",
+    "description": "Climate and energy coverage compiled for people who want the planet's progress without the doom-scrolling.",
+    "tier": "D",
+    "tags": [
+      "science",
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "the-decoder",
+    "title": "The Decoder",
+    "url": "https://the-decoder.com/",
+    "description": "Artificial intelligence news and research updates, written for readers who want to follow the machine-learning boom closely.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "science",
+      "international"
+    ]
+  },
+  {
+    "id": "thediplomat",
+    "title": "The Diplomat",
+    "url": "https://thediplomat.com/",
+    "description": "Asia-Pacific politics and security coverage, the go-to for making sense of the region's geopolitical chess.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "international"
+    ]
+  },
+  {
+    "id": "the-downballot",
+    "title": "The Downballot",
+    "url": "https://www.the-downballot.com/",
+    "description": "Election nerds' paradise, with data-rich coverage of races from Congress to county level, long after the headline races end.",
+    "tier": "D",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "economist",
+    "title": "The Economist",
+    "url": "https://www.economist.com/",
+    "description": "Weekly British authority on world affairs and markets, famous for dry wit and anonymous bylines.",
+    "tier": "A",
+    "tags": [
+      "news",
+      "business",
+      "politics",
+      "british",
+      "international"
+    ]
+  },
+  {
+    "id": "thefp",
+    "title": "The Free Press",
+    "url": "https://www.thefp.com/",
+    "description": "Bari Weiss's contrarian newsroom, mixing heterodox essays and reporting for readers tired of the usual media script.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "thefutoncritic",
+    "title": "The Futon Critic",
+    "url": "https://www.thefutoncritic.com/",
+    "description": "The TV industry's inside scoop: premiere dates, press releases and ratings, no couch required.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "theguardian",
+    "title": "The Guardian",
+    "url": "https://www.theguardian.com/",
+    "description": "Left-leaning British heavyweight with a huge global reach and a website that is free to read.",
+    "tier": "A",
+    "tags": [
+      "british",
+      "international",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "thehill",
+    "title": "The Hill",
+    "url": "https://thehill.com/",
+    "description": "Capitol Hill's daily scorecard: Congress, the White House and campaigns, served fast and to the point.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "hollywoodreporter",
+    "title": "The Hollywood Reporter",
+    "url": "https://www.hollywoodreporter.com/",
+    "description": "Trade bible for Tinseltown, covering box office, deals and awards-season drama with insider polish.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "independent-uk",
+    "title": "The Independent",
+    "url": "https://www.independent.co.uk/",
+    "description": "Online-only British daily with a global audience, a liberal-leaning voice and a mile-wide news menu.",
+    "tier": "A",
+    "tags": [
+      "british",
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "theinformation",
+    "title": "The Information",
+    "url": "https://www.theinformation.com/",
+    "description": "Pricey paywalled tech scoops that Silicon Valley insiders read before the rest of us hear about them.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "business"
+    ]
+  },
+  {
+    "id": "theintercept",
+    "title": "The Intercept",
+    "url": "https://theintercept.com/",
+    "description": "Adversarial investigative outlet born from the Snowden leaks, still poking at power and national security.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "irishtimes",
+    "title": "The Irish Times",
+    "url": "https://www.irishtimes.com/",
+    "description": "Ireland's paper of record, a sober, authoritative read on Dublin, Brussels and everywhere in between.",
+    "tier": "A",
+    "tags": [
+      "irish",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "japannews-yomiuri",
+    "title": "The Japan News by The Yomiuri Shimbun",
+    "url": "https://japannews.yomiuri.co.jp/",
+    "description": "English window onto Japan's biggest-circulation daily, handy for politics, economy and regional affairs.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "japantimes",
+    "title": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/",
+    "description": "Japan's long-running English-language daily, a reliable guide to Tokyo politics, business and culture.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "jpost",
+    "title": "The Jerusalem Post",
+    "url": "https://www.jpost.com/",
+    "description": "Israel's veteran English daily, with Middle East coverage from a center-right vantage point.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "kyivindependent",
+    "title": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/",
+    "description": "Ukraine's English-language newsroom, reporting the war and its politics from the people living through it.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "themarkup",
+    "title": "The Markup",
+    "url": "https://themarkup.org/",
+    "description": "Nonprofit that audits the algorithms and big tech, with data-driven reporting that shows its work.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "themoscowtimes",
+    "title": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/",
+    "description": "Independent Russian news in English, now reporting from exile with an eye on the Kremlin.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "thenation",
+    "title": "The Nation",
+    "url": "https://www.thenation.com/",
+    "description": "America's oldest weekly magazine, proudly progressive and always up for an argument with the establishment.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "theneweuropean",
+    "title": "The New European",
+    "url": "https://www.theneweuropean.co.uk/",
+    "description": "Pro-EU British weekly that still can't quite let Brexit go, with plenty of wit along the way.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "newrepublic",
+    "title": "The New Republic",
+    "url": "https://newrepublic.com/",
+    "description": "Century-old liberal magazine with sharp-elbowed politics commentary and a taste for the long read.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "nytimes",
+    "title": "The New York Times",
+    "url": "https://www.nytimes.com/",
+    "description": "The Gray Lady: newspaper of record, Wordle host and the front page half the country reads first.",
+    "tier": "S",
+    "tags": [
+      "american",
+      "international",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "newyorker",
+    "title": "The New Yorker",
+    "url": "https://www.newyorker.com/",
+    "description": "Long-form reporting, razor-sharp essays and those famously puzzling cartoons, all with a very literate accent.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "culture",
+      "politics"
+    ]
+  },
+  {
+    "id": "theonion",
+    "title": "The Onion",
+    "url": "https://theonion.com/",
+    "description": "America's finest news source, if by finest you mean hilarious fake headlines that sting with truth.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "thepointsguy",
+    "title": "The Points Guy",
+    "url": "https://thepointsguy.com/",
+    "description": "Travel news and credit-card-points wizardry for people who plan vacations around lounge access.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "therecord",
+    "title": "The Record",
+    "url": "https://therecord.media/",
+    "description": "Recorded Future's newsroom covering cybercrime, hacking and digital policy with real depth.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "tech"
+    ]
+  },
+  {
+    "id": "theregister",
+    "title": "The Register",
+    "url": "https://www.theregister.com/",
+    "description": "Snarky British IT news that loves a sysadmin, a vendor blunder and a gloriously dry headline.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "international",
+      "tech"
+    ]
+  },
+  {
+    "id": "theringer",
+    "title": "The Ringer",
+    "url": "https://www.theringer.com/",
+    "description": "Bill Simmons's hangout for sports, movies, music and TV, with a podcast-first, fan-next vibe.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports",
+      "culture"
+    ]
+  },
+  {
+    "id": "riotimesonline",
+    "title": "The Rio Times",
+    "url": "https://www.riotimesonline.com/",
+    "description": "English-language view of Brazil and Latin America, handy for markets, politics and the occasional carnival.",
+    "tier": "D",
+    "tags": [
+      "international",
+      "news",
+      "business"
+    ]
+  },
+  {
+    "id": "sfstandard",
+    "title": "The San Francisco Standard",
+    "url": "https://sfstandard.com/",
+    "description": "Bay Area digital outlet covering city politics, tech money and local life with a sleek modern look.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "scotsman",
+    "title": "The Scotsman",
+    "url": "https://www.scotsman.com/",
+    "description": "Edinburgh's national daily, essential reading for Scottish politics, business and sport.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "politics",
+      "sports"
+    ]
+  },
+  {
+    "id": "thesmokinggun",
+    "title": "The Smoking Gun",
+    "url": "https://thesmokinggun.com/",
+    "description": "Crime and celebrity scandal told through leaked documents, mug shots and other wonderfully awkward paperwork.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "thesun",
+    "title": "The Sun",
+    "url": "https://www.thesun.co.uk/",
+    "description": "Britain's brash tabloid king, heavy on celebrity, football and punning headlines.",
+    "tier": "B",
+    "tags": [
+      "british",
+      "news",
+      "culture",
+      "sports"
+    ]
+  },
+  {
+    "id": "smh",
+    "title": "The Sydney Morning Herald",
+    "url": "https://www.smh.com.au/",
+    "description": "Sydney's venerable broadsheet, covering Australian news, politics and business with a harbour-city accent.",
+    "tier": "B",
+    "tags": [
+      "australian",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "telegraph",
+    "title": "The Telegraph",
+    "url": "https://www.telegraph.co.uk/",
+    "description": "Conservative-leaning British broadsheet with a loyal readership, strong on politics, money and royals.",
+    "tier": "A",
+    "tags": [
+      "british",
+      "international",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "texastribune",
+    "title": "The Texas Tribune",
+    "url": "https://www.texastribune.org/",
+    "description": "Nonprofit newsroom keeping a close watch on Austin, state politics and everything bigger in Texas.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "thetimes",
+    "title": "The Times",
+    "url": "https://www.thetimes.com/",
+    "description": "Britain's old-guard newspaper of record, now behind a paywall, with sharp politics and sports.",
+    "tier": "A",
+    "tags": [
+      "british",
+      "news",
+      "politics",
+      "business"
+    ]
+  },
+  {
+    "id": "timesofindia-indiatimes",
+    "title": "The Times of India",
+    "url": "https://timesofindia.indiatimes.com/",
+    "description": "India's giant English-language daily, covering everything from Bollywood to Parliament at tremendous volume.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "culture",
+      "politics"
+    ]
+  },
+  {
+    "id": "theverge",
+    "title": "The Verge",
+    "url": "https://www.theverge.com/",
+    "description": "Slick tech and gadget coverage where devices, culture and a good review all meet.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "wsj",
+    "title": "The Wall Street Journal",
+    "url": "https://www.wsj.com/",
+    "description": "Business bible with a conservative editorial page and scoops that move markets before lunch.",
+    "tier": "S",
+    "tags": [
+      "american",
+      "international",
+      "news",
+      "business",
+      "politics"
+    ]
+  },
+  {
+    "id": "freebeacon",
+    "title": "The Washington Free Beacon",
+    "url": "https://freebeacon.com/",
+    "description": "Conservative D.C. outlet that mixes opposition research with scoops and unabashed right-leaning reporting.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "washingtonpost",
+    "title": "The Washington Post",
+    "url": "https://www.washingtonpost.com/",
+    "description": "Capital-city powerhouse behind Watergate, still the go-to for Washington politics and big investigations.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "washingtontimes",
+    "title": "The Washington Times",
+    "url": "https://www.washingtontimes.com/",
+    "description": "Conservative D.C. daily offering a right-of-center counterweight to the capital's other big paper.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "weather",
+    "title": "The Weather Channel",
+    "url": "https://weather.com/",
+    "description": "Forecasts, radar and storm drama from America's go-to weather brand, hurricane-coverage intensity included.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "thedesk",
+    "title": "TheDesk.net",
+    "url": "https://thedesk.net/",
+    "description": "Trade site tracking the TV and streaming business, from carriage fights to broadcast tech.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "business",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "thejournal",
+    "title": "TheJournal.ie",
+    "url": "https://www.thejournal.ie/",
+    "description": "Ireland's digital-first newsroom, fast with breaking stories and popular with readers who live on their phones.",
+    "tier": "B",
+    "tags": [
+      "irish",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "thewrap",
+    "title": "TheWrap",
+    "url": "https://www.thewrap.com/",
+    "description": "Hollywood business and awards-season chatter from an outlet that loves a good industry exclusive.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "time",
+    "title": "Time",
+    "url": "https://time.com/",
+    "description": "Iconic newsweekly with its red border, Person of the Year and a surprisingly busy website.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "international",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "tmz",
+    "title": "TMZ",
+    "url": "https://www.tmz.com/",
+    "description": "Celebrity gossip machine that usually gets the scoop first, whether or not the star wanted it out.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "tomshardware",
+    "title": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/",
+    "description": "PC-builder's companion with CPU and GPU benchmarks, reviews and a soft spot for overclocking.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "gaming"
+    ]
+  },
+  {
+    "id": "torrentfreak",
+    "title": "TorrentFreak",
+    "url": "https://torrentfreak.com/",
+    "description": "The go-to for piracy, copyright fights and file-sharing news, with a decidedly internet-freedom bent.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "tech"
+    ]
+  },
+  {
+    "id": "truthout",
+    "title": "Truthout",
+    "url": "https://truthout.org/",
+    "description": "Nonprofit progressive outlet with advocacy-minded reporting on social justice, labor and the environment.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "tvtechnology",
+    "title": "TV Tech",
+    "url": "https://www.tvtechnology.com/",
+    "description": "Broadcast-engineering trade publication for people who obsess over transmitters, streaming workflows and ATSC 3.0.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "usnews",
+    "title": "U.S. News & World Report",
+    "url": "https://www.usnews.com/",
+    "description": "Best known for college and hospital rankings, with a steady news and opinion desk bolted on.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "usmagazine",
+    "title": "Us Weekly",
+    "url": "https://www.usmagazine.com/",
+    "description": "Celebrity gossip staple for anyone who needs to know who's dating, splitting or sunbathing.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "usatoday",
+    "title": "USA Today",
+    "url": "https://www.usatoday.com/",
+    "description": "The colorful national paper that made airport hotel doorsteps a thing, now a broad digital newsroom.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "vanityfair",
+    "title": "Vanity Fair",
+    "url": "https://www.vanityfair.com/",
+    "description": "Glossy long reads on Hollywood, power and scandal, with enough polish to sparkle on a coffee table.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "culture",
+      "politics"
+    ]
+  },
+  {
+    "id": "variety",
+    "title": "Variety",
+    "url": "https://variety.com/",
+    "description": "Hollywood's trade bible: box office numbers, deals and awards chatter before everyone else hears it.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "culture",
+      "business"
+    ]
+  },
+  {
+    "id": "venturebeat",
+    "title": "VentureBeat",
+    "url": "https://venturebeat.com/",
+    "description": "Enterprise tech and AI coverage for people who read funding rounds for fun.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "business"
+    ]
+  },
+  {
+    "id": "vogue",
+    "title": "Vogue",
+    "url": "https://www.vogue.com/",
+    "description": "The fashion world's front row: runway reports, cover stars and trend verdicts that shape closets.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "vogue-uk",
+    "title": "Vogue UK",
+    "url": "https://www.vogue.co.uk/",
+    "description": "British edition of the fashion bible, with royal-adjacent style and London's catwalk gossip.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "culture"
+    ]
+  },
+  {
+    "id": "vox",
+    "title": "Vox",
+    "url": "https://www.vox.com/",
+    "description": "Explainer journalism that answers the question you were too embarrassed to ask, usually with charts.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "vulture",
+    "title": "Vulture",
+    "url": "https://www.vulture.com/",
+    "description": "New York Magazine's pop culture arm, equally happy dissecting prestige TV and a pop star's feud.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "washingtonexaminer",
+    "title": "Washington Examiner",
+    "url": "https://www.washingtonexaminer.com/",
+    "description": "Conservative-leaning Beltway coverage and commentary, popular on right-of-center news aggregators.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "whats-on-netflix",
+    "title": "What's on Netflix",
+    "url": "https://www.whats-on-netflix.com/",
+    "description": "Your guide to what's arriving and leaving the streamer, so the endless scroll has a plan.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "windowscentral",
+    "title": "Windows Central",
+    "url": "https://www.windowscentral.com/",
+    "description": "Microsoft fan HQ covering Windows, Xbox and Surface with enthusiasm and a lot of reviews.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech",
+      "gaming"
+    ]
+  },
+  {
+    "id": "windowslatest",
+    "title": "Windows Latest",
+    "url": "https://www.windowslatest.com/",
+    "description": "Rapid-fire Windows news, update bugs and tips for anyone living inside Microsoft's ecosystem.",
+    "tier": "D",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "wired",
+    "title": "Wired",
+    "url": "https://www.wired.com/",
+    "description": "Where technology meets culture, with smart features on AI, security and the future arriving early.",
+    "tier": "A",
+    "tags": [
+      "american",
+      "tech",
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "worldofreel",
+    "title": "World of Reel",
+    "url": "https://www.worldofreel.com/",
+    "description": "Film news and awards-season handicapping with a strong opinion about nearly every release.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "zdnet",
+    "title": "ZDNET",
+    "url": "https://www.zdnet.com/",
+    "description": "Long-running tech outlet for product reviews, enterprise news and practical gadget buying advice.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "tech",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-23T18:25:07.751Z"
+  },
+  {
+    "id": "zerohedge",
+    "title": "Zero Hedge",
+    "url": "https://www.zerohedge.com/",
+    "description": "Doom-leaning finance blog under a pseudonym, beloved by markets traders and conspiracy-curious alike.",
+    "tier": "F",
+    "tags": [
+      "american",
+      "business",
+      "politics"
+    ]
+  },
+  {
+    "id": "thesun-us",
+    "title": "The Sun US",
+    "url": "https://www.the-sun.com/",
+    "description": "American edition of the British tabloid, heavy on celebrity, crime and cheeky headlines.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "rte-nuacht",
+    "title": "Nuacht RTÉ",
+    "url": "https://www.rte.ie/news/nuacht/",
+    "description": "RTÉ's Irish-language news service, covering the day's stories as Gaeilge.",
+    "tier": "C",
+    "tags": [
+      "irish",
+      "gaeilge",
+      "news"
+    ]
+  },
+  {
+    "id": "independent-seachtain",
+    "title": "Seachtain",
+    "url": "https://www.independent.ie/seachtain/",
+    "description": "The Irish Independent's weekly Irish-language section, with news and features for Gaeilge readers.",
+    "tier": "D",
+    "tags": [
+      "irish",
+      "gaeilge",
+      "news"
+    ]
+  },
+  {
+    "id": "thejournal-gaeilge",
+    "title": "TheJournal.ie as Gaeilge",
+    "url": "https://www.thejournal.ie/gaeilge/news/",
+    "description": "TheJournal's Irish-language desk, bringing the day's headlines to readers in Gaeilge.",
+    "tier": "D",
+    "tags": [
+      "irish",
+      "gaeilge",
+      "news"
+    ]
+  },
+  {
+    "id": "tuairisc",
+    "title": "Tuairisc.ie",
+    "url": "https://tuairisc.ie/",
+    "description": "Independent Irish-language news site with current affairs, politics and sport written as Gaeilge.",
+    "tier": "C",
+    "tags": [
+      "irish",
+      "gaeilge",
+      "news"
+    ]
+  },
+  {
+    "id": "news-ycombinator",
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com/",
+    "description": "Y Combinator's minimalist link board where programmers argue brilliantly about startups, code and everything else.",
+    "tier": "A",
+    "tags": [
+      "international",
+      "tech"
+    ]
+  },
+  {
+    "id": "wikipedia-current-events",
+    "title": "Wikipedia: Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events",
+    "description": "Wikipedia portal summarizing daily world events.",
+    "tier": "C",
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "id": "trends-google",
+    "title": "Google Trends",
+    "url": "https://trends.google.com/",
+    "description": "Shows trending Google searches and topics.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "tech"
+    ]
+  },
+  {
+    "id": "unherd",
+    "title": "UnHerd",
+    "url": "https://unherd.com/",
+    "description": "British contrarian outlet running heterodox essays and commentary that deliberately resists the herd.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "liberalcurrents",
+    "title": "Liberal Currents",
+    "url": "https://www.liberalcurrents.com/",
+    "description": "Small left-liberal magazine publishing essays on politics and ideas for the theory-loving reader.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "mississippitoday",
+    "title": "Mississippi Today",
+    "url": "https://mississippitoday.org/",
+    "description": "Nonprofit newsroom doing serious statehouse and accountability reporting for Mississippi.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "barrons",
+    "title": "Barron's",
+    "url": "https://www.barrons.com/",
+    "description": "Dow Jones weekly-turned-digital for investors, with stock picks and market analysis.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "gamespot",
+    "title": "GameSpot",
+    "url": "https://www.gamespot.com/",
+    "description": "Veteran game site with reviews, trailers and news that has been scoring games since the dial-up days.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "gaming"
+    ]
+  },
+  {
+    "id": "themirror",
+    "title": "The Mirror US",
+    "url": "https://www.themirror.com/",
+    "description": "The British tabloid's American edition, mixing celebrity, royals and viral stories for US readers.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-15T18:01:39.675Z"
+  },
+  {
+    "id": "alaskapublic",
+    "title": "Alaska Public Media",
+    "url": "https://alaskapublic.org/",
+    "description": "Public radio and TV newsroom covering Alaska, from state politics to life at the edge of the map.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "contrariannews",
+    "title": "The Contrarian",
+    "url": "https://www.contrariannews.org/",
+    "description": "Progressive news and commentary outlet with a Resistance-friendly voice and a growing roster of writers.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "gulfcoastnewsnow",
+    "title": "Gulf Coast News Now",
+    "url": "https://www.gulfcoastnewsnow.com/",
+    "description": "Local TV news for the Mississippi Gulf Coast, from weather to city hall.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-16T15:27:42.935Z"
+  },
+  {
+    "id": "lwn",
+    "title": "Linux Weekly News",
+    "url": "https://lwn.net/",
+    "description": "The respected Linux and open source journal, where kernel developments get proper depth and subscribers get early peeks.",
+    "tier": "C",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "quantamagazine",
+    "title": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/",
+    "description": "Beautifully written math and science stories that make black holes and proofs feel approachable.",
+    "tier": "B",
+    "tags": [
+      "science",
+      "american"
+    ]
+  },
+  {
+    "id": "abc7ny",
+    "title": "abc7NY",
+    "url": "https://abc7ny.com/",
+    "description": "WABC's New York City local news, with breaking stories, traffic and the weather you'll grumble about.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "benzinga",
+    "title": "Benzinga",
+    "url": "https://www.benzinga.com/",
+    "description": "Fast stock market news, analyst moves and trader chatter for the retail investing crowd.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-18T12:14:26.256Z"
+  },
+  {
+    "id": "dnyuz",
+    "title": "DNYUZ",
+    "url": "https://dnyuz.com/",
+    "description": "Aggregator that republishes stories from major outlets, so it's often a mirror of better-known reporting.",
+    "tier": "E",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "firstpost",
+    "title": "Firstpost",
+    "url": "https://www.firstpost.com/",
+    "description": "Indian digital news outlet with brisk coverage of politics, world affairs and explainers.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-18T12:53:45.969Z"
+  },
+  {
+    "id": "irishstar",
+    "title": "Irish Star",
+    "url": "https://www.irishstar.com/",
+    "description": "Irish tabloid edition serving up celebrity, crime, sport and viral oddities in big bold headlines.",
+    "tier": "C",
+    "tags": [
+      "irish",
+      "news",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-28T15:39:44.438Z"
+  },
+  {
+    "id": "occrp",
+    "title": "OCCRP",
+    "url": "https://www.occrp.org/",
+    "description": "Investigative network tracking organized crime and corruption across borders, with serious journalists and receipts.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "pjmedia",
+    "title": "PJ Media",
+    "url": "https://pjmedia.com/",
+    "description": "Right-leaning American news and opinion site with brisk takes on politics and culture-war flashpoints.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-27T16:48:24.578Z"
+  },
+  {
+    "id": "thedefiant",
+    "title": "The Defiant",
+    "url": "https://thedefiant.io/",
+    "description": "Crypto-focused outlet explaining DeFi, tokens and web3 for readers trying to follow the money.",
+    "tier": "D",
+    "tags": [
+      "business",
+      "tech"
+    ],
+    "flaggedForRetiringAt": "2026-11-18T12:14:26.256Z"
+  },
+  {
+    "id": "foreignaffairs",
+    "title": "Foreign Affairs",
+    "url": "https://www.foreignaffairs.com/",
+    "description": "The establishment's go-to journal for foreign policy essays, written by diplomats, scholars and prospective cabinet members.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "international",
+      "politics"
+    ]
+  },
+  {
+    "id": "lbpost",
+    "title": "Long Beach Post",
+    "url": "https://lbpost.com/",
+    "description": "Local news from Long Beach, California: city hall, the port, food and neighborhood happenings.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-18T12:14:26.256Z"
+  },
+  {
+    "id": "patch",
+    "title": "Patch",
+    "url": "https://patch.com/",
+    "description": "Hyperlocal news network covering thousands of American towns, from school boards to bake sales.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-26T17:02:20.443Z"
+  },
+  {
+    "id": "tehrantimes",
+    "title": "Tehran Times",
+    "url": "https://www.tehrantimes.com/",
+    "description": "Iran's English-language daily, offering the Tehran establishment's view of regional and world events.",
+    "tier": "D",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-18T12:14:26.256Z"
+  },
+  {
+    "id": "ynetnews",
+    "title": "Ynetnews",
+    "url": "https://www.ynetnews.com/",
+    "description": "English edition of Israel's Yedioth Ahronoth, covering Israeli news, security and society.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "theshortcut",
+    "title": "The Shortcut",
+    "url": "https://www.theshortcut.com/",
+    "description": "A food-and-drink site that digs into what's behind your groceries, restaurant trends and kitchen gadgets, with a curious eye.",
+    "tier": "D",
+    "tags": [
+      "culture",
+      "american"
+    ],
+    "flaggedForRetiringAt": "2026-11-21T14:42:36.763Z"
+  },
+  {
+    "id": "broadbandbreakfast",
+    "title": "Broadband Breakfast",
+    "url": "https://broadbandbreakfast.com/",
+    "description": "Trade news for people who care deeply about fiber, spectrum and who gets the federal internet money.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "business",
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "spokesman",
+    "title": "The Spokesman-Review",
+    "url": "https://www.spokesman.com/",
+    "description": "Spokane's daily paper, covering Eastern Washington and the Inland Northwest with proper old-school local reporting and sports.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "sports",
+      "american"
+    ]
+  },
+  {
+    "id": "thepointmag",
+    "title": "The Point Magazine",
+    "url": "https://thepointmag.com/",
+    "description": "A Chicago-born philosophical quarterly where essayists take everyday life apart slowly, for readers who like their culture with footnotes.",
+    "tier": "D",
+    "tags": [
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "ndtv",
+    "title": "NDTV",
+    "url": "https://www.ndtv.com/",
+    "description": "India's go-to 24-hour news channel online, covering breaking headlines, politics, cricket and Bollywood with a big national audience.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "politics",
+      "international"
+    ],
+    "flaggedForRetiringAt": "2026-11-19T15:48:24.656Z"
+  },
+  {
+    "id": "straitstimes",
+    "title": "The Straits Times",
+    "url": "https://www.straitstimes.com/",
+    "description": "Singapore's paper of record, tidy and thorough, and a reliable window onto Southeast Asian politics and business.",
+    "tier": "B",
+    "tags": [
+      "news",
+      "international",
+      "business",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-19T15:48:24.656Z"
+  },
+  {
+    "id": "thestar",
+    "title": "The Star (Malaysia)",
+    "url": "https://www.thestar.com.my/",
+    "description": "Malaysia's biggest English-language daily, covering national news, business and Southeast Asian happenings with a steady regional eye.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "international",
+      "business"
+    ],
+    "flaggedForRetiringAt": "2026-11-19T15:48:24.656Z"
+  },
+  {
+    "id": "accuweather",
+    "title": "AccuWeather",
+    "url": "https://www.accuweather.com/",
+    "description": "Forecasts, storm alerts and hurricane tracking, the site you open the moment the sky looks suspicious.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "international",
+      "news",
+      "science"
+    ],
+    "flaggedForRetiringAt": "2026-11-20T13:42:09.466Z"
+  },
+  {
+    "id": "govexec",
+    "title": "GovExec.com",
+    "url": "https://www.govexec.com/",
+    "description": "Covers the federal government beat for the people who work in it: agencies, workforce, contracting and Washington bureaucracy.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "pennlive",
+    "title": "PennLive",
+    "url": "https://www.pennlive.com/",
+    "description": "Central Pennsylvania's local paper online, from Harrisburg politics to Penn State football and everything in between.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ],
+    "flaggedForRetiringAt": "2026-11-20T13:42:09.466Z"
+  },
+  {
+    "id": "the-express",
+    "title": "The Express US",
+    "url": "https://www.the-express.com/",
+    "description": "The Daily Express's American cousin, serving up royals, celebrity and quick-hit headlines with plenty of tabloid flair.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ],
+    "flaggedForRetiringAt": "2026-11-20T13:42:09.466Z"
+  },
+  {
+    "id": "thebiglead",
+    "title": "The Big Lead",
+    "url": "https://www.thebiglead.com/",
+    "description": "Sports news with a bar-stool attitude, mixing scoops, media gossip and hot takes for the fan who reads everything.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "tampabay",
+    "title": "Tampa Bay Times",
+    "url": "https://www.tampabay.com/",
+    "description": "Florida's Pulitzer-winning regional paper, strong on watchdog reporting and the Gulf Coast's hurricanes, politics and general chaos.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "commondreams",
+    "title": "Common Dreams",
+    "url": "https://www.commondreams.org/",
+    "description": "Nonprofit progressive newsroom that wears its left-leaning heart on its sleeve, with daily headlines on politics, climate and economic justice.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "wjla",
+    "title": "WJLA",
+    "url": "https://wjla.com/",
+    "description": "Washington, D.C.'s ABC affiliate, serving up local headlines, traffic, weather and the occasional Capitol Hill spillover.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-22T14:38:37.068Z"
+  },
+  {
+    "id": "fox2detroit",
+    "title": "FOX 2 Detroit",
+    "url": "https://www.fox2detroit.com/",
+    "description": "Detroit's local Fox station, serving up Motor City headlines, weather, traffic and sports, with a few national stories mixed in.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-23T18:25:07.751Z"
+  },
+  {
+    "id": "theunpopulist",
+    "title": "The UnPopulist",
+    "url": "https://www.theunpopulist.net/",
+    "description": "A pro-liberal-democracy publication that pushes back on populism of every stripe, with plenty of essays and earnest argument.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "telegraphherald",
+    "title": "Telegraph Herald",
+    "url": "https://www.telegraphherald.com/",
+    "description": "Dubuque's hometown daily, covering Iowa, Illinois and Wisconsin tri-state news with the local detail big outlets skip.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "abc7news",
+    "title": "ABC7 News San Francisco",
+    "url": "https://abc7news.com/",
+    "description": "KGO's Bay Area station for local breaking news, traffic, weather and everything happening from San Jose to the Golden Gate.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "inc",
+    "title": "Inc",
+    "url": "https://www.inc.com/",
+    "description": "Startup and small-business magazine with founder profiles, growth advice and its famous Inc. 5000 list of fast-growing companies.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "business"
+    ]
+  },
+  {
+    "id": "politico-2",
+    "title": "Politico Europe",
+    "url": "https://www.politico.eu/",
+    "description": "Brussels insider reading: the EU's power games, trade fights and policy gossip, served with Politico's trademark swagger.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "politics",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2026-11-25T17:22:55.515Z"
+  },
+  {
+    "id": "tennessean",
+    "title": "The Tennessean",
+    "url": "https://www.tennessean.com/",
+    "description": "Nashville's daily paper, covering Music City politics, country music, Titans football and everything else happening across Tennessee.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "inquirer",
+    "title": "The Philadelphia Inquirer",
+    "url": "https://www.inquirer.com/",
+    "description": "Philly's hometown paper of record, covering city hall, the Eagles and everything in between with Pulitzer-winning grit.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "sports"
+    ]
+  },
+  {
+    "id": "broadbandtvnews",
+    "title": "Broadband TV News",
+    "url": "https://www.broadbandtvnews.com/",
+    "description": "Trade news for people who care how video reaches your screen, from streaming platforms to satellite and cable.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "business",
+      "international"
+    ]
+  },
+  {
+    "id": "theparisreview",
+    "title": "The Paris Review",
+    "url": "https://www.theparisreview.org/",
+    "description": "Literary quarterly famous for its long author interviews; the place to read fiction and poetry with a cup of tea.",
+    "tier": "C",
+    "tags": [
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "ktla",
+    "title": "KTLA 5",
+    "url": "https://ktla.com/",
+    "description": "Los Angeles' long-running local news station, strong on breaking stories, car chases and morning-show cheer.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "meduza",
+    "title": "Meduza",
+    "url": "https://meduza.io/",
+    "description": "Independent Russian exile newsroom with an English edition, covering Russia and Ukraine with sharp, hard-won reporting.",
+    "tier": "B",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "nbclosangeles",
+    "title": "NBC Los Angeles",
+    "url": "https://www.nbclosangeles.com/",
+    "description": "NBC's local station for Southern California, serving up traffic, wildfires, weather and whatever the Dodgers are up to.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "united24media",
+    "title": "UNITED24 Media",
+    "url": "https://united24media.com/",
+    "description": "Ukraine-focused English-language outlet reporting on the war, politics and defense tech from a decidedly Kyiv-side view.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "news",
+      "politics"
+    ],
+    "flaggedForRetiringAt": "2026-11-30T19:27:23.193Z"
+  },
+  {
+    "id": "persuasion",
+    "title": "Persuasion",
+    "url": "https://www.persuasion.community/",
+    "description": "Yascha Mounk's pro-liberal-democracy publication, hosting essays and debate from many writers rather than one voice.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  }
+]

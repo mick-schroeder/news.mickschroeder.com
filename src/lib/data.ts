@@ -26,8 +26,10 @@ function iconNode(name: string) {
 function flag(country: string): Flag {
   const svg = flags[country as keyof typeof flags]
   const match = svg?.match(/viewBox="([^"]+)"[^>]*>([\s\S]*)<\/svg>/)
-  if (!match) throw new Error(`Unknown flag: ${country}`)
-  return { viewBox: match[1], body: match[2] }
+  const [, viewBox, body] = match ?? []
+  if (viewBox === undefined || body === undefined)
+    throw new Error(`Unknown flag: ${country}`)
+  return { viewBox, body }
 }
 
 /** Tags in display order. */

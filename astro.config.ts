@@ -1,5 +1,3 @@
-// @ts-check
-
 import tailwindcss from "@tailwindcss/vite"
 import { defineConfig, envField, fontProviders } from "astro/config"
 import react from "@astrojs/react"
@@ -53,16 +51,14 @@ export default defineConfig({
   },
   integrations: [
     react(), // Redirect pages are noindex.
-    sitemap({ filter: (page) => !page.endsWith("/redirect/") }),
+    sitemap({
+      filter: (page) => !page.endsWith("/redirect/"),
+      customPages: [`${site}/llms.txt`],
+    }),
     mdx(),
   ],
   env: {
     schema: {
-      DATA_URL: envField.string({
-        context: "server",
-        access: "public",
-        default: "https://data.news.mickschroeder.com",
-      }),
       GA4_MEASUREMENT_ID: envField.string({
         context: "server",
         access: "public",
