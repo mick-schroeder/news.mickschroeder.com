@@ -1942,7 +1942,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
   },
   {
     "id": "sfgate",
@@ -2948,7 +2949,8 @@
       "american",
       "tech",
       "gaming"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
   },
   {
     "id": "torrentfreak",
@@ -3587,7 +3589,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -4387,6 +4390,51 @@
       "international",
       "news",
       "politics"
+    ]
+  },
+  {
+    "id": "afp",
+    "title": "Agence France-Presse",
+    "url": "https://www.afp.com/en/",
+    "description": "The French wire giant, sending breaking news and striking photos from nearly every corner of the globe, now in English.",
+    "tier": "A",
+    "tags": [
+      "news",
+      "international"
+    ]
+  },
+  {
+    "id": "awfulannouncing",
+    "title": "Awful Announcing",
+    "url": "https://awfulannouncing.com/",
+    "description": "Sports media's favorite watchdog, dissecting broadcasters, rights deals and on-air gaffes with a knowing eye roll.",
+    "tier": "C",
+    "tags": [
+      "sports",
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "mprnews",
+    "title": "MPR News",
+    "url": "https://www.mprnews.org/",
+    "description": "Minnesota Public Radio's newsroom: solid, unflashy public-service reporting on the North Star State and beyond.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "american"
+    ]
+  },
+  {
+    "id": "pressassociation",
+    "title": "Press Association",
+    "url": "https://www.pressassociation.co.uk/",
+    "description": "Britain's national news agency, the quiet wire copy behind half the stories you read in UK papers.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "british"
     ]
   }
 ]
