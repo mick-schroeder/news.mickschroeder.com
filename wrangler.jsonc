@@ -8,4 +8,11 @@
     "not_found_handling": "404-page",
   },
   "routes": [{ "pattern": "news.mickschroeder.com", "custom_domain": true }],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "persist": true,
+    },
+  },
 }
