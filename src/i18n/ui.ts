@@ -17,13 +17,10 @@ const en = {
   "page.title": "{title} | {site}",
 
   "nav.main": "Main",
-  "nav.legal": "Legal",
   "nav.home": "Home",
   "nav.sources": "Sources",
   "nav.tags": "Tags",
   "nav.about": "About",
-  "nav.privacy": "Privacy",
-  "nav.terms": "Terms",
 
   "theme.label": "Theme",
   "theme.light": "Light",
@@ -31,7 +28,7 @@ const en = {
   "theme.system": "System",
 
   "footer.privacyChoices": "Privacy and cookie settings",
-  "footer.moreSites": "More sites",
+  "footer.network": "Mick Schroeder's sites",
   "link.newTab": "(opens in a new tab)",
 
   "kind.topic.one": "Topic",
