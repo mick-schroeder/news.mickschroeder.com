@@ -1749,8 +1749,7 @@
       "american",
       "culture",
       "business"
-    ],
-    "flaggedForRetiringAt": "2026-11-25T17:22:55.515Z"
+    ]
   },
   {
     "id": "puck",
@@ -1943,8 +1942,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
+    ]
   },
   {
     "id": "sfgate",
@@ -3418,8 +3416,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3578,8 +3575,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
+    ]
   },
   {
     "id": "theshortcut",
@@ -3590,8 +3586,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -4436,6 +4431,88 @@
     "tags": [
       "news",
       "british"
+    ]
+  },
+  {
+    "id": "alexjoneslive",
+    "title": "Alex Jones Live",
+    "url": "https://www.alexjoneslive.com/",
+    "description": "Infowars founder's home base for shouted conspiracy theories, supplement pitches and a famously loose relationship with facts.",
+    "tier": "F",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "dallasnews",
+    "title": "The Dallas Morning News",
+    "url": "https://www.dallasnews.com/",
+    "description": "North Texas's paper of record, strong on Dallas politics, Cowboys obsession and big-state business.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "sports",
+      "business"
+    ]
+  },
+  {
+    "id": "fox13now",
+    "title": "FOX 13 Salt Lake City",
+    "url": "https://www.fox13now.com/",
+    "description": "Utah local TV news with the usual mix of weather, crime, traffic and community stories.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "reason",
+    "title": "Reason",
+    "url": "https://www.reason.com/",
+    "description": "Libertarian magazine that questions every government rule with a straight face and a well-sharpened argument.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "theankler",
+    "title": "The Ankler",
+    "url": "https://theankler.com/",
+    "description": "Hollywood insider newsletter-turned-outlet, dishing on studio power plays and deals before the trades catch up.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "whyy",
+    "title": "WHYY",
+    "url": "https://whyy.org/",
+    "description": "Philadelphia's public media hub, covering the city, region and Delaware Valley with NPR-style steadiness.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "wsbtv",
+    "title": "WSB-TV",
+    "url": "https://www.wsbtv.com/",
+    "description": "Atlanta's Channel 2 delivers breaking local news, investigations and Georgia weather for the metro area.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
     ]
   }
 ]
