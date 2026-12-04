@@ -45,7 +45,6 @@ jobs:
       - name: Build site
         run: pnpm build
         env:
-          GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
           ADSENSE_CLIENT_ID: ${{ vars.ADSENSE_CLIENT_ID }}
 
       # Uploads dist/ as a new version (wrangler.jsonc); it goes live all at once.

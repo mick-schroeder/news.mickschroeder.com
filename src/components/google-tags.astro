@@ -1,5 +1,5 @@
 ---
-import { ADSENSE_CLIENT_ID, GA4_MEASUREMENT_ID } from "astro:env/server"
+import { ADSENSE_CLIENT_ID } from "astro:env/server"
 
 interface Props {
   /** Pages without content, like redirects, must not show ads. */
@@ -12,11 +12,10 @@ const consentRegions =
     " "
   )
 const production = import.meta.env.PROD
-const ga4 = production ? GA4_MEASUREMENT_ID : undefined
 const adsense = production && Astro.props.ads ? ADSENSE_CLIENT_ID : undefined
 ---
 
-{(ga4 || adsense) && <script is:inline define:vars={{ consentRegions }}>
+{adsense && <script is:inline define:vars={{ consentRegions }}>
   window.dataLayer = window.dataLayer || []
   window.gtag = function () {
     // gtag.js needs the arguments object itself, not an array.
@@ -36,19 +35,6 @@ const adsense = production && Astro.props.ads ? ADSENSE_CLIENT_ID : undefined
     wait_for_update: 500,
   })
 </script>}
-{ga4 && (
-  <>
-    <script
-      is:inline
-      async
-      src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`}
-    />
-    <script is:inline define:vars={{ ga4 }}>
-      gtag("js", new Date())
-      gtag("config", ga4)
-    </script>
-  </>
-)}
 {adsense && (
   <>
     <meta name="google-adsense-account" content={adsense} />

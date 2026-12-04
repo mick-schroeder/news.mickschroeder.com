@@ -122,14 +122,13 @@ The site is static files on [Cloudflare Workers](https://developers.cloudflare.c
 2. Create an API token from the **Edit Cloudflare Workers** template.
 3. In the GitHub repo under **Settings → Secrets and variables → Actions**, add:
 
-   | Kind                | Name                    | Value                             |
-   | ------------------- | ----------------------- | --------------------------------- |
-   | Secret              | `CLOUDFLARE_API_TOKEN`  | the token from step 2             |
-   | Secret              | `CLOUDFLARE_ACCOUNT_ID` | your Cloudflare account id        |
-   | Secret              | `ANTHROPIC_API_KEY`     | your Anthropic API key            |
-   | Variable (optional) | `ANTHROPIC_MODEL`       | defaults to `claude-sonnet-5-5`   |
-   | Variable (optional) | `GA4_MEASUREMENT_ID`    | Google Analytics, production only |
-   | Variable (optional) | `ADSENSE_CLIENT_ID`     | AdSense, production only          |
+   | Kind                | Name                    | Value                           |
+   | ------------------- | ----------------------- | ------------------------------- |
+   | Secret              | `CLOUDFLARE_API_TOKEN`  | the token from step 2           |
+   | Secret              | `CLOUDFLARE_ACCOUNT_ID` | your Cloudflare account id      |
+   | Secret              | `ANTHROPIC_API_KEY`     | your Anthropic API key          |
+   | Variable (optional) | `ANTHROPIC_MODEL`       | defaults to `claude-sonnet-5-5` |
+   | Variable (optional) | `ADSENSE_CLIENT_ID`     | AdSense, production only        |
 
 4. Run the **publish** workflow from the Actions tab. The first deploy creates the
    Worker and attaches `news.mickschroeder.com`. Check
@@ -178,8 +177,8 @@ feeds run only with `TEST_LIVE_FEEDS=1`:
 TEST_LIVE_FEEDS=1 node --test test/feeds.test.ts
 ```
 
-Analytics and ads (`GA4_MEASUREMENT_ID`, `ADSENSE_CLIENT_ID`) are off by default
-and only load in production builds on the live domain.
+Ads (`ADSENSE_CLIENT_ID`) are off by default and only load in production
+builds on the live domain.
 
 ### Stack
 

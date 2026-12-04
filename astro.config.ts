@@ -59,11 +59,6 @@ export default defineConfig({
   ],
   env: {
     schema: {
-      GA4_MEASUREMENT_ID: envField.string({
-        context: "server",
-        access: "public",
-        optional: true,
-      }),
       ADSENSE_CLIENT_ID: envField.string({
         context: "server",
         access: "public",
