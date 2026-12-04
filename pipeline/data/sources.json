@@ -3415,8 +3415,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-04T15:00:03.670Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3587,7 +3586,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-04T20:36:12.280Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -4529,6 +4529,41 @@
       "american",
       "politics",
       "business",
+      "news"
+    ]
+  },
+  {
+    "id": "goodmorningamerica",
+    "title": "Good Morning America",
+    "url": "https://www.goodmorningamerica.com/",
+    "description": "ABC's breakfast-hour institution online, mixing headlines, celebrity chats, lifestyle tips and cheerful couch banter for America's early risers.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "marketscreener",
+    "title": "MarketScreener",
+    "url": "https://www.marketscreener.com/",
+    "description": "A finance hub of stock quotes, market headlines and company news, handy for investors who want the numbers without the noise.",
+    "tier": "C",
+    "tags": [
+      "business",
+      "international"
+    ]
+  },
+  {
+    "id": "thenewworld",
+    "title": "The New World",
+    "url": "https://www.thenewworld.co.uk/",
+    "description": "A British newsletter-turned-outlet covering media and politics, popular with industry insiders who like their analysis served with a bit of attitude.",
+    "tier": "D",
+    "tags": [
+      "british",
+      "politics",
       "news"
     ]
   }
