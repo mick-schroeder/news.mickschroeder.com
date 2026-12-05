@@ -74,7 +74,8 @@
       "american",
       "culture",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
   },
   {
     "id": "adweek",
@@ -326,7 +327,8 @@
     "tags": [
       "american",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
   },
   {
     "id": "boston",
@@ -3404,7 +3406,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
   },
   {
     "id": "quantamagazine",
@@ -3415,7 +3418,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
   },
   {
     "id": "abc7ny",
@@ -3586,8 +3590,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-04T20:36:12.280Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -4421,8 +4424,7 @@
     "tags": [
       "news",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-04T15:00:03.670Z"
+    ]
   },
   {
     "id": "pressassociation",
@@ -4542,7 +4544,8 @@
       "american",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
   },
   {
     "id": "marketscreener",
@@ -4565,6 +4568,18 @@
       "british",
       "politics",
       "news"
+    ]
+  },
+  {
+    "id": "thetab",
+    "title": "The Tab",
+    "url": "https://thetab.com/",
+    "description": "Student-focused site serving campus gossip, pop culture and listicles with a cheeky tone, aimed at university-age readers.",
+    "tier": "C",
+    "tags": [
+      "culture",
+      "british",
+      "american"
     ]
   }
 ]
