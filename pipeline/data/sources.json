@@ -1749,8 +1749,7 @@
       "american",
       "culture",
       "business"
-    ],
-    "flaggedForRetiringAt": "2026-12-06T15:47:03.238Z"
+    ]
   },
   {
     "id": "puck",
@@ -1943,7 +1942,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-06T22:30:26.764Z"
   },
   {
     "id": "sfgate",
