@@ -1,0 +1,19 @@
+---
+interface Props {
+  /** The site's name, linked home. */
+  name: string
+  /** Leave the name out, when the page shows it large itself. */
+  hideTitle?: boolean
+}
+const { name, hideTitle = false } = Astro.props
+---
+
+<header class="flex min-h-13 items-center gap-4 px-4 py-3 sm:px-6">
+  {!hideTitle && (
+    <a href="/" class="font-heading text-lg font-bold tracking-tight">
+      {name}
+    </a>
+  )}
+  <!-- The site's own links, at the right -->
+  <slot />
+</header>

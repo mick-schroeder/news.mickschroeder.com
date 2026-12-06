@@ -1,6 +1,8 @@
 ---
+import PageHeader from "@/components/page-header.astro"
 import { buttonVariants } from "@/components/ui/button"
 import Layout from "@/layouts/main.astro"
+import { cn } from "@/lib/utils"
 import { getTranslations } from "@/i18n/utils"
 
 const t = getTranslations(Astro.currentLocale)
@@ -11,10 +13,9 @@ const t = getTranslations(Astro.currentLocale)
   description={t("notFound.description")}
   noindex
 >
-  <div class="mx-auto max-w-xl py-16 text-center">
-    <h1 class="mb-6 text-4xl font-semibold">{t("notFound.title")}</h1>
-    <a href="/" class={buttonVariants({ variant: "outline" })}>
+  <PageHeader title={t("notFound.title")}>
+    <a href="/" class={cn(buttonVariants({ size: "lg" }), "mt-8")}>
       {t("notFound.home")}
     </a>
-  </div>
+  </PageHeader>
 </Layout>

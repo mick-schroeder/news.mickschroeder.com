@@ -1,60 +1,63 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@plugin "@tailwindcss/typography";
 
 @custom-variant dark (&:is(.dark *));
 
-/* Cross-fade between pages where supported. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
-  }
+:root {
+  color-scheme: dark;
+  --background: #000;
+  --foreground: #f5f5f4;
+  --card: #000;
+  --card-foreground: oklch(0.985 0.001 106.423);
+  --popover: oklch(0.216 0.006 56.043);
+  --popover-foreground: oklch(0.985 0.001 106.423);
+  --primary: #34d399;
+  --primary-foreground: #022c22;
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.268 0.007 34.298);
+  --muted-foreground: oklch(0.709 0.01 56.259);
+  --accent: oklch(0.268 0.007 34.298);
+  --accent-foreground: oklch(0.985 0.001 106.423);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: #1c1917;
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.553 0.013 58.071);
 }
 
 @theme inline {
-  --font-logo: var(--font-manufacturing-consent);
-  --color-tier-s: var(--tier-s);
-  --color-tier-a: var(--tier-a);
-  --color-tier-b: var(--tier-b);
-  --color-tier-c: var(--tier-c);
-  --color-tier-d: var(--tier-d);
-  --color-tier-e: var(--tier-e);
-  --color-tier-f: var(--tier-f);
-  --color-band: var(--band);
-  --color-band-strong: var(--band-strong);
-  --font-heading: var(--font-newsreader);
-  --animate-marquee: marquee 120s linear infinite;
-  --animate-marquee-up: marquee-up 30s linear infinite;
-  @keyframes marquee {
-    to {
-      transform: translateX(-50%);
-    }
-  }
-  @keyframes marquee-up {
-    to {
-      transform: translateY(-50%);
-    }
-  }
-  --font-sans: var(--font-inter);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --color-foreground: var(--foreground);
   --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-tier-s: var(--color-red-500);
+  --color-tier-a: var(--color-orange-400);
+  --color-tier-b: var(--color-yellow-400);
+  --color-tier-c: var(--color-green-400);
+  --color-tier-d: var(--color-cyan-400);
+  --color-tier-e: var(--color-indigo-400);
+  --color-tier-f: var(--color-fuchsia-400);
+  /* Helvetica where it's installed (Apple devices), Inter Tight elsewhere */
+  --font-heading: var(--font-sans);
+  --font-sans: "Helvetica Neue", Helvetica, var(--font-inter-tight);
+  --font-mono: "SFMono-Regular", Consolas, monospace;
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -64,151 +67,97 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-:root {
-  --background: oklch(0.985 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  /* Brand green, the one accent. */
-  --primary: oklch(0.508 0.118 165.612);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --radius: 0.375rem;
-  /* Tier list fills, black text on each. */
-  --tier-foreground: oklch(0 0 0);
-  --tier-s: var(--color-red-400);
-  --tier-a: var(--color-orange-300);
-  --tier-b: var(--color-yellow-300);
-  --tier-c: var(--color-green-300);
-  --tier-d: var(--color-cyan-300);
-  --tier-e: var(--color-indigo-400);
-  --tier-f: var(--color-fuchsia-400);
-  /* Marker band under the filter words. */
-  --band: var(--color-emerald-300);
-  --band-strong: var(--color-emerald-400);
-  color-scheme: light;
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  /* Brand green, lighter with dark text, as shadcn inverts primary. */
-  --primary: oklch(0.696 0.17 162.48);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  /* Tier fills a step deeper, so they don't glare on dark. */
-  --tier-s: var(--color-red-500);
-  --tier-a: var(--color-orange-400);
-  --tier-b: var(--color-yellow-400);
-  --tier-c: var(--color-green-400);
-  --tier-d: var(--color-cyan-400);
-  --tier-e: var(--color-indigo-400);
-  --tier-f: var(--color-fuchsia-400);
-  --band: var(--color-emerald-800);
-  --band-strong: var(--color-emerald-700);
-  color-scheme: dark;
+/* Cross-fade between pages where supported. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
   html {
-    @apply font-sans;
     /* Same width whether or not a page scrolls. */
     scrollbar-gutter: stable;
   }
-  h1,
-  h2,
-  h3 {
-    @apply font-heading tracking-tight;
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-foreground;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 4px;
+  }
+  [hidden] {
+    display: none !important;
   }
 }
 
-/* Tag colours: --tag fills with white text (700s keep 4.5:1), --tag-hover darkens it, --tag-ink colours icons on the page. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Tag icon colours, by the colour name in tags.json. */
 [data-tag-color="red"] {
-  --tag: var(--color-red-700);
+  --tag: var(--color-red-400);
 }
 [data-tag-color="orange"] {
-  --tag: var(--color-orange-700);
+  --tag: var(--color-orange-400);
 }
 [data-tag-color="amber"] {
-  --tag: var(--color-amber-700);
+  --tag: var(--color-amber-400);
 }
 [data-tag-color="yellow"] {
-  --tag: var(--color-yellow-700);
+  --tag: var(--color-yellow-400);
 }
 [data-tag-color="lime"] {
-  --tag: var(--color-lime-700);
+  --tag: var(--color-lime-400);
 }
 [data-tag-color="green"] {
-  --tag: var(--color-green-700);
+  --tag: var(--color-green-400);
 }
 [data-tag-color="emerald"] {
-  --tag: var(--color-emerald-700);
+  --tag: var(--color-emerald-400);
 }
 [data-tag-color="teal"] {
-  --tag: var(--color-teal-700);
+  --tag: var(--color-teal-400);
 }
 [data-tag-color="cyan"] {
-  --tag: var(--color-cyan-700);
+  --tag: var(--color-cyan-400);
 }
 [data-tag-color="sky"] {
-  --tag: var(--color-sky-700);
+  --tag: var(--color-sky-400);
 }
 [data-tag-color="blue"] {
-  --tag: var(--color-blue-700);
+  --tag: var(--color-blue-400);
 }
 [data-tag-color="indigo"] {
-  --tag: var(--color-indigo-700);
+  --tag: var(--color-indigo-400);
 }
 [data-tag-color="violet"] {
-  --tag: var(--color-violet-700);
+  --tag: var(--color-violet-400);
 }
 [data-tag-color="purple"] {
-  --tag: var(--color-purple-700);
+  --tag: var(--color-purple-400);
 }
 [data-tag-color="fuchsia"] {
-  --tag: var(--color-fuchsia-700);
+  --tag: var(--color-fuchsia-400);
 }
 [data-tag-color="pink"] {
-  --tag: var(--color-pink-700);
+  --tag: var(--color-pink-400);
 }
 [data-tag-color="rose"] {
-  --tag: var(--color-rose-700);
-}
-[data-tag-color] {
-  --tag-hover: color-mix(in oklch, var(--tag), black 15%);
-  --tag-ink: var(--tag);
-}
-.dark [data-tag-color],
-.dark[data-tag-color] {
-  --tag-ink: color-mix(in oklch, var(--tag), white 35%);
+  --tag: var(--color-rose-400);
 }

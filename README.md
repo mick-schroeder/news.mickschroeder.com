@@ -211,7 +211,8 @@ edit them there. The model can be changed without a code change by setting
   `slots()` and render odd items as the element.
 - **UI** uses the shadcn components in `src/components/ui` and their variants.
   Use Tailwind utilities for layout and keep theme tokens in
-  `src/styles/global.css`.
+  `src/styles/global.css`, which follows mickschroeder.com: black, Helvetica,
+  green only for small accents.
 
 ### Adding a language
 
@@ -219,7 +220,7 @@ edit them there. The model can be changed without a code change by setting
    Missing keys fall back to English.
 2. Add `src/pages/[lang]/` routes for it (Astro i18n prefixes every language but
    English) and pass the locale to React islands as a prop.
-3. Translate the MDX prose pages under the same prefix.
+3. Translate the Markdown pages (`src/pages/about.md`) under the same prefix.
 
 ## License
 

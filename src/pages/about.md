@@ -4,12 +4,6 @@ title: About
 description: News Shuffle takes you to a random news source.
 ---
 
-import Link from "@/components/mdx-link.astro"
-
-export const components = { a: Link }
-
-News Shuffle takes you to a random news source.
-
 Most of us read the same few sites. News Shuffle is a way out of that habit:
 pick the topics, regions and feeds you care about, shuffle, and land on a
 newsroom you might never have found.

@@ -22,11 +22,6 @@ const en = {
   "nav.tags": "Tags",
   "nav.about": "About",
 
-  "theme.label": "Theme",
-  "theme.light": "Light",
-  "theme.dark": "Dark",
-  "theme.system": "System",
-
   "footer.privacyChoices": "Privacy and cookie settings",
   "footer.network": "Mick Schroeder's sites",
   "link.newTab": "(opens in a new tab)",

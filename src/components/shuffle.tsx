@@ -74,8 +74,7 @@ export function Shuffle({
   const actions = (source: Pick) => (
     <>
       <Button
-        size="xl"
-        className="flex-1"
+        size="lg"
         disabled={loading}
         focusableWhenDisabled
         onClick={pickAgain}
@@ -85,7 +84,7 @@ export function Shuffle({
       </Button>
       <ExternalLink
         href={source.url}
-        button={{ variant: "outline", size: "xl" }}
+        button={{ variant: "outline", size: "lg" }}
         aria-disabled={loading}
         onClick={open}
       >
@@ -95,14 +94,14 @@ export function Shuffle({
   )
 
   return (
-    <div className="mx-auto flex max-w-4xl flex-col gap-6 pt-2">
+    <div className="flex flex-col gap-4">
       <FilterSentence
         tags={tags}
         tiers={tiers}
         filters={filters}
         onChange={update}
       />
-      <div className="-mt-3 flex items-center justify-center gap-2 text-sm text-muted-foreground">
+      <div className="flex items-center gap-2 text-sm text-muted-foreground">
         <span aria-live="polite">
           {t.count("count.sources", matching.length)}
         </span>
@@ -133,20 +132,22 @@ export function Shuffle({
         )}
       </div>
 
-      <div className="mx-auto w-full max-w-xl space-y-6">
+      <div className="mt-6 max-w-3xl border-t pt-8">
         {current ? (
           <div aria-busy={loading}>
             <SourceCard
               source={current}
               tier={tiers.find((tier) => tier.id === current.tier)}
-              tags={tags.filter((tag) => current.tags.includes(tag.id))}
+              tags={tags.filter(
+                (tag) => tag.kind !== "feed" && current.tags.includes(tag.id)
+              )}
               loading={loading}
             >
               {actions(current)}
             </SourceCard>
           </div>
         ) : (
-          <Empty className="border">
+          <Empty>
             <EmptyHeader>
               <EmptyTitle>{t("shuffle.noMatch")}</EmptyTitle>
               <EmptyDescription>{t("shuffle.noMatchHint")}</EmptyDescription>

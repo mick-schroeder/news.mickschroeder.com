@@ -1,38 +1,67 @@
 ---
 import BaseHead, { type Props as HeadProps } from "@/components/base-head.astro"
-import { PageBreadcrumb } from "@/components/page-breadcrumb"
 import { SiteBar } from "@/components/site/site-bar"
+import SiteHeader from "@/components/site/site-header.astro"
 import SiteFooter from "@/components/site-footer.astro"
-import SiteHeader from "@/components/site-header.astro"
 import { getTranslations } from "@/i18n/utils"
 import { breadcrumbs } from "@/lib/json-ld"
 import "@/styles/global.css"
 
 export interface Props extends HeadProps {
-  /** Breadcrumbs after Home; the last is this page. */
+  /** Breadcrumbs after Home, for search engines; the last is this page. */
   crumbs?: { name: string; path: string }[]
+  /** Leave the header's site title out, when the page shows it large itself. */
+  hideTitle?: boolean
 }
 
-const { crumbs, jsonLd = [], ...head } = Astro.props
+const { crumbs, hideTitle = false, jsonLd = [], ...head } = Astro.props
 const t = getTranslations(Astro.currentLocale)
 const trail = crumbs && [
   { name: t("nav.home"), url: Astro.site! },
   ...crumbs.map(({ name, path }) => ({ name, url: new URL(path, Astro.site) })),
 ]
+const path = Astro.url.pathname
+const links = [
+  { href: "/", label: t("nav.home") },
+  { href: "/sources/", label: t("nav.sources") },
+  { href: "/tags/", label: t("nav.tags") },
+  { href: "/about/", label: t("nav.about") },
+]
 ---
 
-<html lang={t.lang}>
+<html lang={t.lang} class="dark">
   <head>
     <BaseHead
       {...head}
       jsonLd={trail ? [...jsonLd, breadcrumbs(trail)] : jsonLd}
     />
   </head>
-  <body class="flex min-h-svh flex-col">
+  <body class="flex min-h-svh flex-col antialiased">
     <SiteBar current={Astro.site?.origin} label={t("footer.network")} />
-    <SiteHeader />
-    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-8">
-      {trail && <PageBreadcrumb items={trail} />}
+    <SiteHeader name={t("site.title")} hideTitle={hideTitle}>
+      <nav aria-label={t("nav.main")} class="ml-auto whitespace-nowrap">
+        <ul class="flex gap-3 text-sm text-muted-foreground sm:gap-4">
+          {links.map(({ href, label }) => (
+            <li>
+              <a
+                href={href}
+                class="hover:text-foreground aria-[current]:text-foreground"
+                aria-current={
+                  path === href
+                    ? "page"
+                    : href !== "/" && path.startsWith(href)
+                      ? "true"
+                      : undefined
+                }
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </SiteHeader>
+    <main class="flex-1 px-4 sm:px-6">
       <slot />
     </main>
     <SiteFooter />

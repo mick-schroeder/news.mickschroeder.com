@@ -36,8 +36,6 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
-    "@astrojs/markdown-satteri": "^0.4.10",
-    "@astrojs/mdx": "^8.1.6",
     "@astrojs/react": "^7",
     "@astrojs/sitemap": "^3.7.6",
     "@base-ui/react": "^1.9.0",
@@ -62,7 +60,6 @@
   "devDependencies": {
     "@astrojs/check": "^0.9",
     "@eslint/js": "^10",
-    "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",

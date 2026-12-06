@@ -37,7 +37,7 @@ import { Slider } from "@/components/ui/slider"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { useIsMobile } from "@/hooks/use-mobile"
 import type { Facet, Filters, Tag, TierInfo } from "@/lib/shuffle"
-import { tagFill, tagInk } from "@/lib/tag-colors"
+import { tagInk } from "@/lib/tag-colors"
 import { cn } from "@/lib/utils"
 import { defaultLang, getTranslations, slots } from "@/i18n/utils"
 
@@ -47,11 +47,11 @@ const ANY = "*"
 
 // A word in the sentence that opens a picker.
 const word =
-  "group/word h-auto gap-[0.15em] px-[0.15em] py-0 font-heading text-[length:inherit] leading-[inherit] font-semibold text-foreground hover:bg-transparent aria-expanded:bg-transparent dark:hover:bg-transparent [&_svg:not([class*='size-'])]:size-[0.45em]"
+  "group/word h-auto gap-[0.15em] px-[0.15em] py-0 font-heading text-[length:inherit] leading-[inherit] font-extrabold tracking-[inherit] text-foreground hover:bg-transparent aria-expanded:bg-transparent dark:hover:bg-transparent [&_svg:not([class*='size-'])]:size-[0.45em]"
 
-// Marker band behind the lower half of the label marks it as a picker.
-const band =
-  "inline-flex items-center rounded-[0.08em] bg-linear-to-b from-transparent from-55% to-band to-55% px-[0.05em] transition-colors group-hover/word:to-band-strong group-aria-expanded/word:to-band-strong group-aria-pressed/word:to-band-strong"
+// A green underline marks the label as a picker.
+const underline =
+  "inline-flex items-center border-b-[0.07em] border-primary/50 transition-colors group-hover/word:border-primary group-aria-expanded/word:border-primary group-aria-pressed/word:border-primary"
 
 const chevron = (
   <ChevronDown
@@ -68,13 +68,13 @@ const group =
 // Most avatars shown; past that the last one becomes a count.
 const MAX_AVATARS = 4
 
-/** A tag as a round avatar: its flag, or its icon on its colour. */
+/** A tag as a round avatar: its flag, or its icon in its colour. */
 function TagAvatar({ tag }: { tag: Tag }) {
   return (
     <Avatar title={tag.title}>
       <AvatarFallback
         data-tag-color={tag.color}
-        className={cn("overflow-hidden", tag.color && tagFill)}
+        className={cn("overflow-hidden", tag.color && tagInk)}
       >
         <TagIcon
           tag={tag}
@@ -314,16 +314,10 @@ export function FilterSentence({
   const [part, setPart] = useState<Part>("topic")
   const [isOpen, setIsOpen] = useState(false)
   const words = useRef<Partial<Record<Part, HTMLButtonElement | null>>>({})
-  const line = useRef<HTMLParagraphElement>(null)
-  // Sentence height at open, so the popover holds still as words change.
-  const held = useRef(0)
   const mobile = useIsMobile()
 
   function setOpen(which: Part, next: boolean) {
-    if (next) {
-      setPart(which)
-      held.current = line.current?.offsetHeight ?? 0
-    }
+    if (next) setPart(which)
     setIsOpen(next)
   }
   const ofKind = (kind: Facet) => tags.filter((tag) => tag.kind === kind)
@@ -353,14 +347,6 @@ export function FilterSentence({
         lower={which === "topic"}
       />
     )
-
-  // Under the sentence's top edge at its held height, whichever word opened it.
-  const anchor = {
-    getBoundingClientRect: () => {
-      const box = line.current!.getBoundingClientRect()
-      return new DOMRect(box.x, box.y, box.width, held.current || box.height)
-    },
-  }
 
   const wordProps = (which: Part) => ({
     variant: "ghost" as const,
@@ -411,11 +397,11 @@ export function FilterSentence({
         }}
         render={<Button {...wordProps(which)} />}
       >
-        <span className={band}>{label(which)}</span>
+        <span className={underline}>{label(which)}</span>
         {chevron}
       </PopoverTrigger>
       <PopoverContent
-        anchor={anchor}
+        align="start"
         className="w-[min(42rem,calc(100vw-2rem))] gap-3 p-4"
       >
         <PopoverHeader>
@@ -435,7 +421,7 @@ export function FilterSentence({
       aria-pressed={part === which}
       onClick={() => setPart(which)}
     >
-      <span className={band}>{label(which)}</span>
+      <span className={underline}>{label(which)}</span>
       {chevron}
     </Button>
   )
@@ -450,10 +436,7 @@ export function FilterSentence({
 
   return (
     <div className="flex flex-col gap-4">
-      <p
-        ref={line}
-        className="text-center font-heading text-3xl leading-snug font-medium tracking-tight text-balance text-muted-foreground sm:text-4xl sm:leading-tight"
-      >
+      <p className="font-heading text-3xl leading-snug font-extrabold tracking-[-0.04em] text-muted-foreground sm:text-5xl sm:leading-tight">
         {sentence(popoverWord)}
       </p>
 
@@ -462,18 +445,15 @@ export function FilterSentence({
         onOpenChange={(next) => !next && setIsOpen(false)}
         showSwipeHandle
       >
-        <DrawerContent
-          className="rounded-t-2xl bg-popover"
-          finalFocus={() => words.current[part] ?? true}
-        >
+        <DrawerContent finalFocus={() => words.current[part] ?? true}>
           <DrawerHeader>
-            <DrawerTitle className="text-center text-xl leading-snug font-medium tracking-tight text-balance text-muted-foreground">
+            <DrawerTitle className="text-left text-2xl leading-snug font-extrabold tracking-[-0.04em] text-muted-foreground">
               {sentence(drawerWord)}
             </DrawerTitle>
           </DrawerHeader>
           <div className="p-4">{picker(part)}</div>
           <DrawerFooter>
-            <DrawerClose render={<Button size="xl" />}>
+            <DrawerClose render={<Button size="lg" />}>
               {t("shuffle.done")}
             </DrawerClose>
           </DrawerFooter>

@@ -7,11 +7,14 @@ interface Props {
 const { title, description } = Astro.props
 ---
 
-<div class="mb-8 space-y-2">
-  <h1 class="flex items-center gap-3 text-4xl font-semibold">
-    <slot name="icon" />
+<div class="pt-8 pb-10 sm:pt-12">
+  <h1 class="pb-[0.1em] font-heading text-[clamp(3.25rem,13vw,11rem)] leading-[0.82] font-extrabold tracking-[-0.055em] wrap-break-word">
     {title}
   </h1>
-  {description && <p class="text-lg text-muted-foreground">{description}</p>}
+  {description && (
+    <p class="mt-6 max-w-4xl text-xl font-medium text-balance text-muted-foreground sm:text-2xl">
+      {description}
+    </p>
+  )}
   <slot />
 </div>

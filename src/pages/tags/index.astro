@@ -1,8 +1,10 @@
 ---
-import TagTile from "@/components/tag-tile.astro"
+import { TagIcon } from "@/components/tag-icon"
 import PageHeader from "@/components/page-header.astro"
 import Layout from "@/layouts/main.astro"
 import { getTags } from "@/lib/data"
+import { tagInk } from "@/lib/tag-colors"
+import { cn } from "@/lib/utils"
 import { tagKinds } from "@/lib/tag-kinds"
 import { getTranslations } from "@/i18n/utils"
 
@@ -22,27 +24,29 @@ const groups = tagKinds
   crumbs={[{ name: t("nav.tags"), path: "/tags/" }]}
 >
   <PageHeader title={t("nav.tags")} />
-  <div class="space-y-8">
-    {groups.map((group) => (
-      <section>
-        <h2 class="mb-3 text-2xl font-medium">{group.title}</h2>
-        <ul class="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {group.tags.map((tag) => (
-            <li>
-              <TagTile
+  {groups.map((group) => (
+    <section class="pb-14">
+      <h2 class="border-b pb-3 text-xl font-bold tracking-tight text-muted-foreground sm:text-2xl">
+        {group.title}
+      </h2>
+      <ul class="mt-6 grid gap-x-6 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
+        {group.tags.map((tag) => (
+          <li>
+            <a
+              href={`/tags/${tag.id}/`}
+              title={tag.description}
+              class="flex items-center gap-3 font-heading text-3xl leading-none font-extrabold tracking-[-0.04em] hover:text-primary"
+            >
+              <TagIcon
                 tag={tag}
-                href={`/tags/${tag.id}/`}
-                title={tag.description}
-                class="aspect-[3/2] rounded-xl p-4"
-              >
-                <span class="font-heading text-2xl font-medium sm:text-3xl">
-                  {tag.title}
-                </span>
-              </TagTile>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))}
-  </div>
+                data-tag-color={tag.color}
+                className={cn("size-8 shrink-0", tag.color && tagInk)}
+              />
+              {tag.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </Layout>

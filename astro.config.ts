@@ -2,8 +2,6 @@ import tailwindcss from "@tailwindcss/vite"
 import { defineConfig, envField, fontProviders } from "astro/config"
 import react from "@astrojs/react"
 import sitemap from "@astrojs/sitemap"
-
-import mdx from "@astrojs/mdx"
 import { defaultLang, languages } from "./src/i18n/ui.ts"
 
 const site = "https://news.mickschroeder.com"
@@ -22,40 +20,24 @@ export default defineConfig({
   // Downloaded from Fontsource at build time and served from this site.
   fonts: [
     {
-      name: "Inter",
-      cssVariable: "--font-inter",
+      name: "Inter Tight",
+      cssVariable: "--font-inter-tight",
       provider: fontProviders.fontsource(),
-      weights: ["100 900"],
+      weights: ["400 800"],
       styles: ["normal"],
-      fallbacks: ["sans-serif"],
-    },
-    {
-      name: "Newsreader",
-      cssVariable: "--font-newsreader",
-      provider: fontProviders.fontsource(),
-      weights: ["200 800"],
-      styles: ["normal"],
-      fallbacks: ["serif"],
-    },
-    {
-      name: "Manufacturing Consent",
-      cssVariable: "--font-manufacturing-consent",
-      provider: fontProviders.fontsource(),
-      weights: [400],
-      styles: ["normal"],
-      fallbacks: ["serif"],
+      fallbacks: ["Arial", "sans-serif"],
     },
   ],
   vite: {
     plugins: [tailwindcss()],
   },
   integrations: [
-    react(), // Redirect pages are noindex.
+    react(),
+    // Redirect pages are noindex.
     sitemap({
       filter: (page) => !page.endsWith("/redirect/"),
       customPages: [`${site}/llms.txt`],
     }),
-    mdx(),
   ],
   env: {
     schema: {

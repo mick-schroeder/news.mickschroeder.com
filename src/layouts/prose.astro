@@ -19,8 +19,8 @@ const t = getTranslations(Astro.currentLocale)
   description={description}
   crumbs={[{ name: title, path: Astro.url.pathname }]}
 >
-  <PageHeader title={title} />
-  <article class="prose prose-stone dark:prose-invert">
+  <PageHeader title={title} description={description} />
+  <article class="flex max-w-3xl flex-col gap-4 text-lg leading-relaxed [&_a]:underline [&_a:hover]:text-primary">
     <slot />
   </article>
 </Layout>

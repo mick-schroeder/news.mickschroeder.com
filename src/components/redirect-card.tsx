@@ -32,7 +32,7 @@ export type RedirectSource = Pick<
 /** How long the ready pick shows before leaving; with loading, about 1.2s. */
 const showMs = 700
 
-const frame = "w-full max-w-md flex-none bg-card ring-1 ring-foreground/10"
+const frame = "w-full max-w-md flex-none"
 
 /** "Redirecting…" with the pick, or its skeleton while it loads. */
 export function RedirectCard({
@@ -52,7 +52,7 @@ export function RedirectCard({
         <EmptyMedia>
           <Spinner className="size-8 text-primary" aria-hidden="true" />
         </EmptyMedia>
-        <EmptyTitle className="font-heading text-3xl font-semibold">
+        <EmptyTitle className="font-heading text-4xl font-extrabold tracking-[-0.05em]">
           <h1>{t("redirect.title")}</h1>
         </EmptyTitle>
       </EmptyHeader>
@@ -60,7 +60,7 @@ export function RedirectCard({
         <div
           aria-live="polite"
           aria-busy={!shown}
-          className="flex w-full items-center gap-3 rounded-xl p-3 text-left ring-1 ring-foreground/10"
+          className="flex w-full items-center gap-3 border p-3 text-left"
         >
           {shown ? (
             <>
@@ -132,7 +132,7 @@ export function Redirect({
     return (
       <Empty className={frame}>
         <EmptyHeader>
-          <EmptyTitle className="font-heading text-3xl font-semibold">
+          <EmptyTitle className="font-heading text-4xl font-extrabold tracking-[-0.05em]">
             <h1>{t("shuffle.noMatch")}</h1>
           </EmptyTitle>
           <EmptyDescription>{t("shuffle.noMatchHint")}</EmptyDescription>

@@ -1,4 +1,5 @@
 ---
+import PageHeader from "@/components/page-header.astro"
 import ShareLinks from "@/components/share-links.astro"
 import { ExternalLink } from "@/components/external-link"
 import { TagBadge } from "@/components/tag-badge"
@@ -54,46 +55,26 @@ const url = page.href
     { name: source.title, path: Astro.url.pathname },
   ]}
 >
-  <!-- Source, tier and share on the left; similar sources beside on wide screens. -->
-  <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
-    <div>
-      <!-- Same layout as the home card: icon, name and website, tier. -->
-      <div class="flex items-center gap-4">
-        <SourceIcon source={source} className="size-16" />
-        <div class="min-w-0 flex-1">
-          <h1 class="text-4xl font-semibold">{source.title}</h1>
-          <ExternalLink
-            href={source.url}
-            className="text-muted-foreground hover:text-foreground hover:underline"
-          >
-            {hostOf(source.url)}
-          </ExternalLink>
-        </div>
-        <TierBadge tier={tier} className="size-11 text-lg" />
-      </div>
-      <p class="mt-6 text-lg text-pretty text-foreground/80">
-        {source.description}
-      </p>
-      <div class="mt-6 flex gap-2">
-        <a
-          href="/"
-          class={cn(
-            buttonVariants({ size: "xl" }),
-            "flex-1 sm:flex-none sm:px-8"
-          )}
-        >
-          <Shuffle data-icon="inline-start" aria-hidden="true" />
-          {t("shuffle.button")}
-        </a>
-        <ExternalLink
-          href={source.url}
-          button={{ variant: "outline", size: "xl" }}
-        >
-          {t("shuffle.open")}
-        </ExternalLink>
-      </div>
+  <PageHeader title={source.title} description={source.description}>
+    <div class="mt-8 flex flex-wrap items-center gap-2">
+      <SourceIcon source={source} className="mr-2 size-10" />
+      <ExternalLink href={source.url} button={{ size: "lg" }}>
+        {hostOf(source.url)}
+      </ExternalLink>
+      <a
+        href="/"
+        class={cn(buttonVariants({ variant: "outline", size: "lg" }))}
+      >
+        <Shuffle data-icon="inline-start" aria-hidden="true" />
+        {t("shuffle.button")}
+      </a>
+    </div>
+  </PageHeader>
 
-      <dl class="mt-10 divide-y border-y">
+  <!-- Tier, tags and share on the left; similar sources beside on wide screens. -->
+  <div class="grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
+    <div>
+      <dl class="divide-y border-y">
         <div class="grid gap-2 py-4 sm:grid-cols-[8rem_1fr]">
           <dt class="text-sm text-muted-foreground">{t("tier.one")}</dt>
           <dd class="flex items-start gap-3">
@@ -128,7 +109,7 @@ const url = page.href
       </dl>
 
       <section class="mt-10">
-        <h2 class="mb-3 text-lg font-medium">
+        <h2 class="mb-4 font-heading text-3xl font-extrabold tracking-tight">
           {t("share.heading", { title: source.title })}
         </h2>
         <ShareLinks
@@ -140,13 +121,15 @@ const url = page.href
 
     {similar.length > 0 && (
       <aside>
-        <h2 class="mb-3 text-lg font-medium">{t("sources.similar")}</h2>
-        <ul class="grid gap-2 sm:grid-cols-2 lg:grid-cols-1">
+        <h2 class="mb-4 font-heading text-3xl font-extrabold tracking-tight">
+          {t("sources.similar")}
+        </h2>
+        <ul class="grid border-t sm:grid-cols-2 sm:gap-x-6 lg:grid-cols-1">
           {similar.map((other) => (
             <li>
               <a
                 href={`/sources/${other.id}/`}
-                class="flex items-center gap-3 rounded-xl p-3 ring-1 ring-foreground/10 transition-colors hover:bg-muted"
+                class="flex items-center gap-3 border-b py-3 hover:text-primary"
               >
                 <SourceIcon source={other} className="size-10" />
                 <span class="min-w-0 flex-1">

@@ -1,7 +1,6 @@
 ---
 import { SourceIcon } from "@/components/source-icon"
 import { tierColors } from "@/components/tier-badge"
-import { Card } from "@/components/ui/card"
 import type { Source, TierInfo } from "@/lib/shuffle"
 import { getTranslations } from "@/i18n/utils"
 
@@ -21,7 +20,7 @@ const rows = tiers
 ---
 
 <!-- A tier list: one row per tier, best first; rows link as #tier-s etc. -->
-<Card className="gap-0 py-0">
+<div class="border">
   {rows.map(({ tier, sources }) => (
     <section
       id={`tier-${tier.id.toLowerCase()}`}
@@ -30,7 +29,7 @@ const rows = tiers
     >
       <div
         class:list={[
-          "flex w-16 shrink-0 items-center justify-center text-4xl font-black text-black sm:w-24 sm:text-5xl",
+          "flex w-16 shrink-0 items-center justify-center text-4xl font-extrabold text-black sm:w-24 sm:text-5xl",
           tierColors[tier.id],
         ]}
         title={t("tier.hint", {
@@ -56,4 +55,4 @@ const rows = tiers
       </ul>
     </section>
   ))}
-</Card>
+</div>

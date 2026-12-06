@@ -21,9 +21,5 @@ export const tagColorNames = [
 
 export type TagColor = (typeof tagColorNames)[number]
 
-/** Filled in the tag's colour; overrides badge and button fills. */
-export const tagFill =
-  "bg-(--tag) text-white hover:bg-(--tag-hover) [a]:hover:bg-(--tag-hover)"
-
-/** Icon in the tag's colour. */
-export const tagInk = "text-(--tag-ink)"
+/** Icon in the tag's colour, with data-tag-color on it or around it. */
+export const tagInk = "text-(--tag)"

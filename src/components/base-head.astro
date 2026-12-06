@@ -28,15 +28,15 @@ const image = new URL("/news-shuffle-share.jpg", Astro.site)
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{title}</title>
-<Font cssVariable="--font-inter" preload />
-<Font cssVariable="--font-newsreader" preload />
-<Font cssVariable="--font-manufacturing-consent" preload />
+<!-- Not preloaded: only devices without Helvetica download it -->
+<Font cssVariable="--font-inter-tight" />
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
 <link rel="manifest" href="/site.webmanifest" />
-<meta name="theme-color" content="#009A49" />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="dark" />
 <link rel="sitemap" href="/sitemap-index.xml" />
 {noindex && <meta name="robots" content="noindex" />}
 
@@ -59,19 +59,5 @@ const image = new URL("/news-shuffle-share.jpg", Astro.site)
     ])}
   />
 )}
-
-<script is:inline>
-  // Saved "light" or "dark"; nothing saved follows the system.
-  let theme = null
-  try {
-    theme = localStorage.getItem("theme")
-  } catch {
-    // Storage blocked: follow the system.
-  }
-  const dark =
-    theme === "dark" ||
-    (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches)
-  document.documentElement.classList.toggle("dark", dark)
-</script>
 
 <GoogleTags ads={ads && !noindex} />
