@@ -91,3 +91,4 @@ https://www.lapresse.ca/  # not in English
 https://live.euronext.com/  # stock exchange market data site, not news
 https://tracreports.org/  # research/data site, not a news outlet
 https://www.macfound.org/  # foundation site
+https://www.apple.com/  # personal blog; URL is Apple's company site
