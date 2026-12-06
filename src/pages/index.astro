@@ -18,7 +18,7 @@ const tiers = await getTiers()
 const t = getTranslations(Astro.currentLocale)
 ---
 
-<Layout title={t("site.title")} description={t("site.description")} hideTitle>
+<Layout title={t("home.title")} description={t("site.description")} hideTitle>
   <PageHeader title={t("site.title")} />
   <Shuffle client:only="react" sources={sources} tags={tags} tiers={tiers}>
     <div slot="fallback" class="flex flex-col gap-4">

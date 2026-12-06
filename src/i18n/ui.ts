@@ -14,6 +14,7 @@ const en = {
   "site.title": "News Shuffle",
   "site.description":
     "Shuffle to a random news site, filtered by topic, region, feed and tier.",
+  "home.title": "{site}: discover a random news site by topic or region",
   "page.title": "{title} | {site}",
 
   "nav.main": "Main",
