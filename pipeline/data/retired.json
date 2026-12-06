@@ -1,17 +1,5 @@
 [
   {
-    "id": "afr",
-    "title": "The Australian Financial Review",
-    "url": "https://www.afr.com/",
-    "description": "Australian business, finance and political news.",
-    "tier": "B",
-    "tags": [
-      "business"
-    ],
-    "flaggedForRetiringAt": "2026-11-13T01:33:27.243Z",
-    "retiredAt": "2026-11-15T11:59:42.750Z"
-  },
-  {
     "id": "amgreatness",
     "title": "American Greatness",
     "url": "https://amgreatness.com/",
@@ -229,19 +217,6 @@
       "american"
     ],
     "flaggedForRetiringAt": "2026-11-14T23:25:41.445Z",
-    "retiredAt": "2026-11-15T11:59:42.750Z"
-  },
-  {
-    "id": "washingtonmonthly",
-    "title": "Washington Monthly",
-    "url": "https://www.washingtonmonthly.com/",
-    "description": "American magazine covering politics, government and policy from a liberal perspective.",
-    "tier": "C",
-    "tags": [
-      "american",
-      "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-13T16:03:57.711Z",
     "retiredAt": "2026-11-15T11:59:42.750Z"
   },
   {

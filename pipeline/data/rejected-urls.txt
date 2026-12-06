@@ -90,3 +90,4 @@ https://www.ledevoir.com/  # not in English
 https://www.lapresse.ca/  # not in English
 https://live.euronext.com/  # stock exchange market data site, not news
 https://tracreports.org/  # research/data site, not a news outlet
+https://www.macfound.org/  # foundation site

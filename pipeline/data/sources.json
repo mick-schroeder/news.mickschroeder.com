@@ -1749,7 +1749,8 @@
       "american",
       "culture",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-06T15:47:03.238Z"
   },
   {
     "id": "puck",
@@ -3347,8 +3348,7 @@
     "tags": [
       "american",
       "gaming"
-    ],
-    "flaggedForRetiringAt": "2026-12-04T15:00:03.670Z"
+    ]
   },
   {
     "id": "themirror",
@@ -3406,8 +3406,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
+    ]
   },
   {
     "id": "quantamagazine",
@@ -3590,7 +3589,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-06T15:47:03.238Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -4580,6 +4580,61 @@
       "culture",
       "british",
       "american"
+    ]
+  },
+  {
+    "id": "afr",
+    "title": "The Australian Financial Review",
+    "url": "https://www.afr.com/",
+    "description": "Australian business, finance and political news.",
+    "tier": "B",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "id": "washingtonmonthly",
+    "title": "Washington Monthly",
+    "url": "https://www.washingtonmonthly.com/",
+    "description": "American magazine covering politics, government and policy from a liberal perspective.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "cbssports",
+    "title": "CBS Sports",
+    "url": "https://www.cbssports.com/",
+    "description": "Scores, fantasy tips and hot takes from the network behind March Madness and the NFL on CBS.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "sports"
+    ]
+  },
+  {
+    "id": "seattletimes",
+    "title": "The Seattle Times",
+    "url": "https://www.seattletimes.com/",
+    "description": "Pacific Northwest's paper of record, strong on Boeing, Amazon, Microsoft and the region's politics and weather.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "sportsbusinessjournal",
+    "title": "Sports Business Journal",
+    "url": "https://www.sportsbusinessjournal.com/",
+    "description": "The trade paper of sports deals, media rights and league finances, where the money side of the game gets covered.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "sports",
+      "business"
     ]
   }
 ]
