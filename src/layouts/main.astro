@@ -1,6 +1,7 @@
 ---
 import BaseHead, { type Props as HeadProps } from "@/components/base-head.astro"
 import { PageBreadcrumb } from "@/components/page-breadcrumb"
+import { SiteBar } from "@/components/site/site-bar"
 import SiteFooter from "@/components/site-footer.astro"
 import SiteHeader from "@/components/site-header.astro"
 import { getTranslations } from "@/i18n/utils"
@@ -28,6 +29,7 @@ const trail = crumbs && [
     />
   </head>
   <body class="flex min-h-svh flex-col">
+    <SiteBar current={Astro.site?.origin} label={t("footer.network")} />
     <SiteHeader />
     <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-8">
       {trail && <PageBreadcrumb items={trail} />}
