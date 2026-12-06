@@ -11,6 +11,7 @@ import {
 import { CopyLinkButton } from "@/components/copy-link-button"
 import { buttonVariants } from "@/components/ui/button"
 import { getTranslations } from "@/i18n/utils"
+import { cn } from "@/lib/utils"
 
 interface Props {
   title: string
@@ -36,7 +37,7 @@ const sites = [
   { icon: siThreads, href: `https://www.threads.net/intent/post?text=${both}` },
   { icon: siWhatsapp, href: `https://wa.me/?text=${both}` },
 ]
-const button = buttonVariants({ variant: "outline", size: "icon-lg" })
+const button = cn(buttonVariants({ variant: "outline", size: "icon-lg" }))
 ---
 
 <ul class="flex flex-wrap gap-2">
