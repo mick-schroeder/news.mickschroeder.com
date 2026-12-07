@@ -38,6 +38,12 @@ const links = [
     />
   </head>
   <body class="flex min-h-svh flex-col antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+    >
+      {t("nav.skip")}
+    </a>
     <SiteBar current={Astro.site?.origin} label={t("footer.network")} />
     <SiteHeader name={t("site.title")} hideTitle={hideTitle}>
       <nav aria-label={t("nav.main")} class="ml-auto whitespace-nowrap">
@@ -62,7 +68,7 @@ const links = [
         </ul>
       </nav>
     </SiteHeader>
-    <main class="flex-1 px-4 sm:px-6">
+    <main id="main-content" class="flex-1 px-4 sm:px-6">
       <slot />
       {(head.ads ?? true) && !head.noindex && <AdSlot />}
     </main>

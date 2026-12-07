@@ -1,7 +1,7 @@
 ---
 import MoreWays from "@/components/more-ways.astro"
-import PageHeader from "@/components/page-header.astro"
 import { Shuffle } from "@/components/shuffle"
+import { SiteTitle } from "@/components/site/site-title"
 import { SourceCard } from "@/components/source-card"
 import { Skeleton } from "@/components/ui/skeleton"
 import Layout from "@/layouts/main.astro"
@@ -19,7 +19,9 @@ const t = getTranslations(Astro.currentLocale)
 ---
 
 <Layout title={t("home.title")} description={t("site.description")} hideTitle>
-  <PageHeader title={t("site.title")} />
+  <div class="pb-10">
+    <SiteTitle title={t("site.title")} description={t("site.description")} />
+  </div>
   <Shuffle client:only="react" sources={sources} tags={tags} tiers={tiers}>
     <div slot="fallback" class="flex flex-col gap-4">
       <Skeleton className="h-10 w-4/5 max-w-3xl sm:h-15" />

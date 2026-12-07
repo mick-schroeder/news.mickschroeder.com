@@ -68,5 +68,9 @@ export const sourcePage = (
   },
 })
 
+/** Escapes "<", so no outlet's text can close the script tag it's put in. */
 export const toJsonLd = (nodes: Node[]) =>
-  JSON.stringify({ "@context": "https://schema.org", "@graph": nodes })
+  JSON.stringify({ "@context": "https://schema.org", "@graph": nodes }).replace(
+    /</g,
+    "\\u003c"
+  )

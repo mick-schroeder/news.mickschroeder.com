@@ -18,6 +18,7 @@ const en = {
   "page.title": "{title} | {site}",
 
   "nav.main": "Main",
+  "nav.skip": "Skip to content",
   "nav.home": "Home",
   "nav.sources": "Sources",
   "nav.tags": "Tags",
