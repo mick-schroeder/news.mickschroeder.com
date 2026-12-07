@@ -21,5 +21,5 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Format, lint, typecheck and tests (API tests skip without keys)
       - run: pnpm check
-      # Uses the live best-pictures.json, since CI has no API keys
+      # Uses the live sources.json, since CI has no API keys
       - run: pnpm build
