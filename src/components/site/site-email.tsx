@@ -13,7 +13,7 @@ export function SiteEmail({ subject }: Props) {
   return (
     <a
       href={`mailto:${OWNER.support}${query}`}
-      className="mt-6 inline-block text-xl font-bold tracking-tight hover:text-primary min-[360px]:text-2xl sm:text-4xl"
+      className="mt-6 inline-block text-xl font-bold tracking-tight underline-offset-4 hover:text-primary hover:underline min-[360px]:text-2xl sm:text-4xl"
     >
       {OWNER.support}
     </a>

@@ -212,7 +212,7 @@ edit them there. The model can be changed without a code change by setting
 - **UI** uses the shadcn components in `src/components/ui` and their variants.
   Use Tailwind utilities for layout and keep theme tokens in
   `src/styles/global.css`, which follows mickschroeder.com: black, Helvetica,
-  green only for small accents.
+  blue only for small accents.
 
 ### Adding a language
 
