@@ -23,10 +23,10 @@ const trail = crumbs && [
 ]
 const path = Astro.url.pathname
 const links = [
-  { href: "/", label: t("nav.home") },
   { href: "/sources/", label: t("nav.sources") },
   { href: "/tags/", label: t("nav.tags") },
   { href: "/about/", label: t("nav.about") },
+  { href: "/help/", label: t("nav.help") },
 ]
 ---
 
@@ -47,7 +47,7 @@ const links = [
     <SiteBar current={Astro.site?.origin} label={t("footer.network")} />
     <SiteHeader name={t("site.title")} hideTitle={hideTitle}>
       <nav aria-label={t("nav.main")} class="ml-auto whitespace-nowrap">
-        <ul class="flex gap-3 text-sm text-muted-foreground sm:gap-4">
+        <ul class="flex gap-4 text-sm text-muted-foreground">
           {links.map(({ href, label }) => (
             <li>
               <a
@@ -56,7 +56,7 @@ const links = [
                 aria-current={
                   path === href
                     ? "page"
-                    : href !== "/" && path.startsWith(href)
+                    : path.startsWith(href)
                       ? "true"
                       : undefined
                 }

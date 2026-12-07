@@ -54,9 +54,10 @@
   --color-tier-d: var(--color-cyan-400);
   --color-tier-e: var(--color-indigo-400);
   --color-tier-f: var(--color-fuchsia-400);
-  /* Helvetica where it's installed (Apple devices), Inter Tight elsewhere */
   --font-heading: var(--font-sans);
-  --font-sans: "Helvetica Neue", Helvetica, var(--font-inter-tight);
+  /* Helvetica Neue on Apple devices, Inter Tight elsewhere. Not plain Helvetica:
+     Windows swaps in Arial for it. */
+  --font-sans: "Helvetica Neue", var(--font-inter-tight);
   --font-mono: "SFMono-Regular", Consolas, monospace;
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);

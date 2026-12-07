@@ -1,5 +1,6 @@
 ---
 import PageHeader from "@/components/page-header.astro"
+import { SiteEmail } from "@/components/site/site-email"
 import Layout from "@/layouts/main.astro"
 import { getTranslations } from "@/i18n/utils"
 
@@ -7,10 +8,12 @@ interface Props {
   frontmatter: {
     title: string
     description: string
+    /** Show the support email under the title. */
+    contact?: boolean
   }
 }
 
-const { title, description } = Astro.props.frontmatter
+const { title, description, contact = false } = Astro.props.frontmatter
 const t = getTranslations(Astro.currentLocale)
 ---
 
@@ -19,8 +22,10 @@ const t = getTranslations(Astro.currentLocale)
   description={description}
   crumbs={[{ name: title, path: Astro.url.pathname }]}
 >
-  <PageHeader title={title} description={description} />
-  <article class="flex max-w-3xl flex-col gap-4 text-lg leading-relaxed [&_a]:underline [&_a:hover]:text-primary">
+  <PageHeader title={title} description={description}>
+    {contact && <SiteEmail subject={t("site.title")} />}
+  </PageHeader>
+  <article class="flex max-w-3xl flex-col gap-4 text-lg leading-relaxed [&_a]:underline [&_a:hover]:text-primary [&_h2]:mt-8 [&_h2]:font-heading [&_h2]:text-3xl [&_h2]:font-extrabold [&_h2]:tracking-tight [&>h2:first-child]:mt-0">
     <slot />
   </article>
 </Layout>

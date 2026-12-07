@@ -18,3 +18,4 @@ Public JSON, no key needed, rebuilt nightly (poll at most once a day). Licensed 
 - [Sources](https://news.mickschroeder.com/sources/): every source by tier
 - [Tags](https://news.mickschroeder.com/tags/): tags by kind
 - [About](https://news.mickschroeder.com/about/): how sources are found and judged
+- [Help](https://news.mickschroeder.com/help/): common questions and contact

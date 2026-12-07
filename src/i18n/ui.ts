@@ -23,6 +23,7 @@ const en = {
   "nav.sources": "Sources",
   "nav.tags": "Tags",
   "nav.about": "About",
+  "nav.help": "Help",
 
   "ad.label": "Advertisements",
   "footer.privacyChoices": "Privacy and cookie settings",
