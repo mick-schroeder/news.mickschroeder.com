@@ -1749,7 +1749,8 @@
       "american",
       "culture",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
   },
   {
     "id": "puck",
@@ -3347,7 +3348,8 @@
     "tags": [
       "american",
       "gaming"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
   },
   {
     "id": "themirror",
@@ -4399,7 +4401,8 @@
     "tags": [
       "news",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
   },
   {
     "id": "awfulannouncing",
@@ -4647,6 +4650,17 @@
     "tags": [
       "american",
       "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "chronicle",
+    "title": "The Chronicle of Higher Education",
+    "url": "https://chronicle.com/",
+    "description": "The campus beat's paper of record, covering colleges, admissions, tenure fights and everything else that keeps academia busy.",
+    "tier": "C",
+    "tags": [
+      "american",
       "news"
     ]
   }
