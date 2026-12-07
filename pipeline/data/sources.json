@@ -4637,5 +4637,17 @@
       "sports",
       "business"
     ]
+  },
+  {
+    "id": "alternet",
+    "title": "AlterNet",
+    "url": "https://www.alternet.org/",
+    "description": "Long-running progressive news and commentary site that serves up left-leaning takes on politics, media and culture with plenty of fire.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
   }
 ]
