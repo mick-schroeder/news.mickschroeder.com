@@ -23,6 +23,7 @@ const en = {
   "nav.tags": "Tags",
   "nav.about": "About",
 
+  "ad.label": "Advertisement",
   "footer.privacyChoices": "Privacy and cookie settings",
   "footer.network": "Mick Schroeder's sites",
   "link.newTab": "(opens in a new tab)",

@@ -1,4 +1,5 @@
 ---
+import AdSlot from "@/components/ad-slot.astro"
 import BaseHead, { type Props as HeadProps } from "@/components/base-head.astro"
 import { SiteBar } from "@/components/site/site-bar"
 import SiteHeader from "@/components/site/site-header.astro"
@@ -63,6 +64,7 @@ const links = [
     </SiteHeader>
     <main class="flex-1 px-4 sm:px-6">
       <slot />
+      {(head.ads ?? true) && !head.noindex && <AdSlot />}
     </main>
     <SiteFooter />
   </body>

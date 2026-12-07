@@ -1,0 +1,29 @@
+---
+import { ADSENSE_CLIENT_ID } from "astro:env/server"
+import { getTranslations } from "@/i18n/utils"
+
+// The "Web Shuffle" display unit in AdSense.
+const slot = "1966196909"
+const adsense = import.meta.env.PROD ? ADSENSE_CLIENT_ID : undefined
+const t = getTranslations(Astro.currentLocale)
+---
+
+<!-- The page's one ad. A set size, so nothing moves when it loads; gone if
+     Google has no ad to show. -->
+{adsense && (
+  <aside
+    aria-label={t("ad.label")}
+    class="mt-20 has-data-[ad-status=unfilled]:hidden print:hidden"
+  >
+    <p class="mb-2 text-xs text-muted-foreground">{t("ad.label")}</p>
+    <ins
+      class="adsbygoogle inline-block h-[100px] w-[320px] max-w-full md:h-[90px] md:w-[728px]"
+      data-ad-client={adsense}
+      data-ad-slot={slot}
+      data-full-width-responsive="false"
+    />
+    <script is:inline>
+      ;(window.adsbygoogle = window.adsbygoogle || []).push({})
+    </script>
+  </aside>
+)}
