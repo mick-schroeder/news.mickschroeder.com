@@ -1274,7 +1274,8 @@
       "american",
       "culture",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
   },
   {
     "id": "mediaite",
@@ -2184,8 +2185,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-07T19:52:14.718Z"
+    ]
   },
   {
     "id": "prospect",
@@ -2652,7 +2652,8 @@
     "tags": [
       "international",
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
   },
   {
     "id": "theregister",
@@ -3420,7 +3421,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
   },
   {
     "id": "abc7ny",
@@ -3680,7 +3682,8 @@
       "international",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
   },
   {
     "id": "govexec",
@@ -4400,8 +4403,7 @@
     "tags": [
       "news",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
+    ]
   },
   {
     "id": "awfulannouncing",
@@ -4497,8 +4499,7 @@
       "american",
       "business",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-07T14:14:17.584Z"
+    ]
   },
   {
     "id": "whyy",

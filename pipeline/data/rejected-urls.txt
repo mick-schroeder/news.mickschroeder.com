@@ -93,3 +93,5 @@ https://tracreports.org/  # research/data site, not a news outlet
 https://www.macfound.org/  # foundation site
 https://www.apple.com/  # personal blog; URL is Apple's company site
 https://la-fronde.com/  # not in English
+https://foreignaffairs.house.gov/  # government/congressional committee site
+https://www.wethefifth.com/  # podcast
