@@ -2347,7 +2347,8 @@
       "news",
       "politics",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-09T21:18:39.009Z"
   },
   {
     "id": "the-downballot",
@@ -3351,8 +3352,7 @@
     "tags": [
       "american",
       "gaming"
-    ],
-    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
+    ]
   },
   {
     "id": "themirror",
@@ -3421,8 +3421,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3720,7 +3719,8 @@
       "american",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-09T21:18:39.009Z"
   },
   {
     "id": "thebiglead",
@@ -4499,7 +4499,8 @@
       "american",
       "business",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-09T21:18:39.009Z"
   },
   {
     "id": "whyy",
@@ -4663,6 +4664,77 @@
     "tags": [
       "american",
       "news"
+    ]
+  },
+  {
+    "id": "augustafreepress",
+    "title": "Augusta Free Press",
+    "url": "https://augustafreepress.com/",
+    "description": "Scrappy Virginia local news from the Shenandoah Valley, with a heavy side of Hokies and Cavaliers sports coverage.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "kctv5",
+    "title": "KCTV5 News",
+    "url": "https://www.kctv5.com/",
+    "description": "Kansas City's CBS station, handy for local weather scares, traffic, crime and Chiefs fever.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "moviemaker",
+    "title": "MovieMaker Magazine",
+    "url": "https://www.moviemaker.com/",
+    "description": "Filmmaking from the maker's side of the camera, with interviews, festival coverage and practical craft advice for indie dreamers.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "culture"
+    ]
+  },
+  {
+    "id": "musicbusinessworldwide",
+    "title": "Music Business Worldwide",
+    "url": "https://www.musicbusinessworldwide.com/",
+    "description": "Trade-press view of the industry behind the hits: label deals, streaming numbers and who bought whose catalog.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "business",
+      "culture"
+    ]
+  },
+  {
+    "id": "newjerseyglobe",
+    "title": "New Jersey Globe",
+    "url": "https://newjerseyglobe.com/",
+    "description": "The Garden State's political junkie daily, tracking every race, county boss and backroom deal from Trenton to the towns.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
+  },
+  {
+    "id": "sun-sentinel",
+    "title": "Sun Sentinel",
+    "url": "https://www.sun-sentinel.com/",
+    "description": "South Florida's daily paper, covering Broward and Palm Beach counties, hurricanes, politics and the Dolphins.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
     ]
   }
 ]
