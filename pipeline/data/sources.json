@@ -938,7 +938,8 @@
       "international",
       "business",
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "gothamist",
@@ -1082,7 +1083,8 @@
       "american",
       "business",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "irishexaminer",
@@ -1944,7 +1946,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "sfgate",
@@ -3421,7 +3424,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "abc7ny",
@@ -3481,8 +3485,7 @@
       "irish",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-11-28T15:39:44.438Z"
+    ]
   },
   {
     "id": "occrp",
@@ -3580,8 +3583,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-04T15:00:03.670Z"
+    ]
   },
   {
     "id": "theshortcut",
@@ -3654,8 +3656,7 @@
       "international",
       "business",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-01T16:43:28.626Z"
+    ]
   },
   {
     "id": "thestar",
@@ -4499,8 +4500,7 @@
       "american",
       "business",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-09T21:18:39.009Z"
+    ]
   },
   {
     "id": "whyy",
@@ -4676,7 +4676,8 @@
       "american",
       "news",
       "sports"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "kctv5",
@@ -4688,7 +4689,8 @@
       "american",
       "news",
       "sports"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "moviemaker",
@@ -4699,7 +4701,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
   },
   {
     "id": "musicbusinessworldwide",
@@ -4735,6 +4738,30 @@
       "american",
       "news",
       "sports"
+    ],
+    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
+  },
+  {
+    "id": "justthenews",
+    "title": "Just the News",
+    "url": "https://justthenews.com/",
+    "description": "John Solomon's conservative-leaning news site, heavy on investigations and political scoops that often get picked up by right-leaning outlets.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "talkingbiznews",
+    "title": "Talking Biz News",
+    "url": "https://talkingbiznews.com/",
+    "description": "A trade-press tracker of business journalism, covering who's hired, fired and moving between newsrooms in the financial press.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "business"
     ]
   }
 ]
