@@ -1505,7 +1505,8 @@
       "american",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
   },
   {
     "id": "newsweek",
@@ -1752,8 +1753,7 @@
       "american",
       "culture",
       "business"
-    ],
-    "flaggedForRetiringAt": "2026-12-07T13:06:48.853Z"
+    ]
   },
   {
     "id": "puck",
@@ -1946,8 +1946,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
+    ]
   },
   {
     "id": "sfgate",
@@ -3424,8 +3423,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-10T23:02:22.366Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3485,7 +3483,8 @@
       "irish",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
   },
   {
     "id": "occrp",
@@ -3656,7 +3655,8 @@
       "international",
       "business",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
   },
   {
     "id": "thestar",
@@ -4762,6 +4762,17 @@
     "tags": [
       "american",
       "business"
+    ]
+  },
+  {
+    "id": "urbanhollywood411",
+    "title": "Urban Hollywood 411",
+    "url": "https://urbanhollywood411.com/",
+    "description": "Entertainment gossip and celebrity buzz with a Black culture lens, handy for catching the red carpet chatter.",
+    "tier": "D",
+    "tags": [
+      "culture",
+      "american"
     ]
   }
 ]

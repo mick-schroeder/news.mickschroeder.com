@@ -97,3 +97,6 @@ https://foreignaffairs.house.gov/  # government/congressional committee site
 https://www.wethefifth.com/  # podcast
 https://www.hamiltonnolan.com/  # personal newsletter
 https://www.brookings.edu/  # think tank / research site
+https://samhenri.gold/  # personal blog
+https://emersoncollegepolling.com/  # polling and research site
+https://www.aei.org/  # think tank, not a news outlet
