@@ -1946,7 +1946,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "sfgate",
@@ -2361,7 +2362,8 @@
     "tags": [
       "politics",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "economist",
@@ -3412,7 +3414,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "quantamagazine",
@@ -3423,7 +3426,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "abc7ny",
@@ -3483,8 +3487,7 @@
       "irish",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
+    ]
   },
   {
     "id": "occrp",
@@ -3582,7 +3585,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "theshortcut",
@@ -3593,7 +3597,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -4773,6 +4778,18 @@
     "tags": [
       "culture",
       "american"
+    ],
+    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+  },
+  {
+    "id": "theprint",
+    "title": "ThePrint",
+    "url": "https://theprint.in/",
+    "description": "Indian digital outlet with sharp politics, policy and defence coverage, plus opinion that doesn't tiptoe around Delhi's powers that be.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "politics"
     ]
   }
 ]
