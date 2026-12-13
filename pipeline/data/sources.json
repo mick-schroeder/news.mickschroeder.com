@@ -699,7 +699,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
   },
   {
     "id": "euronews",
@@ -1301,7 +1302,8 @@
       "american",
       "politics",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
   },
   {
     "id": "metro",
@@ -1505,8 +1507,7 @@
       "american",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
+    ]
   },
   {
     "id": "newsweek",
@@ -1946,8 +1947,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+    ]
   },
   {
     "id": "sfgate",
@@ -2992,7 +2992,8 @@
     "tags": [
       "american",
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
   },
   {
     "id": "usnews",
@@ -3487,7 +3488,8 @@
       "irish",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
   },
   {
     "id": "occrp",
@@ -4789,6 +4791,19 @@
     "tier": "C",
     "tags": [
       "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "eugeneweekly",
+    "title": "Eugene Weekly",
+    "url": "https://eugeneweekly.com/",
+    "description": "Eugene, Oregon's free alternative weekly, serving up local politics, arts and culture with a proudly independent streak.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "culture",
       "politics"
     ]
   }
