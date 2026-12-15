@@ -699,8 +699,7 @@
     "tags": [
       "american",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
+    ]
   },
   {
     "id": "euronews",
@@ -1302,8 +1301,7 @@
       "american",
       "politics",
       "news"
-    ],
-    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
+    ]
   },
   {
     "id": "metro",
@@ -3415,8 +3413,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+    ]
   },
   {
     "id": "quantamagazine",
@@ -3427,8 +3424,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3599,8 +3595,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -3662,8 +3657,7 @@
       "international",
       "business",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-11T23:42:17.701Z"
+    ]
   },
   {
     "id": "thestar",
@@ -4792,7 +4786,8 @@
     "tags": [
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-15T02:05:06.813Z"
   },
   {
     "id": "eugeneweekly",
@@ -4805,6 +4800,41 @@
       "news",
       "culture",
       "politics"
+    ]
+  },
+  {
+    "id": "bradenton",
+    "title": "Bradenton Herald",
+    "url": "https://www.bradenton.com/",
+    "description": "Southwest Florida's local paper, covering Manatee County news, hurricanes, high school sports and whatever the Gulf Coast serves up.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
+  },
+  {
+    "id": "charlotteoptimist",
+    "title": "The Charlotte Optimist",
+    "url": "https://charlotteoptimist.com/",
+    "description": "A solutions-minded Charlotte outlet that goes hunting for good news and local bright spots instead of doom.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "city-journal",
+    "title": "City Journal",
+    "url": "https://www.city-journal.org/",
+    "description": "The Manhattan Institute's quarterly-turned-daily, serving conservative-leaning takes on cities, policy and culture with plenty of essayistic heft.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
     ]
   }
 ]
