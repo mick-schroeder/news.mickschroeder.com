@@ -1,18 +1,5 @@
 [
   {
-    "id": "amgreatness",
-    "title": "American Greatness",
-    "url": "https://amgreatness.com/",
-    "description": "Conservative commentary and news on American politics.",
-    "tier": "D",
-    "tags": [
-      "american",
-      "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-14T23:25:41.445Z",
-    "retiredAt": "2026-11-15T11:59:42.750Z"
-  },
-  {
     "id": "batimes",
     "title": "Buenos Aires Times",
     "url": "https://batimes.com.ar/",

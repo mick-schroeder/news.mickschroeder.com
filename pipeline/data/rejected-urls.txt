@@ -102,3 +102,7 @@ https://emersoncollegepolling.com/  # polling and research site
 https://www.aei.org/  # think tank, not a news outlet
 https://www.aol.de/  # German-language portal, not in English
 https://www.realtor.com/  # real estate listings company site
+https://gptzero.me/  # company/product site
+https://www.nielsen.com/  # company and research site
+https://sofokleous10.gr/  # not in English
+https://www.theeagleonline.com/  # student/local paper, too niche

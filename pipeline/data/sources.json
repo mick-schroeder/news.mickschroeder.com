@@ -866,7 +866,8 @@
       "american",
       "sports",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-16T02:27:51.124Z"
   },
   {
     "id": "futurism",
@@ -1070,8 +1071,7 @@
     "tags": [
       "american",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-02T14:54:17.961Z"
+    ]
   },
   {
     "id": "insideradio",
@@ -3424,7 +3424,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-16T02:27:51.124Z"
   },
   {
     "id": "abc7ny",
@@ -3657,7 +3658,8 @@
       "international",
       "business",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-16T02:27:51.124Z"
   },
   {
     "id": "thestar",
@@ -4835,6 +4837,29 @@
       "american",
       "politics",
       "culture"
+    ]
+  },
+  {
+    "id": "amgreatness",
+    "title": "American Greatness",
+    "url": "https://amgreatness.com/",
+    "description": "Conservative commentary and news on American politics.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics"
+    ]
+  },
+  {
+    "id": "nj",
+    "title": "NJ.com",
+    "url": "https://www.nj.com/",
+    "description": "New Jersey's big statewide news site, covering Garden State politics, crime, food and high school sports with plenty of local flavor.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
     ]
   }
 ]
