@@ -4871,5 +4871,17 @@
       "politics",
       "culture"
     ]
+  },
+  {
+    "id": "nbcchicago",
+    "title": "NBC Chicago",
+    "url": "https://www.nbcchicago.com/",
+    "description": "Local Chicago news, weather and sports from NBC's own station, handy for knowing whether to bring a coat to Wrigley.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "sports"
+    ]
   }
 ]
