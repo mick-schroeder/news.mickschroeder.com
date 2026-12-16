@@ -1071,7 +1071,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-16T17:23:17.666Z"
   },
   {
     "id": "insideradio",
@@ -2955,8 +2956,7 @@
       "american",
       "tech",
       "gaming"
-    ],
-    "flaggedForRetiringAt": "2026-12-02T12:17:01.383Z"
+    ]
   },
   {
     "id": "torrentfreak",
@@ -3424,8 +3424,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-16T02:27:51.124Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3658,8 +3657,7 @@
       "international",
       "business",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-16T02:27:51.124Z"
+    ]
   },
   {
     "id": "thestar",
@@ -3685,8 +3683,7 @@
       "international",
       "news",
       "science"
-    ],
-    "flaggedForRetiringAt": "2026-12-08T18:43:35.413Z"
+    ]
   },
   {
     "id": "govexec",
@@ -3723,8 +3720,7 @@
       "american",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-09T21:18:39.009Z"
+    ]
   },
   {
     "id": "thebiglead",
@@ -4860,6 +4856,20 @@
       "american",
       "news",
       "sports"
+    ],
+    "flaggedForRetiringAt": "2026-12-16T17:23:17.666Z"
+  },
+  {
+    "id": "deseret",
+    "title": "Deseret News",
+    "url": "https://www.deseret.com/",
+    "description": "Utah's long-running daily, with a faith-and-family lens and solid national politics and culture coverage beyond the Beehive State.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics",
+      "culture"
     ]
   }
 ]

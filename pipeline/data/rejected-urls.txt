@@ -106,3 +106,4 @@ https://gptzero.me/  # company/product site
 https://www.nielsen.com/  # company and research site
 https://sofokleous10.gr/  # not in English
 https://www.theeagleonline.com/  # student/local paper, too niche
+https://www.thelettersfromleo.com/  # personal newsletter/blog
