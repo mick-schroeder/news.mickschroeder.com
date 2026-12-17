@@ -3391,7 +3391,8 @@
       "american",
       "politics",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
   },
   {
     "id": "gulfcoastnewsnow",
@@ -3657,7 +3658,8 @@
       "international",
       "business",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
   },
   {
     "id": "thestar",
@@ -3683,7 +3685,8 @@
       "international",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
   },
   {
     "id": "govexec",
@@ -3720,7 +3723,8 @@
       "american",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
   },
   {
     "id": "thebiglead",
@@ -4882,6 +4886,51 @@
       "american",
       "news",
       "sports"
+    ]
+  },
+  {
+    "id": "ballsandstrikes",
+    "title": "Balls and Strikes",
+    "url": "https://ballsandstrikes.org/",
+    "description": "Progressive legal commentary on the courts, judges and the Supreme Court, with a sharp eye and a sense of humor.",
+    "tier": "D",
+    "tags": [
+      "politics",
+      "american"
+    ]
+  },
+  {
+    "id": "cyberinsider",
+    "title": "CyberInsider",
+    "url": "https://cyberinsider.com/",
+    "description": "Cybersecurity news covering breaches, privacy and online threats, for readers who want to keep their data out of trouble.",
+    "tier": "D",
+    "tags": [
+      "tech",
+      "international"
+    ]
+  },
+  {
+    "id": "devdiscourse",
+    "title": "Devdiscourse",
+    "url": "https://www.devdiscourse.com/",
+    "description": "A fast-moving wire-style feed of global headlines and development news, heavy on volume and light on frills.",
+    "tier": "D",
+    "tags": [
+      "news",
+      "international"
+    ]
+  },
+  {
+    "id": "militarytimes",
+    "title": "Military Times",
+    "url": "https://www.militarytimes.com/",
+    "description": "The go-to read for American service members, covering the Pentagon, veterans, benefits and gear in useful detail.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "politics",
+      "american"
     ]
   }
 ]
