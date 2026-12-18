@@ -1910,7 +1910,8 @@
     "tags": [
       "science",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
   },
   {
     "id": "scientificamerican",
@@ -2956,7 +2957,8 @@
       "american",
       "tech",
       "gaming"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
   },
   {
     "id": "torrentfreak",
@@ -3425,7 +3427,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
   },
   {
     "id": "abc7ny",
@@ -4919,7 +4922,8 @@
     "tags": [
       "news",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
   },
   {
     "id": "militarytimes",
@@ -4930,6 +4934,30 @@
     "tags": [
       "news",
       "politics",
+      "american"
+    ],
+    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
+  },
+  {
+    "id": "tvnewscheck",
+    "title": "TVNewsCheck",
+    "url": "https://www.tvnewscheck.com/",
+    "description": "Trade news for local TV station executives, covering ratings, mergers and the business of broadcasting without the glitter.",
+    "tier": "C",
+    "tags": [
+      "business",
+      "culture",
+      "american"
+    ]
+  },
+  {
+    "id": "wsvn",
+    "title": "WSVN 7 News",
+    "url": "https://wsvn.com/",
+    "description": "Miami's Fox-affiliated local station, famous for breathless breaking news and plenty of South Florida crime and weather.",
+    "tier": "C",
+    "tags": [
+      "news",
       "american"
     ]
   }
