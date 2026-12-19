@@ -1910,8 +1910,7 @@
     "tags": [
       "science",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
+    ]
   },
   {
     "id": "scientificamerican",
@@ -3427,8 +3426,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-18T12:58:14.954Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3612,7 +3610,8 @@
       "business",
       "politics",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-19T12:28:00.130Z"
   },
   {
     "id": "spokesman",
@@ -3726,8 +3725,7 @@
       "american",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
+    ]
   },
   {
     "id": "thebiglead",
@@ -4900,7 +4898,8 @@
     "tags": [
       "politics",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-19T12:28:00.130Z"
   },
   {
     "id": "cyberinsider",
@@ -4959,6 +4958,19 @@
     "tags": [
       "news",
       "american"
+    ],
+    "flaggedForRetiringAt": "2026-12-19T12:28:00.130Z"
+  },
+  {
+    "id": "courthousenews",
+    "title": "Courthouse News Service",
+    "url": "https://www.courthousenews.com/",
+    "description": "The go-to wire for what's actually filed in American courtrooms, dry as a legal brief but wonderfully thorough.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
     ]
   }
 ]
