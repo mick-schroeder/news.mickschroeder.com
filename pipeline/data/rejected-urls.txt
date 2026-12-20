@@ -112,3 +112,4 @@ https://www.citizen.org/  # advocacy organization, not a news outlet
 https://thijs.net/  # personal site, not a news outlet
 https://emptywheel.net/  # personal blog
 https://logwork.com/  # countdown tool/company site, not news
+https://jonathanturley.org/  # personal blog

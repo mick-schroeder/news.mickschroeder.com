@@ -699,7 +699,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "euronews",
@@ -711,7 +712,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "standard-co-uk",
@@ -1910,7 +1912,8 @@
     "tags": [
       "science",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "scientificamerican",
@@ -3426,7 +3429,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "abc7ny",
@@ -3486,8 +3490,7 @@
       "irish",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-13T21:53:41.890Z"
+    ]
   },
   {
     "id": "occrp",
@@ -3597,7 +3600,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -3634,7 +3638,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "ndtv",
@@ -3725,7 +3730,8 @@
       "american",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "thebiglead",
@@ -3736,7 +3742,8 @@
     "tags": [
       "american",
       "sports"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
   },
   {
     "id": "tampabay",
@@ -4967,6 +4974,40 @@
     "url": "https://www.courthousenews.com/",
     "description": "The go-to wire for what's actually filed in American courtrooms, dry as a legal brief but wonderfully thorough.",
     "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "fox23",
+    "title": "FOX 23 News",
+    "url": "https://fox23.com/",
+    "description": "Tulsa's local Fox affiliate, serving up regional headlines, weather and crime reports with a hometown focus.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "lvivherald",
+    "title": "Lviv Herald",
+    "url": "https://www.lvivherald.com/",
+    "description": "English-language reports on Ukraine's war and daily life, seen from the western city of Lviv.",
+    "tier": "E",
+    "tags": [
+      "international",
+      "news"
+    ]
+  },
+  {
+    "id": "nationalsecurityjournal",
+    "title": "National Security Journal",
+    "url": "https://nationalsecurityjournal.org/",
+    "description": "Defense wonks' playground full of jets, tanks and warships, with plenty of clickable hardware showdowns.",
+    "tier": "D",
     "tags": [
       "american",
       "news",
