@@ -1949,7 +1949,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-20T21:08:50.152Z"
   },
   {
     "id": "sfgate",
@@ -3588,8 +3589,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-12T22:26:36.125Z"
+    ]
   },
   {
     "id": "theshortcut",
@@ -5012,6 +5012,19 @@
       "american",
       "news",
       "politics"
+    ]
+  },
+  {
+    "id": "ibtimes",
+    "title": "International Business Times UK",
+    "url": "https://www.ibtimes.co.uk/",
+    "description": "Fast-turnaround UK edition of the business-minded global news brand, mixing markets and world headlines with plenty of clickable extras.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "business",
+      "international"
     ]
   }
 ]
