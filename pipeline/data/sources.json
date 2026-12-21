@@ -699,8 +699,7 @@
     "tags": [
       "american",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "euronews",
@@ -1912,8 +1911,7 @@
     "tags": [
       "science",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "scientificamerican",
@@ -1949,8 +1947,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T21:08:50.152Z"
+    ]
   },
   {
     "id": "sfgate",
@@ -3491,7 +3488,8 @@
       "irish",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
   },
   {
     "id": "occrp",
@@ -3589,7 +3587,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
   },
   {
     "id": "theshortcut",
@@ -3600,8 +3599,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -4989,7 +4987,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
   },
   {
     "id": "lvivherald",
@@ -5000,7 +4999,8 @@
     "tags": [
       "international",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
   },
   {
     "id": "nationalsecurityjournal",
@@ -5012,7 +5012,8 @@
       "american",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
   },
   {
     "id": "ibtimes",
@@ -5025,6 +5026,18 @@
       "news",
       "business",
       "international"
+    ],
+    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
+  },
+  {
+    "id": "complex",
+    "title": "Complex",
+    "url": "https://www.complex.com/",
+    "description": "Streetwear, sneakers, hip-hop and pop culture served with serious cool; the site your younger cousin still thinks you're too old for.",
+    "tier": "B",
+    "tags": [
+      "culture",
+      "american"
     ]
   }
 ]
