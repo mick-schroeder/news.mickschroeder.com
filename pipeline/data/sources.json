@@ -1147,8 +1147,7 @@
     "tags": [
       "american",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-26T17:02:20.443Z"
+    ]
   },
   {
     "id": "dailynews",
@@ -1911,7 +1910,8 @@
     "tags": [
       "science",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-22T14:18:46.019Z"
   },
   {
     "id": "scientificamerican",
@@ -3427,8 +3427,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3690,8 +3689,7 @@
       "international",
       "news",
       "science"
-    ],
-    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
+    ]
   },
   {
     "id": "govexec",
@@ -5038,6 +5036,7 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-22T14:18:46.019Z"
   }
 ]
