@@ -1147,7 +1147,8 @@
     "tags": [
       "american",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-23T13:59:19.136Z"
   },
   {
     "id": "dailynews",
@@ -5050,6 +5051,30 @@
       "american",
       "politics",
       "news"
+    ]
+  },
+  {
+    "id": "moneyweb",
+    "title": "Moneyweb",
+    "url": "https://www.moneyweb.co.za/",
+    "description": "South Africa's go-to for markets, business and personal finance news, with a sharp eye on the rand and the JSE.",
+    "tier": "C",
+    "tags": [
+      "business",
+      "news",
+      "international"
+    ]
+  },
+  {
+    "id": "surfer",
+    "title": "Surfer",
+    "url": "https://www.surfer.com/",
+    "description": "Surf culture bible covering big-wave heroics, board gear and travel, for anyone who'd rather be in the water than online.",
+    "tier": "D",
+    "tags": [
+      "culture",
+      "sports",
+      "international"
     ]
   }
 ]
