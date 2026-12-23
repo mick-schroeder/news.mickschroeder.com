@@ -16,8 +16,6 @@
   --brand-movies-foreground: #1c1917;
   --brand-cite: #34d399;
   --brand-cite-foreground: #022c22;
-  --brand-potato: #eab994;
-  --brand-potato-foreground: #25160f;
   /* This site's accent, the only colour that differs between sites */
   --primary: var(--brand-news);
   --primary-foreground: var(--brand-news-foreground);
@@ -58,8 +56,6 @@
   --color-brand-movies-foreground: var(--brand-movies-foreground);
   --color-brand-cite: var(--brand-cite);
   --color-brand-cite-foreground: var(--brand-cite-foreground);
-  --color-brand-potato: var(--brand-potato);
-  --color-brand-potato-foreground: var(--brand-potato-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
