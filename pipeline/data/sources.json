@@ -3427,7 +3427,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-23T12:12:07.039Z"
   },
   {
     "id": "abc7ny",
@@ -3512,8 +3513,7 @@
       "american",
       "politics",
       "news"
-    ],
-    "flaggedForRetiringAt": "2026-11-27T16:48:24.578Z"
+    ]
   },
   {
     "id": "thedefiant",
@@ -3689,7 +3689,8 @@
       "international",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-23T12:12:07.039Z"
   },
   {
     "id": "govexec",
@@ -5038,5 +5039,17 @@
       "american"
     ],
     "flaggedForRetiringAt": "2026-12-22T14:18:46.019Z"
+  },
+  {
+    "id": "justsecurity",
+    "title": "Just Security",
+    "url": "https://www.justsecurity.org/",
+    "description": "Law professors and national security wonks dissect war powers, courts and foreign policy in depth, so you don't have to guess.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "politics",
+      "news"
+    ]
   }
 ]
