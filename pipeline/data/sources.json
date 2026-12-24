@@ -1147,8 +1147,7 @@
     "tags": [
       "american",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-23T13:59:19.136Z"
+    ]
   },
   {
     "id": "dailynews",
@@ -3428,8 +3427,7 @@
     "tags": [
       "science",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-23T12:12:07.039Z"
+    ]
   },
   {
     "id": "abc7ny",
@@ -3690,8 +3688,7 @@
       "international",
       "news",
       "science"
-    ],
-    "flaggedForRetiringAt": "2026-12-23T12:12:07.039Z"
+    ]
   },
   {
     "id": "govexec",
@@ -5063,7 +5060,8 @@
       "business",
       "news",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-24T14:02:46.189Z"
   },
   {
     "id": "surfer",
@@ -5075,6 +5073,18 @@
       "culture",
       "sports",
       "international"
+    ],
+    "flaggedForRetiringAt": "2026-12-24T14:02:46.189Z"
+  },
+  {
+    "id": "local3news",
+    "title": "Local 3 News",
+    "url": "https://www.local3news.com/",
+    "description": "Chattanooga's local TV station website, serving up Tennessee and Georgia headlines, weather and crime with a hometown focus.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
     ]
   }
 ]
