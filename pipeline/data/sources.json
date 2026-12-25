@@ -3427,7 +3427,8 @@
     "tags": [
       "science",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
   },
   {
     "id": "abc7ny",
@@ -3487,8 +3488,7 @@
       "irish",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
+    ]
   },
   {
     "id": "occrp",
@@ -3536,7 +3536,8 @@
       "american",
       "international",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
   },
   {
     "id": "lbpost",
@@ -3585,8 +3586,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
+    ]
   },
   {
     "id": "theshortcut",
@@ -3597,7 +3597,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -3688,7 +3689,8 @@
       "international",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
   },
   {
     "id": "govexec",
@@ -3950,7 +3952,8 @@
       "american",
       "politics",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
   },
   {
     "id": "1news",
@@ -5085,6 +5088,40 @@
     "tags": [
       "american",
       "news"
+    ]
+  },
+  {
+    "id": "digitaltrends",
+    "title": "Digital Trends",
+    "url": "https://www.digitaltrends.com/",
+    "description": "Friendly gadget reviews, buying guides and tech news for people who just want to know which one to buy.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "tech"
+    ]
+  },
+  {
+    "id": "federalnewsnetwork",
+    "title": "Federal News Network",
+    "url": "https://federalnewsnetwork.com/",
+    "description": "The go-to read for government workers wondering what's happening to their jobs, pay, benefits and agencies in Washington.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "thecut",
+    "title": "The Cut",
+    "url": "https://www.thecut.com/",
+    "description": "New York Magazine's style-and-culture arm, mixing fashion, relationships, celebrity and sharp, much-shared long reads.",
+    "tier": "B",
+    "tags": [
+      "american",
+      "culture"
     ]
   }
 ]
