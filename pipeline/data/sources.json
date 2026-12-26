@@ -699,7 +699,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
   },
   {
     "id": "euronews",
@@ -3488,7 +3489,8 @@
       "irish",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
   },
   {
     "id": "occrp",
@@ -3832,7 +3834,8 @@
     "tags": [
       "american",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
   },
   {
     "id": "politico-2",
@@ -5026,8 +5029,7 @@
       "news",
       "business",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-21T15:43:00.037Z"
+    ]
   },
   {
     "id": "complex",
@@ -5088,7 +5090,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
   },
   {
     "id": "digitaltrends",
@@ -5122,6 +5125,53 @@
     "tags": [
       "american",
       "culture"
+    ]
+  },
+  {
+    "id": "coralsprings",
+    "title": "Coral Springs Talk",
+    "url": "https://coralsprings.com/",
+    "description": "Hyperlocal Florida news from Coral Springs, the kind of site that cares deeply about city commission meetings.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "cowboystatedaily",
+    "title": "Cowboy State Daily",
+    "url": "https://cowboystatedaily.com/",
+    "description": "Wyoming's statewide news outlet, covering ranchers, lawmakers and wide-open-spaces politics with real local pride.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "news",
+      "politics"
+    ]
+  },
+  {
+    "id": "kare11",
+    "title": "KARE 11",
+    "url": "https://www.kare11.com/",
+    "description": "Minneapolis-St. Paul's NBC affiliate, serving up Twin Cities headlines, weather and the occasional blizzard warning.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news"
+    ]
+  },
+  {
+    "id": "observer",
+    "title": "Observer",
+    "url": "https://observer.com/",
+    "description": "Once New York's salmon-pink society paper, now a broad mix of media, culture, business and politics coverage.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "culture",
+      "business"
     ]
   }
 ]
