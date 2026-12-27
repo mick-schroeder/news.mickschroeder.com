@@ -699,8 +699,7 @@
     "tags": [
       "american",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
+    ]
   },
   {
     "id": "euronews",
@@ -3417,7 +3416,8 @@
     "tier": "C",
     "tags": [
       "tech"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-27T13:34:59.664Z"
   },
   {
     "id": "quantamagazine",
@@ -3489,8 +3489,7 @@
       "irish",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-26T13:23:59.446Z"
+    ]
   },
   {
     "id": "occrp",
@@ -5148,7 +5147,8 @@
       "american",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-27T13:34:59.664Z"
   },
   {
     "id": "kare11",
