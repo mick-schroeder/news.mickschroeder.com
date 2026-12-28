@@ -74,8 +74,7 @@
       "american",
       "culture",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-05T15:45:16.588Z"
+    ]
   },
   {
     "id": "adweek",
@@ -711,8 +710,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "standard-co-uk",
@@ -3416,8 +3414,7 @@
     "tier": "C",
     "tags": [
       "tech"
-    ],
-    "flaggedForRetiringAt": "2026-12-27T13:34:59.664Z"
+    ]
   },
   {
     "id": "quantamagazine",
@@ -3587,7 +3584,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-28T16:54:49.599Z"
   },
   {
     "id": "theshortcut",
@@ -5135,7 +5133,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-28T16:54:49.599Z"
   },
   {
     "id": "cowboystatedaily",
@@ -5159,7 +5158,8 @@
     "tags": [
       "american",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-28T16:54:49.599Z"
   },
   {
     "id": "observer",
@@ -5172,6 +5172,29 @@
       "news",
       "culture",
       "business"
+    ],
+    "flaggedForRetiringAt": "2026-12-28T16:54:49.599Z"
+  },
+  {
+    "id": "aol-2",
+    "title": "AOL UK",
+    "url": "https://www.aol.co.uk/",
+    "description": "The British edition of the old web portal, still serving up headlines, celebrity chatter and lifestyle bits.",
+    "tier": "C",
+    "tags": [
+      "british",
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "stereogum",
+    "title": "Stereogum",
+    "url": "https://stereogum.com/",
+    "description": "Indie-rock devotees' daily stop for album reviews, music news and opinionated lists that start friendly arguments.",
+    "tier": "C",
+    "tags": [
+      "culture"
     ]
   }
 ]

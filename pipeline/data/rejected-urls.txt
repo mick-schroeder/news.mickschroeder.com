@@ -115,3 +115,4 @@ https://logwork.com/  # countdown tool/company site, not news
 https://jonathanturley.org/  # personal blog
 https://www.hewa.is/  # unknown site, likely not English news
 https://arenamag.com/  # small Australian left-wing journal, not a news site
+https://kalshi.com/  # company site, prediction market
