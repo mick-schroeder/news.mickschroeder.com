@@ -710,7 +710,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-29T15:11:59.674Z"
   },
   {
     "id": "standard-co-uk",
@@ -3473,8 +3474,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-11-18T12:53:45.969Z"
+    ]
   },
   {
     "id": "irishstar",
@@ -3486,7 +3486,8 @@
       "irish",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-29T15:11:59.674Z"
   },
   {
     "id": "occrp",
@@ -3596,8 +3597,7 @@
     "tags": [
       "culture",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
+    ]
   },
   {
     "id": "broadbandbreakfast",
@@ -5185,7 +5185,8 @@
       "british",
       "news",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-29T15:11:59.674Z"
   },
   {
     "id": "stereogum",
@@ -5195,6 +5196,19 @@
     "tier": "C",
     "tags": [
       "culture"
+    ],
+    "flaggedForRetiringAt": "2026-12-29T15:11:59.674Z"
+  },
+  {
+    "id": "kyivpost",
+    "title": "Kyiv Post",
+    "url": "https://www.kyivpost.com/",
+    "description": "Ukraine's long-running English-language paper, covering the war and politics from the ground with a front-line view.",
+    "tier": "C",
+    "tags": [
+      "news",
+      "politics",
+      "international"
     ]
   }
 ]
