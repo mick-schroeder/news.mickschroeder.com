@@ -1909,8 +1909,7 @@
     "tags": [
       "science",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-22T14:18:46.019Z"
+    ]
   },
   {
     "id": "scientificamerican",
@@ -3474,7 +3473,8 @@
       "international",
       "news",
       "politics"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-30T14:30:21.226Z"
   },
   {
     "id": "irishstar",
@@ -3688,8 +3688,7 @@
       "international",
       "news",
       "science"
-    ],
-    "flaggedForRetiringAt": "2026-12-25T14:00:08.937Z"
+    ]
   },
   {
     "id": "govexec",
@@ -5209,6 +5208,18 @@
       "news",
       "politics",
       "international"
+    ]
+  },
+  {
+    "id": "truthdig",
+    "title": "Truthdig",
+    "url": "https://www.truthdig.com/",
+    "description": "Long-running progressive outlet serving up muckraking reporting, essays and columns from the left, with plenty of opinion on the side.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "news"
     ]
   }
 ]
