@@ -117,3 +117,5 @@ https://www.hewa.is/  # unknown site, likely not English news
 https://arenamag.com/  # small Australian left-wing journal, not a news site
 https://kalshi.com/  # company site, prediction market
 https://lawyer-monthly.com/  # legal marketing/company site, not a news outlet
+https://www.nsa.gov/  # government site
+https://soullessmusic.com/  # personal blog/newsletter

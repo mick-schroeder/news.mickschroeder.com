@@ -1909,7 +1909,8 @@
     "tags": [
       "science",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-31T14:42:12.642Z"
   },
   {
     "id": "scientificamerican",
@@ -3391,8 +3392,7 @@
       "american",
       "politics",
       "news"
-    ],
-    "flaggedForRetiringAt": "2026-12-17T13:23:46.464Z"
+    ]
   },
   {
     "id": "gulfcoastnewsnow",
@@ -3688,7 +3688,8 @@
       "international",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-31T14:42:12.642Z"
   },
   {
     "id": "govexec",
@@ -3880,7 +3881,8 @@
       "tech",
       "business",
       "international"
-    ]
+    ],
+    "flaggedForRetiringAt": "2026-12-31T14:42:12.642Z"
   },
   {
     "id": "theparisreview",
@@ -5220,6 +5222,52 @@
       "american",
       "politics",
       "news"
+    ],
+    "flaggedForRetiringAt": "2026-12-31T14:42:12.642Z"
+  },
+  {
+    "id": "barchart",
+    "title": "Barchart",
+    "url": "https://www.barchart.com/",
+    "description": "Market data first, headlines second: a handy stop for traders who want quotes, charts and commodities chatter in one place.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "business"
+    ]
+  },
+  {
+    "id": "foxweather",
+    "title": "FOX Weather",
+    "url": "https://www.foxweather.com/",
+    "description": "Storm tracking with TV-studio energy, so you'll know a hurricane is coming and feel appropriately dramatic about it.",
+    "tier": "C",
+    "tags": [
+      "american",
+      "news",
+      "science"
+    ]
+  },
+  {
+    "id": "moneycontrol",
+    "title": "Moneycontrol",
+    "url": "https://www.moneycontrol.com/",
+    "description": "India's go-to for Sensex swings, stock tips and business news, beloved by Dalal Street day traders.",
+    "tier": "C",
+    "tags": [
+      "international",
+      "business"
+    ]
+  },
+  {
+    "id": "theedgesingapore",
+    "title": "The Edge Singapore",
+    "url": "https://www.theedgesingapore.com/",
+    "description": "Singapore's business weekly turned website, covering local companies, markets and wealth with a suitably buttoned-up tone.",
+    "tier": "D",
+    "tags": [
+      "international",
+      "business"
     ]
   }
 ]
