@@ -3392,7 +3392,8 @@
       "american",
       "politics",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-01T15:07:24.440Z"
   },
   {
     "id": "gulfcoastnewsnow",
@@ -3726,8 +3727,7 @@
       "american",
       "news",
       "culture"
-    ],
-    "flaggedForRetiringAt": "2026-12-20T12:34:11.871Z"
+    ]
   },
   {
     "id": "thebiglead",
@@ -4904,8 +4904,7 @@
     "tags": [
       "politics",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-19T12:28:00.130Z"
+    ]
   },
   {
     "id": "cyberinsider",
@@ -5234,7 +5233,8 @@
     "tags": [
       "american",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-01T15:07:24.440Z"
   },
   {
     "id": "foxweather",
@@ -5246,7 +5246,8 @@
       "american",
       "news",
       "science"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-01T15:07:24.440Z"
   },
   {
     "id": "moneycontrol",
@@ -5257,7 +5258,8 @@
     "tags": [
       "international",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-01T15:07:24.440Z"
   },
   {
     "id": "theedgesingapore",
@@ -5268,6 +5270,17 @@
     "tags": [
       "international",
       "business"
+    ]
+  },
+  {
+    "id": "themidwesterner",
+    "title": "The Midwesterner",
+    "url": "https://www.themidwesterner.news/",
+    "description": "A small regional news outlet covering Midwest stories that Drudge readers occasionally get sent to, so worth a peek.",
+    "tier": "E",
+    "tags": [
+      "american",
+      "news"
     ]
   }
 ]

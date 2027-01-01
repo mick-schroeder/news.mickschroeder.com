@@ -119,3 +119,6 @@ https://kalshi.com/  # company site, prediction market
 https://lawyer-monthly.com/  # legal marketing/company site, not a news outlet
 https://www.nsa.gov/  # government site
 https://soullessmusic.com/  # personal blog/newsletter
+https://inmusicblog.com/  # personal music blog
+https://www.lanadelrey.com/  # artist's official site, not news
+https://pbs.twimg.com/  # Twitter image CDN, not a news site
