@@ -122,3 +122,5 @@ https://soullessmusic.com/  # personal blog/newsletter
 https://inmusicblog.com/  # personal music blog
 https://www.lanadelrey.com/  # artist's official site, not news
 https://pbs.twimg.com/  # Twitter image CDN, not a news site
+https://www.gov.uk/  # government site
+https://www.cato.org/  # think tank, not a news outlet

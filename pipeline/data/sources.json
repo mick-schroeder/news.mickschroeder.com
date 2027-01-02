@@ -698,7 +698,8 @@
     "tags": [
       "american",
       "culture"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
   },
   {
     "id": "euronews",
@@ -710,8 +711,7 @@
       "international",
       "news",
       "politics"
-    ],
-    "flaggedForRetiringAt": "2026-12-29T15:11:59.674Z"
+    ]
   },
   {
     "id": "standard-co-uk",
@@ -1909,8 +1909,7 @@
     "tags": [
       "science",
       "international"
-    ],
-    "flaggedForRetiringAt": "2026-12-31T14:42:12.642Z"
+    ]
   },
   {
     "id": "scientificamerican",
@@ -3598,7 +3597,8 @@
     "tags": [
       "culture",
       "american"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
   },
   {
     "id": "broadbandbreakfast",
@@ -3702,7 +3702,8 @@
       "american",
       "politics",
       "news"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
   },
   {
     "id": "pennlive",
@@ -3927,8 +3928,7 @@
     "tags": [
       "american",
       "news"
-    ],
-    "flaggedForRetiringAt": "2026-12-01T15:18:12.112Z"
+    ]
   },
   {
     "id": "united24media",
@@ -4448,7 +4448,8 @@
     "tags": [
       "news",
       "british"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
   },
   {
     "id": "alexjoneslive",
@@ -4963,8 +4964,7 @@
     "tags": [
       "news",
       "american"
-    ],
-    "flaggedForRetiringAt": "2026-12-19T12:28:00.130Z"
+    ]
   },
   {
     "id": "courthousenews",
@@ -5270,7 +5270,8 @@
     "tags": [
       "international",
       "business"
-    ]
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
   },
   {
     "id": "themidwesterner",
@@ -5280,6 +5281,31 @@
     "tier": "E",
     "tags": [
       "american",
+      "news"
+    ],
+    "flaggedForRetiringAt": "2027-01-02T13:52:54.187Z"
+  },
+  {
+    "id": "arcdigital",
+    "title": "Arc Digital",
+    "url": "https://www.arcdigital.media/",
+    "description": "Center-minded essays and analysis on politics and ideas, for readers who like their arguments thoughtful and a bit less shouty.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
+      "culture"
+    ]
+  },
+  {
+    "id": "coloradopolitics",
+    "title": "Colorado Politics",
+    "url": "https://www.coloradopolitics.com/",
+    "description": "Statehouse gossip, campaigns and policy fights from Denver and beyond, handy if you care who runs the Centennial State.",
+    "tier": "D",
+    "tags": [
+      "american",
+      "politics",
       "news"
     ]
   }
